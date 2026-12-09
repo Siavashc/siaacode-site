@@ -359,6 +359,7 @@ footer a:hover{color:var(--yellow)}
   .hero-links{margin-top:18px}
   .hero-now{margin-top:18px}
   .portrait{height:46vh;max-height:440px}
+  .portrait-glow{display:none}
   .typing{margin-top:14px;font-size:clamp(22px,6vw,30px)}
 }
 @media (prefers-reduced-motion:reduce){
@@ -707,7 +708,7 @@ footer a:hover{color:var(--yellow)}
       }
       (function moveLight(now) {
         requestAnimationFrame(moveLight);
-        if (!heroVisible || document.hidden) return;
+        if (!heroVisible || document.hidden || !portraitLight.offsetWidth) return;
         var t = now - lightStarted;
         if (!pointerSeen) {
           wantLightX = 50 + Math.sin(t * 0.00031) * 22;
