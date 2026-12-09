@@ -1,0 +1,42 @@
+/* SiaCode yellow theme — overrides the Edit Bay tokens for the writing pages */
+@font-face{font-family:"Syne";src:url("../fonts/Syne-800.woff2") format("woff2");font-weight:800;font-display:swap}
+:root{
+  --bg:#080806;
+  --bg-2:#0e0d09;
+  --bg-3:#14120b;
+  --ink:#f4f1e6;
+  --ink-2:#d8d3c4;
+  --muted:#948f80;
+  --faint:#777265;
+  --rule:rgba(244,241,230,.14);
+  --rule-strong:rgba(244,241,230,.3);
+  --accent:#ffd400;
+  --accent-ink:#151200;
+}
+body{background:var(--bg);color:var(--ink)}
+.site-head.is-scrolled{background:var(--bg)}
+.brand-dot{color:var(--accent)}
+::selection{background:var(--accent);color:var(--accent-ink)}
+:focus-visible{outline-color:var(--accent)}
+
+.brand{font-family:"Syne",var(--display);font-weight:800;letter-spacing:-.02em}
+.btn{text-transform:none;font-family:var(--body);letter-spacing:0;font-size:13px}
+.link{color:var(--ink);text-decoration-color:var(--rule-strong)}
+.link:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.btn{border-color:var(--rule-strong);color:var(--ink)}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn--primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn--primary:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.post-row:hover .post-title{text-decoration-color:var(--accent)}
+.post-back{color:var(--ink-2)}
+.post-back:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.post-h1,.prose h2,.prose h3{color:var(--ink)}
+.prose a{color:var(--accent);text-decoration-color:rgba(255,212,0,.45)}
+.prose code{color:#ffe680}
+.prose pre{background:#050504;border-color:var(--rule)}
+.prose pre code{color:#e8e3d3}
+.prose blockquote{border-inline-start-color:var(--accent)}
+.foot-col a:hover{color:var(--accent)}
+.totop:hover{color:var(--accent)}
+.lab-btn:hover{background:var(--accent);color:var(--accent-ink)}

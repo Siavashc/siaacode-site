@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دمو رو بفرست، نه اسلاید رو | سیااکد</title>
+<meta name="description" content="چرا یک بیلد قابل اجرا بیشتر از یک دک بازاریابی، جواب می‌دهد.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/yellow-theme.css">
+<script>
+  (function () {
+    try {
+      var l = localStorage.getItem('siaacode-lang');
+      if (l === 'en' || l === 'fa') {
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'fa' ? 'rtl' : 'ltr';
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+
+<body
+  data-title-fa="دمو رو بفرست، نه اسلاید رو | سیااکد"
+  data-title-en="Ship the demo, not the deck | SiaCode"
+  data-desc-fa="چرا یک بیلد قابل اجرا بیشتر از یک دک بازاریابی جواب می‌دهد."
+  data-desc-en="Why a playable build beats a marketing deck every time.">
+
+<a class="skip" href="#main">پرش به محتوا / Skip to content</a>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="site-head" data-header>
+  <a class="brand" href="../index.html" aria-label="SiaCode">SiaCode<span class="brand-dot">.</span></a>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+    <a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+    <a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+    <a href="../index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  </nav>
+
+  <div class="head-actions">
+    <a class="head-link" href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a>
+    <button class="lang" type="button" data-lang-toggle aria-label="Switch language / تغییر زبان">
+      <span data-lang-label>EN</span>
+    </button>
+    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" data-menu hidden>
+  <a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+  <a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+  <a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+  <a href="../index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  <a href="https://instagram.com/siaacode" target="_blank" rel="noopener"><span class="t-en">Instagram</span><span class="t-fa">اینستاگرام</span></a>
+</div>
+
+<main id="main">
+  <div class="post-head post-head--narrow">
+    <a class="post-back" href="index.html">
+      <span class="t-en">All posts</span><span class="t-fa">همهٔ نوشته‌ها</span>
+    </a>
+
+    <p class="post-flag">
+      <span class="t-en">30 Oct 2026</span><span class="t-fa">۳۰ اکتبر ۲۰۲۶</span>
+      <span class="t-en">4 min read</span><span class="t-fa">۴ دقیقه مطالعه</span>
+      <span>building / product</span>
+    </p>
+
+    <h1 class="post-h1">
+      <span class="t-en">Ship the demo, not the deck</span>
+      <span class="t-fa">دمو رو بفرست، نه اسلاید رو</span>
+    </h1>
+
+    <p class="post-dek t-en">
+      People can argue with a slide. They can't argue with a build that runs.
+    </p>
+    <p class="post-dek t-fa">
+      آدم می‌تواند با یک اسلاید بحث کند. با بیلدی که اجرا می‌شود نمی‌تواند.
+    </p>
+  </div>
+
+  <div class="prose-wrap">
+
+    <!-- ===== English ===== -->
+    <article class="prose" data-lang-block="en">
+      <p>I've sat through good decks that sold nothing and bad demos that got users. The asymmetry is brutal: people can argue with your slides, but they can't argue with the thing running in front of them.</p>
+
+      <p>Every project I've shipped that found an audience had the same first artifact: something a stranger could touch in under a minute, without an account, on the device they already had.</p>
+
+      <h2>The 30-second rule</h2>
+      <p>If a person can't understand what it is and do something with it in thirty seconds, you have a trailer, not a demo. Thirty seconds is not a constraint on ambition; it's a constraint on interface. The thing can be deep. The first interaction cannot.</p>
+
+      <h2>One mechanic, no onboarding</h2>
+      <p>Cut everything that isn't the loop. A start screen with one button. One input. One failure state. One reason to try again.</p>
+      <p>Login is a filter that removes exactly the people who were curious enough to click. Don't add one until you actually need to remember them.</p>
+
+      <h2>Fake the rest, honestly</h2>
+      <p>You don't need the real backend to show the real feeling. Use local state, a seeded JSON file, hardcoded levels. The goal of a demo is not to be the product; it's to answer one question: do people want this?</p>
+      <p>Be honest about what's real. “This part is fake” costs you nothing and buys you trust you'll need later.</p>
+
+      <h2>Watch what people do</h2>
+      <p>Post the build and watch what people actually do, not what they say. The first ten sessions will teach you more than a month of planning.</p>
+      <p>Track three things: did they start, did they finish the first loop, did they come back. That's it. Everything else is vanity until those three numbers exist.</p>
+
+      <h2>The polish trap</h2>
+      <p>Polish is seductive because it's measurable and safe. Nobody ever got criticized for a nicer shadow. But polish applied to a thing nobody wanted is just expensive decoration.</p>
+      <p>Ship ugly. Fix the loop. Then polish what people actually touched.</p>
+
+      <h2>The deck can wait</h2>
+      <p>It's always easier to make a deck later, once the demo has taught you what the deck should say. Write it backwards: start with the thing working, then explain why it matters. The other order produces beautiful slides about a product that doesn't exist.</p>
+    </article>
+
+    <!-- ===== فارسی ===== -->
+    <article class="prose" data-lang-block="fa">
+      <p>پشتِ دک‌های خوبی نشستم که هیچی نفروختن، و دموهای بدی که کاربر گرفتن. این نامتقارنی بی‌رحمانه‌ست: آدم می‌تونه با اسلایدهای تو بحث کنه، ولی نمی‌تونه با چیزی که جلوی چشمش داره اجرا می‌شه بحث کنه.</p>
+
+      <p>هر پروژه‌ای که منتشر کردم و مخاطب پیدا کرد، یک اولین محصولِ مشترک داشت: چیزی که یک غریبه بتونه زیرِ یک دقیقه لمسش کنه، بدون حساب کاربری، روی همون دستگاهی که داره.</p>
+
+      <h2>قاعدهٔ سی ثانیه</h2>
+      <p>اگه یک نفر نتونه در سی ثانیه بفهمه چیه و باهاش کاری بکنه، تو یک تریلر داری، نه یک دمو. سی ثانیه محدودیتِ جاه‌طلبی نیست؛ محدودیتِ رابط کاربریه. خودِ چیز می‌تونه عمیق باشه. اولین تعامل نمی‌تونه.</p>
+
+      <h2>یک مکانیک، بدون آنبوردینگ</h2>
+      <p>هر چیزی که حلقه نیست رو حذف کن. یک صفحهٔ شروع با یک دکمه. یک ورودی. یک حالتِ شکست. یک دلیل برای دوباره امتحان کردن.</p>
+      <p>لاگین یک فیلتره که دقیقاً همون‌هایی رو حذف می‌کنه که به‌قدرِ کافی کنجکاو بودن کلیک کنن. تا وقتی واقعاً لازم نیست یادت بمونه، اضافه‌اش نکن.</p>
+
+      <h2>بقیه‌ش رو صادقانه جعل کن</h2>
+      <p>برای نشون دادنِ حسِ واقعی، به بک‌اندِ واقعی نیاز نداری. از state محلی، یک فایلِ JSON آماده، لِوِل‌های هاردکد استفاده کن. هدفِ دمو این نیست که محصول باشه؛ اینه که به یک سؤال جواب بده: آدم‌ها این رو می‌خوان؟</p>
+      <p>دربارهٔ چیزی که واقعیه صادق باش. «این بخش جعلیه» هیچ هزینه‌ای برات نداره و اعتمادی رو می‌خره که بعداً لازمت می‌شه.</p>
+
+      <h2>ببین آدم‌ها چی کار می‌کنن</h2>
+      <p>بیلد رو منتشر کن و ببین آدم‌ها واقعاً چی کار می‌کنن، نه چی می‌گن. ده جلسهٔ اول بیشتر از یک ماه برنامه‌ریزی بهت یاد می‌ده.</p>
+      <p>سه چیز رو دنبال کن: شروع کردن، حلقهٔ اول رو تموم کردن، برگشتن. همین. تا وقتی این سه عدد وجود ندارن، بقیه‌ش خودنماییه.</p>
+
+      <h2>تلهٔ پالایش</h2>
+      <p>پالایش فریبنده‌ست چون قابلِ اندازه‌گیریه و امن. هیچ‌وقت کسی برای سایهٔ قشنگ‌تر سرزنش نشد. ولی پالایشی که روی چیزی اعمال بشه که هیچ‌کس نمی‌خواستش، فقط دکوراسیونِ گرونه.</p>
+      <p>زشت منتشر کن. حلقه رو درست کن. بعد اون چیزی رو پالایش کن که آدم‌ها واقعاً لمسش کردن.</p>
+
+      <h2>اسلاید می‌تونه صبر کنه</h2>
+      <p>ساختنِ دک بعداً همیشه راحت‌تره، وقتی دمو بهت یاد داده دک باید چی بگه. برعکس بنویسش: با چیزی که کار می‌کنه شروع کن، بعد توضیح بده چرا مهمه. ترتیبِ برعکس، اسلایدهای قشنگ دربارهٔ محصولی تولید می‌کنه که وجود نداره.</p>
+    </article>
+
+    <div class="post-foot">
+      <p class="t-en">Written by siaacode. Every reel starts with a build that had to run first.</p>
+      <p class="t-fa">نوشتهٔ سیااکد. هر ریل با بیلدی شروع می‌شه که اول باید اجرا می‌شد.</p>
+      <a class="btn btn--small" href="index.html">
+        <span class="t-en">More posts</span><span class="t-fa">نوشته‌های بیشتر</span>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="../index.html">SiaCode<span class="brand-dot">.</span></a>
+      <p class="t-en">Built by hand. No framework, no build step.</p>
+      <p class="t-fa">دستی ساخته شده. بدون فریم‌ورک و بدون مرحلهٔ بیلد.</p>
+    </div>
+
+    <div class="foot-col">
+      <h3 class="t-en">Elsewhere</h3><h3 class="t-fa">جای‌های دیگر</h3>
+      <ul>
+        <li><a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a href="mailto:siaacode@gmail.com">Email</a></li>
+      </ul>
+    </div>
+
+    <div class="foot-col">
+      <h3 class="t-en">On this site</h3><h3 class="t-fa">در این سایت</h3>
+      <ul>
+        <li><a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a></li>
+        <li><a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a></li>
+        <li><a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a></li>
+        <li><a href="../index.html#contact"><span class="t-en">Contact</span><span class="t-fa">تماس</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot-bottom">
+    <span>© <span data-year>2026</span> siaacode</span>
+    <span class="t-en">Tehran, Iran</span><span class="t-fa">تهران، ایران</span>
+  </div>
+</footer>
+
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

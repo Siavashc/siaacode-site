@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بذار ایجنتت بلند شکست بخوره | سیااکد</title>
+<meta name="description" content="پنج قاعده برای ایجنت‌هایی که به‌جای ادعای موفقیت، مدرک جا می‌گذارند.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/yellow-theme.css">
+<script>
+  (function () {
+    try {
+      var l = localStorage.getItem('siaacode-lang');
+      if (l === 'en' || l === 'fa') {
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'fa' ? 'rtl' : 'ltr';
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+
+<body
+  data-title-fa="بذار ایجنتت بلند شکست بخوره | سیااکد"
+  data-title-en="Make your agent fail loudly | SiaCode"
+  data-desc-fa="پنج قاعده برای ایجنت‌هایی که به‌جای ادعای موفقیت، مدرک جا می‌گذارند."
+  data-desc-en="Five rules for agents that leave evidence instead of claiming success.">
+
+<a class="skip" href="#main">پرش به محتوا / Skip to content</a>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="site-head" data-header>
+  <a class="brand" href="../index.html" aria-label="SiaCode">SiaCode<span class="brand-dot">.</span></a>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+    <a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+    <a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+    <a href="../index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  </nav>
+
+  <div class="head-actions">
+    <a class="head-link" href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a>
+    <button class="lang" type="button" data-lang-toggle aria-label="Switch language / تغییر زبان">
+      <span data-lang-label>EN</span>
+    </button>
+    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" data-menu hidden>
+  <a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+  <a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+  <a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+  <a href="../index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  <a href="https://instagram.com/siaacode" target="_blank" rel="noopener"><span class="t-en">Instagram</span><span class="t-fa">اینستاگرام</span></a>
+</div>
+
+<main id="main">
+  <div class="post-head post-head--narrow">
+    <a class="post-back" href="index.html">
+      <span class="t-en">All posts</span><span class="t-fa">همهٔ نوشته‌ها</span>
+    </a>
+
+    <p class="post-flag">
+      <span class="t-en">14 Nov 2026</span><span class="t-fa">۱۴ نوامبر ۲۰۲۶</span>
+      <span class="t-en">6 min read</span><span class="t-fa">۶ دقیقه مطالعه</span>
+      <span>agents / reliability</span>
+    </p>
+
+    <h1 class="post-h1">
+      <span class="t-en">Make your agent fail loudly</span>
+      <span class="t-fa">بذار ایجنتت بلند شکست بخوره</span>
+    </h1>
+
+    <p class="post-dek t-en">
+      A crashed agent is easy to notice. The expensive failure is an agent that reports success and leaves nothing behind.
+    </p>
+    <p class="post-dek t-fa">
+      ایجنتِ کرش‌کرده راحت دیده می‌شود. شکستِ گران، ایجنتی است که موفقیت گزارش می‌کند و چیزی جا نمی‌گذارد.
+    </p>
+  </div>
+
+  <div class="prose-wrap">
+
+    <!-- ===== English ===== -->
+    <article class="prose" data-lang-block="en">
+      <p>I once watched an agent finish a forty-step task, print a confident summary, and leave an empty output directory behind. Nothing crashed. Nothing alerted. It just lied.</p>
+
+      <p>That's the failure mode that should worry you. A crash is a signal. A confident false success is a silent tax on everything downstream: you ship nothing, or worse, you ship something empty and find out from a user.</p>
+
+      <p>After enough of those, I stopped asking agents to “do the task” and started asking them to leave evidence. Five rules have survived every rewrite.</p>
+
+      <h2>1. Verify the artifact, not the message</h2>
+      <p>Never let the model's own summary be the success condition. The success condition is a fact about the world: a file exists and is non-empty, a JSON document parses, a test exits zero, a URL returns 200.</p>
+      <pre><code>ok, reason = verify(step)   # files? exit code? schema?
+if not ok:
+    log.error("step failed", extra={"step": step.name, "reason": reason})
+    raise StepFailed(reason)          # loud, not a retry loop</code></pre>
+
+      <h2>2. Write state after every step</h2>
+      <p>Long tasks die halfway. If the only record of progress is the model's context, a crash means starting over, and starting over is where agents quietly spiral.</p>
+      <p>Every step should append one line to a run log: step name, input hash, output paths, timestamp, status. That file is the blackboard. A new process can read it and continue instead of replanning from scratch.</p>
+      <pre><code>{"step":"extract","hash":"9f2c","out":"build/extract.json","status":"ok"}</code></pre>
+
+      <h2>3. Stop at the first unknown</h2>
+      <p>Agents love to improvise. Improvisation is useful in a sandbox and expensive in production. When a step returns something the schema doesn't allow, stop. An unknown state that keeps going turns one bug into five.</p>
+
+      <h2>4. Put a human gate on anything irreversible</h2>
+      <p>Send, delete, pay, deploy, publish. These get a checkpoint that the agent cannot skip. Only a person can. The gate is not distrust of the model; it's a statement that some mistakes aren't recoverable by a retry.</p>
+
+      <h2>5. Budget everything</h2>
+      <p>Tokens, wall-clock time, number of tool calls, cost. Pick a ceiling for each, and make crossing it a hard stop with a report. An agent that can run forever will eventually run all night and leave you a bill and no result.</p>
+
+      <h2>The uncomfortable part</h2>
+      <p>All of this makes the agent worse at looking autonomous. It prints failures, stops early, asks for permission. That is the point. Autonomy you can't audit is just a demo.</p>
+      <p>I'd rather have an agent that says “step 4 failed because the file was empty” than one that writes me a beautiful report about work it imagined doing.</p>
+    </article>
+
+    <!-- ===== فارسی ===== -->
+    <article class="prose" data-lang-block="fa">
+      <p>یک بار دیدم ایجنت یک کارِ چهل‌مرحله‌ای رو تموم کرد، یک خلاصهٔ با اطمینان چاپ کرد و یک پوشهٔ خروجیِ خالی جا گذاشت. هیچ چیزی کرش نکرد. هیچ هشداری نبود. فقط دروغ گفت.</p>
+
+      <p>این همون حالتِ شکستیه که باید نگرانت کنه. کرش یک سیگناله. موفقیتِ دروغینِ با اطمینان، یک مالیاتِ خاموش روی همه‌چیزِ پایین‌تره: یا چیزی منتشر نمی‌کنی، یا بدتر، یک چیزِ خالی منتشر می‌کنی و از زبانِ کاربر می‌شنوی.</p>
+
+      <p>بعد از به‌قدرِ کافی از این‌ها، از ایجنت‌ها نخواستم «کار رو انجام بدن»؛ خواستم «شاهد جا بذارن». پنج قاعده که از هر بازنویسی جونِ سالم به در بردن.</p>
+
+      <h2>۱. محصول رو راستی‌آزمایی کن، نه پیام رو</h2>
+      <p>هیچ‌وقت نذار خلاصهٔ خودِ مدل شرطِ موفقیت باشه. شرطِ موفقیت یک واقعیتِ بیرونیه: فایلی وجود داره و خالی نیست، یک JSON پارس می‌شه، تست با کدِ صفر تموم می‌شه، یک URL کدِ ۲۰۰ برمی‌گردونه.</p>
+      <pre><code>ok, reason = verify(step)   # فایل؟ کد خروج؟ اسکیما؟
+if not ok:
+    log.error("step failed", extra={"step": step.name, "reason": reason})
+    raise StepFailed(reason)   # بلند، نه یک حلقهٔ تلاش دوباره</code></pre>
+
+      <h2>۲. بعد از هر مرحله وضعیت رو بنویس</h2>
+      <p>کارهای طولانی نصفه می‌میرن. اگه تنها سابقهٔ پیشرفت، context مدل باشه، یک کرش یعنی شروع از صفر، و شروع از صفر همون‌جاییه که ایجنت‌ها بی‌صدا مارپیچ می‌شن.</p>
+      <p>هر مرحله باید یک خط به لاگِ اجرا اضافه کنه: اسمِ مرحله، هشِ ورودی، مسیرِ خروجی، زمان و وضعیت. اون فایل تختهٔ مشترکه. یک پروسهٔ جدید می‌تونه بخونتش و ادامه بده، نه اینکه از اول نقشه بکشه.</p>
+      <pre><code>{"step":"extract","hash":"9f2c","out":"build/extract.json","status":"ok"}</code></pre>
+
+      <h2>۳. سرِ اولین ناشناخته بایست</h2>
+      <p>ایجنت‌ها عاشقِ بداهه‌ان. بداهه توی sandbox مفیده و توی production گرون. وقتی یک مرحله چیزی برمی‌گردونه که اسکیما اجازه نمی‌ده، وایسا. یک وضعیتِ ناشناخته که ادامه بده، یک باگ رو به پنج تا تبدیل می‌کنه.</p>
+
+      <h2>۴. روی هر چیزِ برگشت‌ناپذیر یک دروازهٔ انسانی بذار</h2>
+      <p>ارسال، حذف، پرداخت، دیپلوی، انتشار. این‌ها یک checkpoint می‌گیرن که ایجنت نمی‌تونه ردش کنه. فقط یک آدم می‌تونه. دروازه بی‌اعتمادی به مدل نیست؛ این بیانیه‌ست که بعضی اشتباه‌ها با تلاشِ دوباره جبران نمی‌شن.</p>
+
+      <h2>۵. همه‌چیز رو بودجه‌بندی کن</h2>
+      <p>توکن، زمان، تعدادِ فراخوانیِ ابزار، هزینه. برای هرکدوم یک سقف بذار و عبور ازش رو یک توقفِ سخت با گزارش کن. ایجنتی که می‌تونه تا ابد اجرا بشه، بالاخره یک شب تا صبح اجرا می‌کنه و برات یک صورت‌حساب و هیچ نتیجه‌ای جا می‌ذاره.</p>
+
+      <h2>بخشِ ناخوشایند</h2>
+      <p>همهٔ این‌ها ایجنت رو در ظاهرِ خودمختاری بدتر می‌کنه. خطا چاپ می‌کنه، زود وایمیسه، اجازه می‌خواد. نکته همینه. خودمختاری‌ای که نمی‌تونی حسابرسی‌ش کنی، فقط یک دموئه.</p>
+      <p>ترجیح می‌دم ایجنتم بگه «مرحلهٔ ۴ شکست خورد چون فایل خالی بود» تا اینکه یک گزارشِ قشنگ دربارهٔ کاری بنویسه که خیال کرده انجام داده.</p>
+    </article>
+
+    <div class="post-foot">
+      <p class="t-en">Written by siaacode. Lessons paid for in silent failures.</p>
+      <p class="t-fa">نوشتهٔ سیااکد. درس‌هایی که با شکست‌های خاموش خریده شدن.</p>
+      <a class="btn btn--small" href="index.html">
+        <span class="t-en">More posts</span><span class="t-fa">نوشته‌های بیشتر</span>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="../index.html">SiaCode<span class="brand-dot">.</span></a>
+      <p class="t-en">Built by hand. No framework, no build step.</p>
+      <p class="t-fa">دستی ساخته شده. بدون فریم‌ورک و بدون مرحلهٔ بیلد.</p>
+    </div>
+
+    <div class="foot-col">
+      <h3 class="t-en">Elsewhere</h3><h3 class="t-fa">جای‌های دیگر</h3>
+      <ul>
+        <li><a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a href="mailto:siaacode@gmail.com">Email</a></li>
+      </ul>
+    </div>
+
+    <div class="foot-col">
+      <h3 class="t-en">On this site</h3><h3 class="t-fa">در این سایت</h3>
+      <ul>
+        <li><a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a></li>
+        <li><a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a></li>
+        <li><a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a></li>
+        <li><a href="../index.html#contact"><span class="t-en">Contact</span><span class="t-fa">تماس</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot-bottom">
+    <span>© <span data-year>2026</span> siaacode</span>
+    <span class="t-en">Tehran, Iran</span><span class="t-fa">تهران، ایران</span>
+  </div>
+</footer>
+
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

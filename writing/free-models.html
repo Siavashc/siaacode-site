@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>هوش مصنوعی سطح‌بالا، بدون کارت بانکی | سیااکد</title>
+<meta name="description" content="مدل‌های محلی، درگاه‌های رایگان و یک عادت مسیریابی که بیشتر کار روزمره را آفلاین نگه می‌دارد.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/yellow-theme.css">
+<script>
+  (function () {
+    try {
+      var l = localStorage.getItem('siaacode-lang');
+      if (l === 'en' || l === 'fa') {
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'fa' ? 'rtl' : 'ltr';
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+
+<body
+  data-title-fa="هوش مصنوعی سطح‌بالا، بدون کارت بانکی | سیااکد"
+  data-title-en="Frontier-class AI without a credit card | SiaCode"
+  data-desc-fa="مدل‌های محلی، درگاه‌های رایگان و یک عادت مسیریابی که بیشتر کار روزمره را آفلاین نگه می‌دارد."
+  data-desc-en="Local models, free gateways and a routing habit that keeps most day-to-day work offline.">
+
+<a class="skip" href="#main">پرش به محتوا / Skip to content</a>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="site-head" data-header>
+  <a class="brand" href="../index.html" aria-label="SiaCode">SiaCode<span class="brand-dot">.</span></a>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+    <a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+    <a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+    <a href="../index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  </nav>
+
+  <div class="head-actions">
+    <a class="head-link" href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a>
+    <button class="lang" type="button" data-lang-toggle aria-label="Switch language / تغییر زبان">
+      <span data-lang-label>EN</span>
+    </button>
+    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" data-menu hidden>
+  <a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+  <a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+  <a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+  <a href="../index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  <a href="https://instagram.com/siaacode" target="_blank" rel="noopener"><span class="t-en">Instagram</span><span class="t-fa">اینستاگرام</span></a>
+</div>
+
+<main id="main">
+  <div class="post-head post-head--narrow">
+    <a class="post-back" href="index.html">
+      <span class="t-en">All posts</span><span class="t-fa">همهٔ نوشته‌ها</span>
+    </a>
+
+    <p class="post-flag">
+      <span class="t-en">28 Nov 2026</span><span class="t-fa">۲۸ نوامبر ۲۰۲۶</span>
+      <span class="t-en">5 min read</span><span class="t-fa">۵ دقیقه مطالعه</span>
+      <span>AI / local</span>
+    </p>
+
+    <h1 class="post-h1">
+      <span class="t-en">Frontier-class AI without a credit card</span>
+      <span class="t-fa">هوش مصنوعی سطح‌بالا، بدون کارت بانکی</span>
+    </h1>
+
+    <p class="post-dek t-en">
+      Local models, free gateways, and a routing habit that keeps most of my work offline.
+    </p>
+    <p class="post-dek t-fa">
+      مدل‌های محلی، درگاه‌های رایگان و یک عادتِ مسیریابی که بیشترِ کارم رو آفلاین نگه می‌داره.
+    </p>
+  </div>
+
+  <div class="prose-wrap">
+
+    <!-- ===== English ===== -->
+    <article class="prose" data-lang-block="en">
+      <p>Every few weeks someone tells me that serious AI work requires a credit card and an API key. For a lot of tasks it doesn't. I've been running most of my day-to-day work on local models and free tiers, and the only thing it really costs is patience.</p>
+
+      <h2>Two honest lanes</h2>
+      <p>There are two honest ways to avoid paying: run the model yourself, or use somebody else's free tier carefully.</p>
+
+      <h2>Local, where it belongs</h2>
+      <p>Ollama made local inference boring, which is the highest compliment. One command downloads a quantized model and gives you an OpenAI-ish endpoint on localhost.</p>
+      <pre><code>ollama run qwen2.5:7b</code></pre>
+
+      <p>A rough RAM budget for 4-bit quantized models (Q4_K_M) is about 0.6 GB per billion parameters, plus context. A 7B model lands around 4.5–5 GB, a 13B around 8–9 GB, and a 30B around 18 GB. A 16 GB laptop can comfortably run 7B and squeeze 13B; anything bigger wants a GPU with real VRAM.</p>
+
+      <p>Local is not a downgrade for the jobs I give it: classification, tagging, rewriting, title generation, pulling structured JSON out of messy text, first-draft summaries. Those are short, repetitive and private. Sending them to an API is mostly a habit.</p>
+
+      <p>The catches are real, though. Small models are worse at long tool-calling chains. They lose the thread around 8k–16k tokens of context if you push them. And they will confidently invent a function that doesn't exist.</p>
+
+      <h2>Free tiers, treated as unreliable</h2>
+      <p>Hosted free tiers are useful for the opposite kind of task: something hard, occasional and well-specified. A hard refactor, a tricky regex, a long explanation.</p>
+      <p>The trick is to treat every free tier as if it could disappear tomorrow. No production path should depend on one. Keep the prompt, keep the eval, keep a second route.</p>
+      <p>Never send anything private to a free tier. That includes code you don't own and anything with a customer's name in it. If the task touches either, it runs locally or it doesn't run.</p>
+
+      <h2>Route by importance, not by hype</h2>
+      <p>The most useful habit I picked up is a tiny router. Before any task, one question: how much does a wrong answer cost?</p>
+      <ul>
+        <li>If it's cheap to be wrong (a tag, a summary, a filename), use the local model.</li>
+        <li>If it's expensive (a migration, a design decision, something a human will read), use the best model I can access.</li>
+        <li>If it's in between, draft locally and review with the bigger model. Two passes, one expensive call.</li>
+      </ul>
+      <p>That single rule cut my hosted usage by an order of magnitude without making the output worse, because most calls are cheap and correctable.</p>
+
+      <h2>What actually breaks</h2>
+      <p>Three failure modes show up again and again.</p>
+      <ol>
+        <li><strong>Silent truncation.</strong> The context window fills, the model drops the start of your instructions, and the answer looks fine. Log the token count and the model name with every call.</li>
+        <li><strong>Tool-calling on small models.</strong> A 7B model can call one tool reliably. Give it four and it starts inventing arguments.</li>
+        <li><strong>No eval.</strong> If you never wrote down what “correct” means for ten examples, you can't tell whether the free model is worse or just different.</li>
+      </ol>
+
+      <h2>The point</h2>
+      <p>Running without a card is not about being cheap for its own sake. It's about keeping the interesting parts of the stack under your control. Local models are private, predictable and always available. Free tiers cover the hard cases. A router tells you which one you need.</p>
+      <p>The cost isn't zero. It's latency, RAM and attention. But those are costs you can budget for, and they don't require anyone's permission.</p>
+    </article>
+
+    <!-- ===== فارسی ===== -->
+    <article class="prose" data-lang-block="fa">
+      <p>هر چند هفته یک نفر بهم می‌گه کارِ جدی با هوش مصنوعی کارت بانکی و API key می‌خواد. برای خیلی از کارها نمی‌خواد. بیشترِ کارِ روزمره‌م رو روی مدل‌های محلی و سطحِ رایگان می‌گذرونم و تنها هزینهٔ واقعی‌ش صبره.</p>
+
+      <h2>دو مسیرِ صادقانه</h2>
+      <p>دو راهِ صادقانه برای فرار از پرداخت وجود داره: خودت مدل رو اجرا کنی، یا با احتیاط از سطحِ رایگانِ یکی دیگه استفاده کنی.</p>
+
+      <h2>محلی، جایی که باید باشه</h2>
+      <p>Ollama استنتاجِ محلی رو کسل‌کننده کرد، و این بهترین تعریفی‌ه که می‌شه ازش کرد. یک دستور، مدلِ کوانتیزه‌شده رو دانلود می‌کنه و یک endpoint شبیهِ OpenAI روی localhost بهت می‌ده.</p>
+      <pre><code>ollama run qwen2.5:7b</code></pre>
+
+      <p>یک برآوردِ سرانگشتی از RAM برای مدل‌های ۴بیتی (Q4_K_M): حدود ۰٫۶ گیگابایت به ازای هر میلیارد پارامتر، به‌علاوهٔ context. یعنی یک مدل ۷B حدود ۴٫۵ تا ۵ گیگ، ۱۳B حدود ۸ تا ۹ گیگ و ۳۰B حدود ۱۸ گیگ. با این حساب یک لپ‌تاپ ۱۶ گیگی راحت ۷B رو اجرا می‌کنه و با زور ۱۳B رو؛ هر چیزی بزرگ‌تر VRAM واقعی می‌خواد.</p>
+
+      <p>محلی برای کارهایی که بهش می‌دم تنزل نیست: دسته‌بندی، برچسب‌گذاری، بازنویسی، تولید تیتر، استخراج JSON ساختاریافته از متنِ شلوغ و پیش‌نویسِ اولِ خلاصه. این‌ها کوتاهن، تکراری‌ان و خصوصی. فرستادنشون به API بیشتر یک عادته.</p>
+
+      <p>اما دردسرها واقعی‌ان. مدل‌های کوچیک توی زنجیره‌های طولانیِ فراخوانیِ ابزار ضعیف‌ترن. اگه فشار بیاری، حوالی ۸ تا ۱۶ هزار توکنِ context رشته رو گم می‌کنن. و با اطمینانِ کامل، تابعی رو از خودشون درمی‌آرن که وجود نداره.</p>
+
+      <h2>رایگان‌ها، به چشمِ غیرقابل‌اعتماد</h2>
+      <p>سطح‌های رایگانِ میزبانی برای نوعِ مخالفِ کار مفیدن: چیزی سخت، گاه‌به‌گاه و با تعریفِ دقیق. یک ریفکتورِ سخت، یک regex پیچیده، یک توضیحِ طولانی.</p>
+      <p>ترفند اینه که با هر سطحِ رایگان طوری رفتار کنی که انگار فردا ناپدید می‌شه. هیچ مسیرِ تولیدی نباید به یکی وابسته باشه. پرامپت رو نگه دار، ارزیابی‌ت رو نگه دار و یک مسیرِ دوم هم نگه دار.</p>
+      <p>هیچ چیزِ خصوصی‌ای رو به سطحِ رایگان نفرست. این شامل کدی که مالکش نیستی و هر چیزی که اسمِ مشتری توش هست هم می‌شه. اگه کار به این‌ها می‌خوره، یا محلی اجرا می‌شه یا اصلاً اجرا نمی‌شه.</p>
+
+      <h2>مسیریابی بر اساس اهمیت، نه هیاهو</h2>
+      <p>مفیدترین عادتی که پیدا کردم یک روترِ کوچیکه. قبل از هر کار یک سؤال: جوابِ اشتباه چقدر هزینه داره؟</p>
+      <ul>
+        <li>اگه اشتباه بودنش ارزونه (یک برچسب، یک خلاصه، یک اسمِ فایل)، مدلِ محلی.</li>
+        <li>اگه گرونه (یک مهاجرت، یک تصمیمِ طراحی، چیزی که یک آدم می‌خونه)، بهترین مدلی که بهش دسترسی دارم.</li>
+        <li>اگه بین این دوئه، محلی پیش‌نویس کن و با مدلِ بزرگ‌تر مرور کن. دو پاس، یک فراخوانیِ گران.</li>
+      </ul>
+      <p>همین یک قاعده مصرفِ میزبانی رو یک مرتبهٔ بزرگی کم کرد بدون اینکه خروجی بدتر بشه، چون بیشترِ فراخوانی‌ها ارزان و قابلِ اصلاحن.</p>
+
+      <h2>واقعاً چی خراب می‌شه</h2>
+      <p>سه حالتِ شکست مدام تکرار می‌شن.</p>
+      <ol>
+        <li><strong>برشِ خاموش.</strong> پنجرهٔ context پر می‌شه، مدل اولِ دستورالعمل‌ها رو می‌ندازه و جواب سالم به نظر می‌رسه. تعدادِ توکن و اسمِ مدل رو با هر فراخوانی لاگ کن.</li>
+        <li><strong>فراخوانیِ ابزار روی مدل‌های کوچیک.</strong> یک مدل ۷B می‌تونه یک ابزار رو قابل‌اعتماد صدا بزنه. چهار تا بهش بدی، شروع می‌کنه به ساختنِ آرگومان‌های الکی.</li>
+        <li><strong>نبودِ ارزیابی.</strong> اگه هیچ‌وقت ننوشتی «درست» برای ده نمونه یعنی چی، نمی‌تونی تشخیص بدی مدلِ رایگان بدتره یا فقط متفاوت.</li>
+      </ol>
+
+      <h2>نکته</h2>
+      <p>بدون کارت اجرا کردن به معنیِ ارزون بودن به هر قیمتی نیست. به این معنیه که بخش‌های جالبِ پشته زیرِ کنترلِ خودت بمونن. مدل‌های محلی خصوصی‌ان، قابلِ پیش‌بینی‌ان و همیشه در دسترس. سطح‌های رایگان مواردِ سخت رو پوشش می‌دن. و یک روتر بهت می‌گه کدوم رو لازم داری.</p>
+      <p>هزینه صفر نیست: تأخیر، RAM و توجه. ولی این‌ها هزینه‌هایی‌ان که می‌تونی براشون بودجه بذاری و اجازهٔ هیچ‌کس رو نمی‌خوان.</p>
+    </article>
+
+    <div class="post-foot">
+      <p class="t-en">Written by siaacode. Built from notes on a 16 GB laptop.</p>
+      <p class="t-fa">نوشتهٔ سیااکد. بر اساس یادداشت‌های یک لپ‌تاپ ۱۶ گیگی.</p>
+      <a class="btn btn--small" href="index.html">
+        <span class="t-en">More posts</span><span class="t-fa">نوشته‌های بیشتر</span>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="../index.html">SiaCode<span class="brand-dot">.</span></a>
+      <p class="t-en">Built by hand. No framework, no build step.</p>
+      <p class="t-fa">دستی ساخته شده. بدون فریمورک و بدون مرحلهٔ بیلد.</p>
+    </div>
+
+    <div class="foot-col">
+      <h3 class="t-en">Elsewhere</h3><h3 class="t-fa">جای‌های دیگر</h3>
+      <ul>
+        <li><a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a href="mailto:siaacode@gmail.com">Email</a></li>
+      </ul>
+    </div>
+
+    <div class="foot-col">
+      <h3 class="t-en">On this site</h3><h3 class="t-fa">در این سایت</h3>
+      <ul>
+        <li><a href="../index.html#work"><span class="t-en">Work</span><span class="t-fa">کارها</span></a></li>
+        <li><a href="../index.html#reels"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a></li>
+        <li><a href="index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a></li>
+        <li><a href="../index.html#contact"><span class="t-en">Contact</span><span class="t-fa">تماس</span></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot-bottom">
+    <span>© <span data-year>2026</span> siaacode</span>
+    <span class="t-en">Tehran, Iran</span><span class="t-fa">تهران، ایران</span>
+  </div>
+</footer>
+
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>
