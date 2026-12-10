@@ -6,8 +6,8 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <title>SiaCode — field notes</title>
 <style>
-@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Instrument;src:url(assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Instrument;src:url(assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
 :root{--paper:#f3efe4;--ink:#1d2a21;--sage:#6f7d68;--line:#d4cdba;--clay:#b45a2a;--pad:clamp(20px,5vw,64px)}
@@ -21,7 +21,7 @@ header.top{display:flex;justify-content:space-between;align-items:baseline;paddi
 .brand b{color:var(--clay)}
 .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);padding:clamp(38px,6vw,78px) 0 20px;align-items:end}
 .label{font:11px/1 Mono,monospace;letter-spacing:.1em;color:var(--sage);margin:0 0 18px}
-h1{font:400 clamp(46px,6.4vw,88px)/.98 Serif,Georgia,serif;margin:0;letter-spacing:-.02em}
+h1{font:400 clamp(46px,6.4vw,88px)/.98 Instrument,Georgia,serif;margin:0;letter-spacing:-.02em}
 h1 em{font-style:italic;color:var(--clay)}
 .intro{max-width:40ch;margin:26px 0 0;color:#4b544a}
 .intro strong{color:var(--ink);font-weight:600}
@@ -34,12 +34,12 @@ figure.plate{margin:0}
 figcaption{display:flex;justify-content:space-between;gap:10px;font:10.5px/1.4 Mono,monospace;color:var(--sage);margin-top:10px}
 section{padding:clamp(34px,5vw,60px) 0}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
-.sec-head h2{font:400 22px/1 Serif,Georgia,serif;margin:0}
+.sec-head h2{font:400 22px/1 Instrument,Georgia,serif;margin:0}
 .sec-head span{font:10.5px/1 Mono,monospace;color:var(--sage)}
 .collected{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
 .item{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
 .item .n{font:10.5px/1.6 Mono,monospace;color:var(--sage)}
-.item h3{font:400 24px/1.15 Serif,Georgia,serif;margin:0}
+.item h3{font:400 24px/1.15 Instrument,Georgia,serif;margin:0}
 .item .y{font:10.5px/1.6 Mono,monospace;color:var(--sage)}
 .item:hover h3{color:var(--clay)}
 .log{max-width:660px}

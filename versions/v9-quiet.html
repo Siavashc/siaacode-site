@@ -6,8 +6,8 @@
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 <title>SiaCode — quiet</title>
 <style>
-@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Instrument;src:url(assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Instrument;src:url(assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
 @font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
 :root{--bg:#0d0d0c;--ink:#efece1;--mute:#8c877a;--gold:#b99a4a;--line:#24231f;--pad:clamp(20px,5vw,60px)}
@@ -21,11 +21,11 @@ main{display:flex;flex-direction:column;align-items:center;text-align:center;pad
 .tick{width:1px;height:52px;background:linear-gradient(var(--gold),transparent);margin-bottom:26px}
 .portrait{width:min(58vw,264px);height:auto;display:block;margin-bottom:26px;filter:contrast(1.02)}
 .portrait img{display:block;width:100%;height:auto}
-h1{font:400 clamp(52px,9vw,86px)/.95 Serif,Georgia,serif;letter-spacing:-.025em;margin:0}
+h1{font:400 clamp(52px,9vw,86px)/.95 Instrument,Georgia,serif;letter-spacing:-.025em;margin:0}
 h1 em{font-style:italic;color:var(--gold)}
 .line{margin:16px 0 0;color:var(--mute);max-width:38ch;font-size:15.5px}
 .line b{color:var(--ink);font-weight:400}
-.quote{margin:34px 0 0;font:400 clamp(18px,2.4vw,24px)/1.45 Serif,Georgia,serif;color:#cfc9ba;max-width:30ch}
+.quote{margin:34px 0 0;font:400 clamp(18px,2.4vw,24px)/1.45 Instrument,Georgia,serif;color:#cfc9ba;max-width:30ch}
 .quote i{color:var(--gold)}
 nav.links{display:flex;gap:24px;margin:34px 0 0;font:10.5px/1 Mono,monospace;letter-spacing:.12em}
 nav.links a{border-bottom:1px solid #343128;padding-bottom:4px}
@@ -34,7 +34,7 @@ hr{border:0;border-top:1px solid var(--line);width:100%;margin:clamp(48px,9vh,84
 .work{width:100%;text-align:left;margin-top:8px}
 .work h2{font:10.5px/1 Mono,monospace;letter-spacing:.16em;color:var(--mute);font-weight:400;margin:22px 0 6px}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
-.row h3{font:400 23px/1.2 Serif,Georgia,serif;margin:0;letter-spacing:-.01em;font-weight:400}
+.row h3{font:400 23px/1.2 Instrument,Georgia,serif;margin:0;letter-spacing:-.01em;font-weight:400}
 .row span{font:10.5px/1 Mono,monospace;color:var(--mute);letter-spacing:.08em}
 .row:hover h3{color:var(--gold)}
 footer{margin-top:clamp(40px,7vh,68px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:10.5px/1.6 Mono,monospace;letter-spacing:.08em;color:var(--mute)}
