@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiaCode — selected works</title>
+<style>
+@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Disp;src:url(../assets/fonts/Bricolage-700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--paper:#f1ece0;--ink:#171510;--muted:#6f6a5d;--rule:#cfc7b6;--accent:#b23a1e;--pad:clamp(20px,4vw,56px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.62 Text,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:var(--paper)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+header.top{display:flex;justify-content:space-between;align-items:baseline;padding:28px 0 18px;border-bottom:1px solid var(--rule)}
+.brand{font:700 20px/1 Disp,sans-serif;letter-spacing:-.03em}
+.brand i{font-style:normal;color:var(--accent)}
+.meta{font:11.5px/1.4 Mono,monospace;color:var(--muted);text-align:right;letter-spacing:.02em}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);padding:clamp(36px,6vw,76px) 0 clamp(40px,6vw,84px);align-items:start}
+.kicker{font:11.5px/1 Mono,monospace;color:var(--accent);margin:0 0 18px;letter-spacing:.04em}
+h1{font:400 clamp(54px,8.2vw,118px)/.94 Serif,Georgia,serif;letter-spacing:-.025em;margin:0}
+h1 em{font-style:italic;color:var(--accent)}
+.dek{max-width:34ch;margin:26px 0 0;color:var(--muted);font-size:16px;line-height:1.65}
+.lede{margin:30px 0 0;max-width:46ch}
+.links{margin-top:28px;display:flex;flex-wrap:wrap;gap:20px;font:11.5px/1 Mono,monospace}
+.links a{border-bottom:1px solid var(--rule);padding-bottom:4px}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.plate{position:relative}
+.plate .frame{border:1px solid var(--ink);padding:10px;background:#ece5d5}
+.plate img{display:block;width:100%;height:auto;filter:contrast(1.02)}
+.plate figcaption{display:flex;justify-content:space-between;gap:12px;font:10.5px/1.4 Mono,monospace;color:var(--muted);margin-top:10px}
+.plate .frame{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}
+.in .plate .frame{clip-path:inset(0)}
+.rule{height:1px;background:var(--rule);transform:scaleX(0);transform-origin:0 50%;transition:transform 1s cubic-bezier(.7,0,.2,1)}
+.in .rule{transform:scaleX(1)}
+section.work{padding:8px 0 0}
+.sec-line{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0 12px;border-bottom:1px solid var(--ink)}
+.sec-line h2{font:700 13px/1 Mono,monospace;letter-spacing:.08em;margin:0}
+.sec-line span{font:11.5px/1 Mono,monospace;color:var(--muted)}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr) 180px 120px;gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--rule);transition:padding .35s ease,color .2s}
+.row:hover{padding-left:10px;color:var(--accent)}
+.row .no{font:11.5px/1 Mono,monospace;color:var(--muted)}
+.row h3{font:400 clamp(26px,3.4vw,40px)/1.05 Serif,Georgia,serif;margin:0;letter-spacing:-.01em}
+.row .kind{font:11.5px/1.5 Mono,monospace;color:var(--muted)}
+.row .state{font:11.5px/1.5 Mono,monospace;color:var(--muted);text-align:right}
+.row:hover .state,.row:hover .kind{color:var(--accent)}
+.foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:50px 0 70px;border-top:1px solid var(--ink);margin-top:58px;font-size:13px}
+.foot h3{font:11.5px/1 Mono,monospace;letter-spacing:.06em;margin:0 0 10px;color:var(--muted)}
+.foot a{border-bottom:1px solid var(--rule)}
+.foot a:hover{color:var(--accent);border-color:var(--accent)}
+.foot p{margin:0;color:var(--muted);max-width:30ch}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:36px}
+  .plate{max-width:420px}
+  .row{grid-template-columns:44px minmax(0,1fr);row-gap:6px}
+  .row .kind{grid-column:2}
+  .row .state{grid-column:2;text-align:left}
+}
+@media (max-width:620px){
+  .foot{grid-template-columns:1fr;gap:22px}
+  .meta{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html">SiaCode<i>.</i></a>
+    <div class="meta">selected works<br>2019&ndash;2026</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="kicker">developer &amp; editor — tehran</p>
+        <h1>Small software,<br><em>made slowly.</em></h1>
+        <p class="dek">I’m Siavash. I build offline apps, browser games and local AI tools, then film the making of them.</p>
+        <p class="lede">Most of it happens alone, at night, on a laptop that has seen better days. The work is deliberately small: one clear idea, finished, shipped, and shown to people without a login screen in the way.</p>
+        <div class="links">
+          <a href="../projects.html">Projects</a>
+          <a href="../writing/index.html">Writing</a>
+          <a href="mailto:siaacode@gmail.com">Email</a>
+          <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <figure class="plate">
+        <div class="frame"><img src="assets/portrait-halftone.png" alt="Halftone print of Siavash, the developer behind SiaCode" width="829" height="1000"></div>
+        <figcaption><span>fig. 01 — the author</span><span>Tehran, 2026</span></figcaption>
+      </figure>
+    </section>
+
+    <div class="rule"></div>
+
+    <section class="work" aria-label="Selected work">
+      <div class="sec-line"><h2>index</h2><span>four things, still in use</span></div>
+      <a class="row" href="../projects.html#siatify">
+        <span class="no">01</span><h3>Siatify</h3><span class="kind">offline player</span><span class="state">shipped</span>
+      </a>
+      <a class="row" href="../projects.html#games">
+        <span class="no">02</span><h3>3D games</h3><span class="kind">browser, no engine</span><span class="state">playable</span>
+      </a>
+      <a class="row" href="../projects.html#ai">
+        <span class="no">03</span><h3>AI tools</h3><span class="kind">local models</span><span class="state">in use</span>
+      </a>
+      <a class="row" href="../projects.html#motion">
+        <span class="no">04</span><h3>Motion</h3><span class="kind">reels &amp; short film</span><span class="state">ongoing</span>
+      </a>
+    </section>
+
+    <footer class="foot">
+      <div><h3>elsewhere</h3><p><a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a><br><a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a></p></div>
+      <div><h3>say hello</h3><p><a href="mailto:siaacode@gmail.com">siaacode@gmail.com</a></p></div>
+      <div><h3>colophon</h3><p>Set in Instrument Serif and Plex. Built by hand, no framework, no build step.</p></div>
+    </footer>
+  </main>
+</div>
+<script>
+  document.documentElement.classList.add('js');
+  requestAnimationFrame(function(){ document.body.classList.add('in'); });
+</script>
+</body>
+</html>

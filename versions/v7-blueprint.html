@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiaCode — specimen sheet</title>
+<style>
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Disp;src:url(../assets/fonts/Bricolage-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--bg:#061726;--bg2:#082036;--line:rgba(128,190,255,.18);--soft:rgba(128,190,255,.09);--blue:#a9d4ff;--ink:#e6f2ff;--mute:#6f93b4;--yellow:#ffd400}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 Text,sans-serif;
+  background-image:
+    linear-gradient(var(--soft) 1px,transparent 1px),
+    linear-gradient(90deg,var(--soft) 1px,transparent 1px),
+    linear-gradient(rgba(128,190,255,.05) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(128,190,255,.05) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,3.4vw,44px) 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0 14px;border-bottom:1px solid var(--line);font:10.5px/1.4 Mono,monospace;color:var(--mute);letter-spacing:.08em}
+header .brand{color:var(--ink);letter-spacing:.02em}
+header a:hover{color:var(--yellow)}
+h1{font:500 clamp(34px,5vw,64px)/1 Disp,sans-serif;letter-spacing:-.03em;margin:clamp(28px,4vw,48px) 0 6px}
+.sub{color:var(--mute);max-width:52ch;margin:0 0 26px}
+.sub b{color:var(--blue);font-weight:400}
+.sheet{position:relative;border:1px solid var(--line);background:rgba(6,20,34,.55);padding:clamp(18px,3vw,34px);overflow:hidden}
+.sheet .tag{position:absolute;top:0;left:0;background:var(--yellow);color:#061726;font:10px/1 Mono,monospace;padding:6px 9px;letter-spacing:.06em}
+.sheet .rev{position:absolute;top:0;right:0;font:9.5px/1 Mono,monospace;color:var(--mute);padding:7px 9px;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}
+.scan{position:absolute;left:0;right:0;height:1px;background:rgba(255,212,0,.28);animation:scan 11s linear infinite}
+@keyframes scan{from{top:12%}to{top:92%}}
+.stage{position:relative;display:flex;justify-content:center;padding:7vh 0 5vh}
+.stage img{width:min(46vw,420px);height:auto;display:block;filter:drop-shadow(0 0 22px rgba(60,150,255,.10))}
+.dim{position:absolute;border:1px solid rgba(128,190,255,.25);pointer-events:none}
+.dim.h{left:calc(50% - min(24vw,230px));right:calc(50% - min(24vw,230px));top:calc(7vh - 12px);border-width:1px 0 0 0}
+.dim.v{top:7vh;bottom:5vh;left:calc(50% - min(24vw,230px) - 12px);border-width:0 0 0 1px}
+.note{position:absolute;font:9.5px/1.5 Mono,monospace;color:var(--blue);letter-spacing:.04em;max-width:150px}
+.note b{display:block;color:var(--mute);font-weight:400;letter-spacing:.12em;font-size:8.5px}
+.note::after{content:"";position:absolute;background:var(--line)}
+.n1{left:3%;top:24%}.n1::after{width:8vw;height:1px;right:-8vw;top:8px}
+.n2{right:2%;top:31%;text-align:right}.n2::after{width:7vw;height:1px;left:-7vw;top:8px}
+.n3{left:6%;bottom:16%}.n3::after{width:9vw;height:1px;right:-9vw;top:8px}
+.n4{right:4%;bottom:22%;text-align:right}.n4::after{width:8vw;height:1px;left:-8vw;top:8px}
+.plate{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:10px;font:9.5px/1.4 Mono,monospace;color:var(--mute)}
+.spec{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--line);border-top:0}
+.spec div{padding:12px 14px;border-left:1px solid var(--line)}
+.spec div:first-child{border-left:0}
+.spec b{display:block;font:8.5px/1.6 Mono,monospace;color:var(--mute);letter-spacing:.16em;font-weight:400}
+.spec span{font:12px/1.6 Mono,monospace;color:var(--ink)}
+h2{font:500 12px/1 Mono,monospace;letter-spacing:.14em;color:var(--mute);margin:44px 0 10px;font-weight:400}
+.table{border-top:1px solid var(--line)}
+.trow{display:grid;grid-template-columns:60px minmax(0,1fr) 220px 90px;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.trow .no{font:10px/1.5 Mono,monospace;color:var(--mute)}
+.trow h3{font:500 clamp(19px,2.2vw,26px)/1.1 Disp,sans-serif;margin:0;letter-spacing:-.01em}
+.trow .type{font:10.5px/1.6 Mono,monospace;color:var(--mute)}
+.trow .st{font:10px/1.6 Mono,monospace;color:var(--yellow);text-align:right}
+.trow:hover h3{color:var(--blue)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font:10px/1.6 Mono,monospace;color:var(--mute)}
+.foot a:hover{color:var(--yellow)}
+@media (max-width:860px){
+  .note,.dim{display:none}
+  .stage img{width:min(70vw,380px)}
+  .spec{grid-template-columns:1fr 1fr}
+  .spec div{border-top:1px solid var(--line)}
+  .trow{grid-template-columns:44px 1fr;row-gap:2px}
+  .trow .type{grid-column:2}
+  .trow .st{grid-column:2;text-align:left}
+}
+@media (prefers-reduced-motion:reduce){.scan{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html">SIACODE / DRAWING OFFICE</a>
+    <span>DWG NO. SC-001</span>
+    <span>REV 2026.12</span>
+  </header>
+
+  <main>
+    <h1>Siavash — specimen sheet</h1>
+    <p class="sub">One subject. <b>Developer and editor</b>, working alone in Tehran. Software drawn small, built to run without a connection, then filmed.</p>
+
+    <section class="sheet" aria-label="Subject drawing">
+      <span class="tag">SUBJECT 001</span>
+      <span class="rev">SCALE 1:1 · SHEET 1/1</span>
+      <span class="scan" aria-hidden="true"></span>
+      <div class="stage">
+        <span class="dim h" aria-hidden="true"></span>
+        <span class="dim v" aria-hidden="true"></span>
+        <img src="assets/portrait-edges.png" alt="Line drawing of Siavash, the developer behind SiaCode" width="950" height="1146">
+        <p class="note n1"><b>SUBJECT</b>Siavash<br>35.6892° N, 51.3890° E</p>
+        <p class="note n2"><b>ROLE</b>Developer<br>Editor</p>
+        <p class="note n3"><b>MEDIUM</b>Code, film<br>No framework</p>
+        <p class="note n4"><b>STATUS</b>Available for<br>small builds</p>
+      </div>
+      <div class="plate"><span>FIG. 01 — HEAD, FRONT ELEVATION</span><span>UNITS: PX · TOLERANCE: HUMAN</span></div>
+    </section>
+
+    <div class="spec">
+      <div><b>SUBJECT</b><span>Siavash</span></div>
+      <div><b>ROLE</b><span>Developer, editor</span></div>
+      <div><b>ORIGIN</b><span>Tehran, Iran</span></div>
+      <div><b>MEDIUM</b><span>Code, film</span></div>
+      <div><b>STATUS</b><span>Open</span></div>
+    </div>
+
+    <h2>SCHEDULE OF WORKS</h2>
+    <section class="table" aria-label="Schedule of works">
+      <a class="trow" href="../projects.html#siatify"><span class="no">01</span><h3>Siatify</h3><span class="type">offline music player</span><span class="st">SHIPPED</span></a>
+      <a class="trow" href="../projects.html#games"><span class="no">02</span><h3>3D games</h3><span class="type">browser, no engine</span><span class="st">PLAYABLE</span></a>
+      <a class="trow" href="../projects.html#ai"><span class="no">03</span><h3>AI tools</h3><span class="type">local models</span><span class="st">IN USE</span></a>
+      <a class="trow" href="../projects.html#motion"><span class="no">04</span><h3>Motion</h3><span class="type">reels and short film</span><span class="st">ONGOING</span></a>
+    </section>
+
+    <footer class="foot">
+      <span>Drawn in Tehran. No framework, no build step.</span>
+      <span><a href="mailto:siaacode@gmail.com">siaacode@gmail.com</a> · <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a> · <a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a></span>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

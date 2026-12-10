@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiaCode — build / film</title>
+<style>
+@font-face{font-family:Wide;src:url(../assets/fonts/Syne-800.woff2) format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-500.woff2) format('woff2');font-weight:500;font-display:swap}
+:root{--black:#0a0a09;--yellow:#ffd400;--ink:#f1eee3;--pad:clamp(18px,3.2vw,44px)}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--black);color:var(--ink);font:14px/1.6 Text,sans-serif;overflow:hidden}
+a{color:inherit;text-decoration:none}
+.split{position:relative;height:100vh;--s:55%;overflow:hidden}
+.panel{position:absolute;inset:0}
+.panel.left{background:var(--black);clip-path:inset(0 calc(100% - var(--s)) 0 0)}
+.panel.right{background:var(--yellow);clip-path:inset(0 0 0 var(--s))}
+.layer{position:absolute;inset:0;pointer-events:none}
+.layer.lclip{clip-path:inset(0 calc(100% - var(--s)) 0 0)}
+.layer.rclip{clip-path:inset(0 0 0 var(--s))}
+.portrait{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);height:min(58vh,560px)}
+.portrait img{display:block;height:100%;width:auto}
+.name{position:absolute;left:0;right:0;top:7vh;text-align:center;font:800 clamp(56px,13.5vw,196px)/.86 Wide,sans-serif;letter-spacing:-.05em;white-space:nowrap}
+.layer.lclip .name{color:var(--ink)}
+.layer.rclip .name{color:#0a0a09}
+.tag{position:absolute;left:var(--pad);top:calc(7vh + clamp(56px,13.5vw,196px));font:10px/1 Mono,monospace;letter-spacing:.18em}
+.layer.lclip .tag{color:#8d887a}
+.layer.rclip .tag{color:rgba(10,10,9,.55);right:var(--pad);left:auto}
+.content{position:absolute;bottom:clamp(22px,5vh,48px);z-index:3;width:min(27vw,320px)}
+.content.left{left:var(--pad);color:var(--ink)}
+.content.right{right:var(--pad);color:#0a0a09;text-align:right}
+.content h2{font:10px/1 Mono,monospace;letter-spacing:.2em;margin:0 0 12px;color:inherit;opacity:.55;font-weight:400}
+.content ul{list-style:none;margin:0 0 14px;padding:0}
+.content li{border-top:1px solid rgba(241,238,227,.14);padding:7px 0;font-size:13px}
+.content.right li{border-color:rgba(10,10,9,.2)}
+.content li span{opacity:.55;font:10px/1 Mono,monospace;margin-left:6px}
+.content a.more{display:inline-block;border-bottom:1px solid currentColor;padding-bottom:2px;font:10px/1 Mono,monospace;letter-spacing:.1em}
+.content a.more:hover{opacity:.6}
+.content p{margin:0 0 10px;font-size:13px;opacity:.75;max-width:26ch}
+.content.right p{margin-left:auto}
+.divider{position:absolute;top:0;bottom:0;left:var(--s);width:2px;background:#0a0a09;z-index:4;cursor:ew-resize;touch-action:none}
+.divider::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:52px;transform:translate(-50%,-50%);background:var(--yellow);border:2px solid #0a0a09;border-radius:14px;box-shadow:0 0 0 4px rgba(10,10,9,.08)}
+.divider:focus-visible{outline:none}
+.divider:focus-visible::after{box-shadow:0 0 0 5px rgba(255,212,0,.5)}
+.grip{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;pointer-events:none;display:flex;flex-direction:column;gap:3px}
+.grip i{width:10px;height:1.5px;background:#0a0a09}
+.hint{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:5;font:9.5px/1 Mono,monospace;letter-spacing:.14em;color:rgba(10,10,9,.5);pointer-events:none;white-space:nowrap}
+@media (max-width:900px){.content{width:30vw}}
+@media (max-width:820px){
+  body{overflow:auto}
+  .split{height:auto;overflow:visible;padding:26px var(--pad) 0;background:var(--black)}
+  .panel,.layer,.divider,.grip,.hint{display:none}
+  .mobile-head{display:block;text-align:center}
+  .mobile-head .name2{font:800 clamp(36px,12vw,84px)/.9 Wide,sans-serif;letter-spacing:-.06em;color:var(--ink);margin:6px 0 0}
+  .mobile-head img{display:block;width:min(64vw,300px);height:auto;margin:14px auto 0}
+  .content{position:static;width:auto;margin:26px 0 0}
+  .content.left{color:var(--ink)}
+  .content.right{color:#0a0a09;background:var(--yellow);margin:34px calc(-1 * var(--pad)) 0;padding:26px var(--pad) 30px;text-align:left}
+  .content.right p{margin-left:0}
+  .content ul{max-width:420px}
+}
+@media (min-width:821px){.mobile-head{display:none}}
+</style>
+</head>
+<body>
+<div class="split" id="split">
+
+  <div class="panel left"></div>
+  <div class="panel right"></div>
+
+  <div class="layer lclip" aria-hidden="true">
+    <div class="portrait"><img src="assets/portrait-duotone.webp" alt=""></div>
+    <div class="name">SIAVASH</div>
+    <div class="tag">CODE / BUILD</div>
+  </div>
+  <div class="layer rclip" aria-hidden="true">
+    <div class="portrait"><img src="../assets/img/siavash.webp" alt=""></div>
+    <div class="name">SIAVASH</div>
+    <div class="tag">FILM / EDIT</div>
+  </div>
+
+  <div class="mobile-head" aria-hidden="true">
+    <p class="name2">SIAVASH</p>
+    <img src="../assets/img/siavash.webp" alt="">
+  </div>
+
+  <div class="content left">
+    <h2>BUILD</h2>
+    <ul>
+      <li><a href="../projects.html#siatify">Siatify</a> <span>offline player</span></li>
+      <li><a href="../projects.html#games">3D games</a> <span>browser</span></li>
+      <li><a href="../projects.html#ai">AI tools</a> <span>local models</span></li>
+    </ul>
+    <a class="more" href="../projects.html">ALL PROJECTS</a>
+  </div>
+
+  <div class="content right">
+    <h2>FILM</h2>
+    <p>Short reels about the making of the software. One build, one idea, under a minute.</p>
+    <a class="more" href="https://instagram.com/siaacode" target="_blank" rel="noopener">@SIACODE</a>
+    <h2 style="margin-top:18px">SAY HELLO</h2>
+    <p><a class="more" href="mailto:siaacode@gmail.com">SIAACODE@GMAIL.COM</a></p>
+  </div>
+
+  <div class="divider" id="divider" role="slider" tabindex="0" aria-label="Split position" aria-valuemin="36" aria-valuemax="64" aria-valuenow="55"></div>
+  <span class="grip" aria-hidden="true"><i></i><i></i><i></i></span>
+  <p class="hint">DRAG THE LINE</p>
+</div>
+
+<script>
+(function(){
+  var split=document.getElementById('split');
+  var divider=document.getElementById('divider');
+  var grip=document.querySelector('.grip');
+  var value=55;
+  var dragging=false;
+  function set(v){
+    value=Math.max(36,Math.min(64,v));
+    split.style.setProperty('--s', value+'%');
+    divider.setAttribute('aria-valuenow', Math.round(value));
+  }
+  function place(){ grip.style.left=value+'%'; grip.style.top='50%'; grip.style.bottom='auto'; }
+  set(55); place();
+  divider.addEventListener('pointerdown',function(e){
+    if(window.innerWidth<=820) return;
+    dragging=true; divider.setPointerCapture(e.pointerId);
+    e.preventDefault();
+  });
+  divider.addEventListener('pointermove',function(e){
+    if(!dragging) return;
+    set(e.clientX/innerWidth*100); place();
+  });
+  function end(e){ dragging=false; try{ divider.releasePointerCapture(e.pointerId); }catch(err){} }
+  divider.addEventListener('pointerup',end);
+  divider.addEventListener('pointercancel',end);
+  divider.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){ set(value-2); place(); e.preventDefault(); }
+    if(e.key==='ArrowRight'){ set(value+2); place(); e.preventDefault(); }
+  });
+  // the grip is a flex stack; position it on the divider
+  grip.style.position='absolute';
+  grip.style.left='50%';
+})();
+</script>
+</body>
+</html>

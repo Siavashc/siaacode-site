@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiaCode — field notes</title>
+<style>
+@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--paper:#f3efe4;--ink:#1d2a21;--sage:#6f7d68;--line:#d4cdba;--clay:#b45a2a;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.66 Text,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--clay);color:var(--paper)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+header.top{display:flex;justify-content:space-between;align-items:baseline;padding:26px 0 14px;font:11.5px/1 Mono,monospace;color:var(--sage);border-bottom:1px solid var(--line)}
+.brand{color:var(--ink);font:700 19px/1 Text,sans-serif;letter-spacing:-.02em}
+.brand b{color:var(--clay)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);padding:clamp(38px,6vw,78px) 0 20px;align-items:end}
+.label{font:11px/1 Mono,monospace;letter-spacing:.1em;color:var(--sage);margin:0 0 18px}
+h1{font:400 clamp(46px,6.4vw,88px)/.98 Serif,Georgia,serif;margin:0;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--clay)}
+.intro{max-width:40ch;margin:26px 0 0;color:#4b544a}
+.intro strong{color:var(--ink);font-weight:600}
+.links{margin-top:26px;display:flex;flex-wrap:wrap;gap:18px;font:11.5px/1 Mono,monospace}
+.links a{border-bottom:1px solid var(--line);padding-bottom:4px}
+.links a:hover{color:var(--clay);border-color:var(--clay)}
+figure.plate{margin:0}
+.plate .bg{border-radius:240px 240px 10px 10px;background:#dde1d2;border:1px solid #c9cfbc;padding:18px 18px 0;overflow:hidden}
+.plate img{display:block;width:100%;height:auto;transform:translateY(2%)}
+figcaption{display:flex;justify-content:space-between;gap:10px;font:10.5px/1.4 Mono,monospace;color:var(--sage);margin-top:10px}
+section{padding:clamp(34px,5vw,60px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+.sec-head h2{font:400 22px/1 Serif,Georgia,serif;margin:0}
+.sec-head span{font:10.5px/1 Mono,monospace;color:var(--sage)}
+.collected{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px}
+.item{display:grid;grid-template-columns:26px 1fr auto;gap:12px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.item .n{font:10.5px/1.6 Mono,monospace;color:var(--sage)}
+.item h3{font:400 24px/1.15 Serif,Georgia,serif;margin:0}
+.item .y{font:10.5px/1.6 Mono,monospace;color:var(--sage)}
+.item:hover h3{color:var(--clay)}
+.log{max-width:660px}
+.entry{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:12px 0;border-bottom:1px dotted var(--line);font-size:14.5px;color:#4b544a}
+.entry time{font:10.5px/1.8 Mono,monospace;color:var(--sage)}
+.entry b{color:var(--ink);font-weight:600}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;padding:34px 0 64px;border-top:1px solid var(--ink);margin-top:20px;font-size:13px;color:#4b544a}
+.foot a{border-bottom:1px solid var(--line)}
+.foot a:hover{color:var(--clay);border-color:var(--clay)}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:30px}
+  .plate{max-width:420px;order:-1}
+  .plate .bg{border-radius:200px 200px 10px 10px}
+  .collected{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .entry{grid-template-columns:1fr;gap:2px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html">SiaCode<b>.</b></a>
+    <span>field notes — 2026</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="label">SPECIMEN 001 / HOMO FABRICANS</p>
+        <h1>Notes from a <em>desk</em> in Tehran.</h1>
+        <p class="intro">I’m Siavash. I make <strong>offline apps, browser games and local AI tools</strong>, then film the making of them. Everything is built by hand, shipped small, and kept running.</p>
+        <div class="links">
+          <a href="../projects.html">Projects</a>
+          <a href="../writing/index.html">Writing</a>
+          <a href="mailto:siaacode@gmail.com">Email</a>
+          <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <figure class="plate">
+        <div class="bg"><img src="../assets/img/siavash.webp" alt="Siavash, the developer and editor behind SiaCode" width="950" height="1146"></div>
+        <figcaption><span>plate i — the author at his desk</span><span>35.68° N, 51.38° E</span></figcaption>
+      </figure>
+    </section>
+
+    <section aria-label="Collected work">
+      <div class="sec-head"><h2>Collected work</h2><span>four, still in use</span></div>
+      <div class="collected">
+        <a class="item" href="../projects.html#siatify"><span class="n">i</span><h3>Siatify</h3><span class="y">2024 —</span></a>
+        <a class="item" href="../projects.html#games"><span class="n">ii</span><h3>3D games</h3><span class="y">2023 —</span></a>
+        <a class="item" href="../projects.html#ai"><span class="n">iii</span><h3>AI tools</h3><span class="y">2025 —</span></a>
+        <a class="item" href="../projects.html#motion"><span class="n">iv</span><h3>Motion</h3><span class="y">2026 —</span></a>
+      </div>
+    </section>
+
+    <section aria-label="Field log">
+      <div class="sec-head"><h2>Field log</h2><span>recent entries</span></div>
+      <div class="log">
+        <div class="entry"><time>nov 2026</time><p><b>Siatify 1.2.</b> Offline playback that survives a dead connection, on the phone it was built for.</p></div>
+        <div class="entry"><time>oct 2026</time><p><b>A runner, in a browser.</b> No engine, no build step; just a fixed camera and a lot of retries.</p></div>
+        <div class="entry"><time>sep 2026</time><p><b>Local models, no card.</b> Routing the cheap work offline and saving the hard calls for something bigger.</p></div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>Built in Tehran. No framework, no build step.</span>
+      <span><a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a> · <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:siaacode@gmail.com">siaacode@gmail.com</a></span>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

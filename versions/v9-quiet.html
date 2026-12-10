@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SiaCode — quiet</title>
+<style>
+@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Serif;src:url(../assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--bg:#0d0d0c;--ink:#efece1;--mute:#8c877a;--gold:#b99a4a;--line:#24231f;--pad:clamp(20px,5vw,60px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 Text,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:26px var(--pad) 80px}
+header{display:flex;justify-content:space-between;align-items:center;font:10.5px/1 Mono,monospace;letter-spacing:.16em;color:var(--mute)}
+header a:hover{color:var(--gold)}
+main{display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:clamp(44px,9vh,96px)}
+.tick{width:1px;height:52px;background:linear-gradient(var(--gold),transparent);margin-bottom:26px}
+.portrait{width:min(58vw,264px);height:auto;display:block;margin-bottom:26px;filter:contrast(1.02)}
+.portrait img{display:block;width:100%;height:auto}
+h1{font:400 clamp(52px,9vw,86px)/.95 Serif,Georgia,serif;letter-spacing:-.025em;margin:0}
+h1 em{font-style:italic;color:var(--gold)}
+.line{margin:16px 0 0;color:var(--mute);max-width:38ch;font-size:15.5px}
+.line b{color:var(--ink);font-weight:400}
+.quote{margin:34px 0 0;font:400 clamp(18px,2.4vw,24px)/1.45 Serif,Georgia,serif;color:#cfc9ba;max-width:30ch}
+.quote i{color:var(--gold)}
+nav.links{display:flex;gap:24px;margin:34px 0 0;font:10.5px/1 Mono,monospace;letter-spacing:.12em}
+nav.links a{border-bottom:1px solid #343128;padding-bottom:4px}
+nav.links a:hover{color:var(--gold);border-color:var(--gold)}
+hr{border:0;border-top:1px solid var(--line);width:100%;margin:clamp(48px,9vh,84px) 0 0}
+.work{width:100%;text-align:left;margin-top:8px}
+.work h2{font:10.5px/1 Mono,monospace;letter-spacing:.16em;color:var(--mute);font-weight:400;margin:22px 0 6px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row h3{font:400 23px/1.2 Serif,Georgia,serif;margin:0;letter-spacing:-.01em;font-weight:400}
+.row span{font:10.5px/1 Mono,monospace;color:var(--mute);letter-spacing:.08em}
+.row:hover h3{color:var(--gold)}
+footer{margin-top:clamp(40px,7vh,68px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:10.5px/1.6 Mono,monospace;letter-spacing:.08em;color:var(--mute)}
+footer a:hover{color:var(--gold)}
+@media (max-width:520px){
+  main{padding-top:36px}
+  .tick{height:36px}
+  .line{font-size:14.5px}
+  nav.links{gap:16px;flex-wrap:wrap;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a href="index.html">SIACODE</a><span>TEHRAN, IRAN</span></header>
+  <main>
+    <span class="tick" aria-hidden="true"></span>
+    <div class="portrait"><img src="../assets/img/siavash.webp" alt="Siavash, developer and editor behind SiaCode" width="950" height="1146"></div>
+    <h1>Siavash</h1>
+    <p class="line"><b>Developer and editor.</b> Small software, made alone, mostly at night.</p>
+    <p class="quote">“If it doesn’t run <i>offline</i>, it isn’t finished.”</p>
+    <nav class="links" aria-label="Links">
+      <a href="../projects.html">PROJECTS</a>
+      <a href="../writing/index.html">WRITING</a>
+      <a href="mailto:siaacode@gmail.com">EMAIL</a>
+      <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">INSTAGRAM</a>
+    </nav>
+    <hr>
+    <section class="work" aria-label="Selected work">
+      <h2>SELECTED WORK</h2>
+      <a class="row" href="../projects.html#siatify"><h3>Siatify</h3><span>OFFLINE PLAYER — 2024</span></a>
+      <a class="row" href="../projects.html#games"><h3>3D games</h3><span>BROWSER — 2023</span></a>
+      <a class="row" href="../projects.html#ai"><h3>AI tools</h3><span>LOCAL MODELS — 2025</span></a>
+      <a class="row" href="../projects.html#motion"><h3>Motion</h3><span>REELS — 2026</span></a>
+    </section>
+    <footer>
+      <span>Available for small builds.</span>
+      <span><a href="https://t.me/siacode" target="_blank" rel="noopener">TELEGRAM</a> · <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">INSTAGRAM</a></span>
+    </footer>
+  </main>
+</div>
+</body>
+</html>
