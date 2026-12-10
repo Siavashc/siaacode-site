@@ -136,6 +136,26 @@ main{position:relative;z-index:2}
 }
 /* ---------- 3d code orbit (three.js) ---------- */
 .orbit3d{position:absolute;left:0;top:0;z-index:6;pointer-events:none}
+/* ---------- birds on the shoulder ---------- */
+.shoulder-birds{position:absolute;left:0;top:0;z-index:7;pointer-events:none}
+.bird{position:absolute;left:0;top:0;will-change:transform;filter:drop-shadow(0 2px 2px rgba(0,0,0,.4))}
+.bird svg{display:block;width:100%;height:100%;overflow:visible}
+.b-torso,.b-head{fill:#f2edde;stroke:rgba(10,8,4,.68);stroke-width:1.4}
+.b-tail{fill:#d9d2bf;stroke:rgba(10,8,4,.55);stroke-width:1.1}
+.b-wing{fill:#e7e0cd;stroke:rgba(10,8,4,.6);stroke-width:1.1;transform-box:fill-box;transform-origin:18% 68%;transform:rotate(6deg);animation:flap var(--flap,.2s) ease-in-out infinite alternate;animation-play-state:paused}
+.bird.flying .b-wing{animation-play-state:running}
+.bird.perched .b-wing{animation:none;transform:rotate(6deg)}
+.b-beak{fill:var(--yellow)}
+.b-legs,.b-feet{stroke:var(--yellow);stroke-width:1.5;fill:none;stroke-linecap:round}
+.b-eye{fill:#0b0a06}
+.bird.perched .b-body{animation:bob 3.2s ease-in-out infinite}
+@keyframes flap{from{transform:rotate(-30deg)}to{transform:rotate(24deg)}}
+@keyframes bob{50%{transform:translateY(-1px)}}
+@media (prefers-reduced-motion:reduce){
+  .b-wing,.bird.perched .b-body{animation:none!important}
+  .b-wing{transform:rotate(8deg)}
+}
+
 .hero.in .portrait img{animation:develop 1.7s cubic-bezier(.22,.61,.24,1) both}
 @keyframes develop{
   0%{opacity:0;filter:blur(7px) saturate(.45) brightness(.75)}
@@ -446,6 +466,7 @@ html[lang="fa"] .hero-copy{text-align:start}
           </div>
           <!-- 3D icon art: Microsoft Fluent Emoji, MIT License, https://github.com/microsoft/fluentui-emoji -->
           <canvas class="orbit3d" id="orbit3d" aria-hidden="true"></canvas>
+          <div class="shoulder-birds" id="shoulderBirds" aria-hidden="true"></div>
         </div>
         <div class="typing" aria-hidden="true"><span id="typed"></span></div>
         <p class="sr-only">سلام. من سیاوشم. این SiaCode است. به سایت من خوش آمدی.</p>
@@ -610,6 +631,7 @@ html[lang="fa"] .hero-copy{text-align:start}
 
 <script src="assets/vendor/three.min.js"></script>
 <script src="assets/js/orbit3d.js"></script>
+<script src="assets/js/birds.js"></script>
 <script>
 (function () {
   'use strict';
