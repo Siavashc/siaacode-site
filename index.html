@@ -14,6 +14,8 @@
 @font-face{font-family:"Plex Sans";src:url("assets/fonts/PlexSans-500.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Plex Mono";src:url("assets/fonts/PlexMono-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Syne";src:url("assets/fonts/Syne-800.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Vazir";src:url("assets/fonts/Vazirmatn-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Vazir";src:url("assets/fonts/Vazirmatn-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 
 :root{
   --bg:#080806; --bg-2:#0e0d09; --bg-3:#14120b;
@@ -67,6 +69,7 @@ main{position:relative;z-index:2}
 .top nav{display:flex;align-items:center;gap:clamp(12px,1.6vw,24px);margin-inline-start:auto}
 .top nav a{font-size:13px;color:var(--muted);text-decoration:underline;text-decoration-color:transparent;text-underline-offset:5px;white-space:nowrap;transition:color .2s,text-decoration-color .2s}
 .top nav a:hover,.top nav a.active{color:var(--yellow);text-decoration-color:var(--yellow)}
+.lang-switch{font-family:"Vazir","Plex Sans",sans-serif;font-size:13.5px}
 .menu-btn{display:none;width:38px;height:34px;border:1px solid var(--rule);align-items:center;justify-content:center;flex-direction:column;gap:5px;margin-inline-start:auto}
 .menu-btn span{display:block;width:16px;height:1px;background:var(--ink);transition:transform .2s,opacity .2s}
 .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(3px) rotate(45deg)}
@@ -130,6 +133,36 @@ main{position:relative;z-index:2}
   margin:-40% 0 0 -40%;border-radius:50%;
   background:radial-gradient(circle closest-side,rgba(255,224,118,.38),rgba(255,208,46,.14) 55%,rgba(255,212,0,0) 100%);
   opacity:0;will-change:transform,opacity;
+}
+/* ---------- 3d code chips orbiting the head ---------- */
+.orbit{position:absolute;inset:0;z-index:6;pointer-events:none;perspective:1000px}
+.code-chip{
+  position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;
+  offset-anchor:center;offset-rotate:0deg;offset-distance:var(--pos,0%);
+  animation:orbit var(--dur,28s) linear infinite;animation-delay:var(--d,0s);
+  transform-style:preserve-3d;
+}
+.code-chip.outer{offset-path:ellipse(42% 21% at 50% 25%)}
+.code-chip.inner{offset-path:ellipse(30% 15% at 50% 25%)}
+.code-chip.s{width:34px;height:34px;margin:-17px 0 0 -17px}
+.code-chip.b{width:54px;height:54px;margin:-27px 0 0 -27px}
+.code-chip .chip{
+  display:grid;place-items:center;width:100%;height:100%;
+  border:1px solid rgba(255,212,0,.46);border-radius:11px;
+  background:linear-gradient(150deg,rgba(30,26,10,.97),rgba(10,9,6,.94));
+  color:var(--yellow);font:600 14px/1 var(--mono);
+  text-shadow:0 1px 0 #6a5400,0 2px 0 #4e3d00,0 3px 0 #352900;
+  box-shadow:4px 5px 0 rgba(255,212,0,.10),9px 11px 20px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08);
+  animation:tumble var(--t,7s) ease-in-out infinite alternate;
+  transform-style:preserve-3d;
+}
+.code-chip.s .chip{font-size:11px;border-radius:9px}
+.code-chip.b .chip{font-size:18px;border-radius:14px}
+@keyframes orbit{to{offset-distance:100%}}
+@keyframes tumble{from{transform:rotateX(-18deg) rotateY(-24deg)}to{transform:rotateX(16deg) rotateY(22deg)}}
+@media (prefers-reduced-motion:reduce){
+  .code-chip{animation:none;offset-distance:var(--pos,0%)}
+  .code-chip .chip{animation:none;transform:rotateX(10deg) rotateY(-12deg)}
 }
 .hero.in .portrait img{animation:develop 1.7s cubic-bezier(.22,.61,.24,1) both}
 @keyframes develop{
@@ -386,6 +419,7 @@ footer a:hover{color:var(--yellow)}
     <a href="#assets">Assets</a>
     <a href="#about">About me</a>
     <a href="#contact">Contact</a>
+    <a href="fa.html" lang="fa" dir="rtl" class="lang-switch">فارسی</a>
   </nav>
   <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -400,6 +434,7 @@ footer a:hover{color:var(--yellow)}
   <a href="#assets">Assets</a>
   <a href="#about">About me</a>
   <a href="#contact">Contact</a>
+  <a href="fa.html" lang="fa" dir="rtl" class="lang-switch">فارسی</a>
 </div>
 
 <main id="top">
@@ -421,6 +456,14 @@ footer a:hover{color:var(--yellow)}
           <div class="portrait-frame">
             <img src="assets/img/siavash.webp" alt="Siavash, the developer and editor behind SiaCode">
             <span class="portrait-glow" aria-hidden="true"><span class="portrait-light"></span></span>
+          </div>
+          <div class="orbit" aria-hidden="true">
+            <span class="code-chip outer b" style="--d:-2s;--dur:30s;--pos:3%"><span class="chip">&lt;/&gt;</span></span>
+            <span class="code-chip outer s" style="--d:-12s;--dur:30s;--pos:36%"><span class="chip">{ }</span></span>
+            <span class="code-chip outer s" style="--d:-22s;--dur:30s;--pos:70%"><span class="chip">#</span></span>
+            <span class="code-chip inner s" style="--d:-5s;--dur:24s;--pos:12%"><span class="chip">&gt;_</span></span>
+            <span class="code-chip inner" style="--d:-13s;--dur:24s;--pos:48%"><span class="chip">01</span></span>
+            <span class="code-chip inner s" style="--d:-21s;--dur:24s;--pos:80%"><span class="chip">;</span></span>
           </div>
         </div>
         <div class="typing" aria-hidden="true"><span id="typed"></span></div>

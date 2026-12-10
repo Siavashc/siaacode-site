@@ -4,6 +4,8 @@
 @font-face{font-family:"Plex Sans";src:url("../fonts/PlexSans-500.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Plex Mono";src:url("../fonts/PlexMono-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Syne";src:url("../fonts/Syne-800.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Vazir";src:url("../fonts/Vazirmatn-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Vazir";src:url("../fonts/Vazirmatn-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
 
 :root{
   --bg:#080806; --bg-2:#0e0d09; --bg-3:#14120b;
@@ -34,6 +36,7 @@ h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
 .brand b{color:var(--yellow)}
 .top nav{display:flex;gap:22px;margin-inline-start:auto;font-size:13px;color:var(--muted)}
 .top nav a:hover{color:var(--yellow)}
+.top nav .lang-link{font-family:"Vazir",sans-serif;font-size:12.5px}
 .top .back{font:400 11px/1 var(--body);color:var(--faint);border:1px solid var(--rule);padding:8px 10px}
 .top .back:hover{color:var(--yellow);border-color:rgba(255,212,0,.5)}
 

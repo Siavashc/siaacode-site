@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پروژه‌ها | SiaCode</title>
+<meta name="description" content="پروژه‌های انتخابی سیاوش: پخش‌کننده موسیقی آفلاین، بازی‌های مرورگری، ابزارهای هوش مصنوعی محلی و فیلم‌هایی درباره ساخت.">
+<meta name="theme-color" content="#080806">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/yellow-page.css">
+<style>
+@font-face{font-family:"Vazir";src:url("assets/fonts/Vazirmatn-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Vazir";src:url("assets/fonts/Vazirmatn-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Estedad";src:url("assets/fonts/Estedad-700.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--display:"Estedad","Vazir",sans-serif;--body:"Vazir","Segoe UI",sans-serif}
+body{font-family:var(--body);letter-spacing:0}
+.page-title,.project h2{letter-spacing:0;line-height:1.28}
+.page-title{max-width:14ch;font-size:clamp(44px,7vw,88px)}
+.project p,.lede{line-height:1.9}
+.project p{max-width:60ch}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="fa.html">SiaCode<b>.</b></a>
+  <nav>
+    <a href="fa.html">خانه</a>
+    <a href="cv-fa.html">رزومه</a>
+    <a href="fa.html#contact">تماس</a>
+    <a href="projects.html" class="lang-link" lang="en" dir="ltr">EN</a>
+  </nav>
+  <a class="back" href="fa.html">برگشت به خانه</a>
+</header>
+
+<div class="wrap">
+  <h1 class="page-title">پروژه‌ها<span class="y">.</span></h1>
+  <p class="lede">چهار چیزی که مدام بهشان برمی‌گردم. هر کدام یک سیستم کوچک است، ساخته شده که هم استفاده شود هم نشان داده شود.</p>
+
+  <div class="projects">
+
+    <article class="project" id="siatify">
+      <div>
+        <h2>سیاتیفای</h2>
+        <p>یک پخش‌کننده موسیقی آفلاین برای اندروید. فایل‌های داخل گوشی را پیدا می‌کند، پلی‌لیست‌ها را روی دستگاه نگه می‌دارد و بدون اینترنت پخش می‌کند. بدون حساب، بدون تبلیغ. نسخه ۱٫۱.</p>
+        <p class="meta-line">منتشر شده. اندروید، Flutter.</p>
+        <a class="go" href="https://instagram.com/siaacode" target="_blank" rel="noopener">در اینستاگرام ببین</a>
+      </div>
+    </article>
+
+    <article class="project" id="games">
+      <div>
+        <h2>بازی‌های سه‌بعدی</h2>
+        <p>مترو دش، اورب راش و پیکسل گروو. بازی‌های مرورگری، بدون نصب و بدون استور. بیشتر کار صرف حسشان روی موبایل می‌شود: شتاب، تأخیر دوربین، اینکه ضربه چطور دیده شود.</p>
+        <p class="meta-line">قابل بازی. مرورگر، Three.js.</p>
+        <a class="go" href="https://instagram.com/siaacode" target="_blank" rel="noopener">کلیپ‌ها را ببین</a>
+      </div>
+    </article>
+
+    <article class="project" id="ai">
+      <div>
+        <h2>ابزارهای هوش مصنوعی</h2>
+        <p>مدل‌های محلی برای کارهای خصوصی و تکراری: برچسب‌گذاری، خلاصه، بیرون کشیدن داده از متن شلوغ. مدل‌های میزبانی برای تصمیم‌های سخت. مسیریابی بر اساس اهمیت کار است، نه هیاهو. بیشتر کارها هیچ‌وقت از لپ‌تاپ بیرون نمی‌روند.</p>
+        <p class="meta-line">در استفاده. Ollama، Python.</p>
+        <a class="go" href="writing/free-models.html">یادداشتش را بخوان</a>
+      </div>
+    </article>
+
+    <article class="project" id="motion">
+      <div>
+        <h2>موشن</h2>
+        <p>فیلم‌های کوتاه درباره ساخت، برای صفحه موبایل. زیرنویس فارسی که بدون صدا هم خوانده شود. ریل‌ها بخشی از کارند، نه بازاریابی چسبیده به آن.</p>
+        <p class="meta-line">ادامه دارد. اینستاگرام، Blender.</p>
+        <a class="go" href="https://instagram.com/siaacode" target="_blank" rel="noopener">ریل‌ها را ببین</a>
+      </div>
+    </article>
+
+  </div>
+</div>
+
+<footer>
+  <span>© <span data-year>2026</span> SiaCode</span>
+  <span>تهران، ایران</span>
+  <a href="fa.html">خانه</a>
+</footer>
+
+<script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
+</body>
+</html>
