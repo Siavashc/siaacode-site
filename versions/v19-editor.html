@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<title>SiaCode — editor</title>
+<style>
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-600.woff2) format('woff2');font-weight:600;font-display:swap}
+:root{--bg:#0b0f14;--panel:#0f141b;--side:#0d1218;--line:#1b232d;--ink:#c7d0da;--mute:#5f6c7b;--bright:#eef2f6;--yellow:#ffd166;--green:#7fd1a8;--blue:#8fb8ff;--red:#f0a6a0;--purple:#c9a7ff;--pad:18px}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.6 Mono,monospace}
+a{color:inherit;text-decoration:none}
+.app{height:100vh;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:34px 1fr 24px;border:1px solid #000}
+.app > *, .workspace > *{min-width:0}
+.titlebar{display:flex;align-items:center;gap:10px;min-width:0;padding:0 12px;background:#0a0e13;border-bottom:1px solid var(--line);font-size:10.5px;color:var(--mute)}
+.titlebar .dots{display:flex;gap:5px;margin-right:6px}
+.titlebar .dots i{width:9px;height:9px;border-radius:50%;background:#2a333d;display:block}
+.titlebar .path{color:var(--ink)}
+.titlebar .right{margin-left:auto;letter-spacing:.06em}
+.workspace{display:grid;grid-template-columns:210px minmax(0,1fr);min-height:0;min-width:0}
+.side{background:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0;min-width:0}
+.side h2{font:400 9.5px/1 Mono,monospace;letter-spacing:.14em;color:var(--mute);margin:14px 12px 8px}
+.files{display:flex;flex-direction:column;min-width:0}
+.files button{display:flex;align-items:center;gap:8px;background:none;border:0;color:var(--ink);font:12px/1 Mono,monospace;text-align:left;padding:8px 12px;cursor:pointer;border-left:2px solid transparent}
+.files button:hover{background:#131a22}
+.files button[aria-current="true"]{background:#141c25;border-left-color:var(--yellow);color:var(--bright)}
+.files .ext{width:14px;text-align:center;font-size:10px;color:var(--mute)}
+.files button[aria-current="true"] .ext{color:var(--yellow)}
+.author{margin-top:auto;padding:12px;border-top:1px solid var(--line);display:flex;align-items:center;gap:9px}
+.author img{width:44px;height:44px;object-fit:cover;object-position:50% 20%;border-radius:50%;background:#1a222b;border:1px solid #27313b}
+.author b{display:block;font:600 11.5px/1.3 Text,sans-serif;color:var(--bright)}
+.author span{font:9px/1.4 Mono,monospace;color:var(--mute)}
+.main{display:grid;grid-template-rows:34px minmax(0,1fr) 150px;min-width:0;min-height:0}
+.tabs{display:flex;align-items:stretch;background:#0a0e13;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{display:flex;align-items:center;gap:7px;padding:0 14px;font:11px/1 Mono,monospace;color:var(--mute);border-right:1px solid var(--line);white-space:nowrap}
+.tab.active{background:var(--bg);color:var(--ink);border-top:1px solid var(--yellow)}
+.editor{overflow:auto;padding:10px 0 20px;background:var(--bg)}
+.line{display:flex;min-width:max-content}
+.line .ln{width:44px;flex:none;text-align:right;padding-right:14px;color:#3b4653;font-size:11px;user-select:none}
+.line .tx{white-space:pre;padding-right:24px;font-size:12.5px;line-height:1.75}
+.k{color:var(--yellow)}.s{color:var(--green)}.c{color:#4f5b68;font-style:italic}.n{color:var(--red)}.f{color:var(--blue)}.p{color:var(--purple)}.b{color:var(--bright)}
+.output{border-top:1px solid var(--line);background:#0a0e13;overflow:auto}
+.output .head{display:flex;gap:16px;padding:8px 14px;font:9.5px/1 Mono,monospace;letter-spacing:.12em;color:var(--mute);border-bottom:1px solid var(--line)}
+.output .head b{color:var(--ink);font-weight:400}
+.output .body{padding:12px 14px;font:11.5px/1.8 Mono,monospace;color:var(--ink)}
+.output a{color:var(--yellow);text-decoration:underline;text-underline-offset:3px}
+.output a:hover{color:var(--bright)}
+.output .ok{color:var(--green)}
+.status{display:flex;align-items:center;gap:16px;padding:0 12px;background:#0a0e13;border-top:1px solid var(--line);font-size:9.5px;color:var(--mute);letter-spacing:.05em}
+.status .branch{color:var(--ink)}
+.status .right{margin-left:auto;display:flex;gap:16px}
+@media (max-width:760px){
+  .titlebar .right{display:none}
+  .workspace{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}
+  .side{border-right:0;border-bottom:1px solid var(--line);display:block}
+  .side h2,.author{display:none}
+  .files{flex-direction:row;overflow-x:auto}
+  .files button{border-left:0;border-bottom:2px solid transparent;padding:9px 10px;white-space:nowrap}
+  .files button[aria-current="true"]{border-left:0;border-bottom-color:var(--yellow)}
+  .main{grid-template-rows:0 minmax(0,1fr) 110px}
+  .tabs{display:none}
+  .status{display:none}
+  .app{grid-template-rows:30px 1fr}
+  .output{border-top:1px solid var(--line)}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="titlebar">
+    <span class="dots"><i></i><i></i><i></i></span>
+    <span class="path">~/siaacode</span>
+    <span class="right">SiaCode Editor — no build step</span>
+  </div>
+
+  <div class="workspace">
+    <nav class="side" aria-label="Files">
+      <h2>EXPLORER</h2>
+      <div class="files" id="files">
+        <button type="button" data-file="ts" aria-current="true"><span class="ext">TS</span> sia.ts</button>
+        <button type="button" data-file="json"><span class="ext">{}</span> projects.json</button>
+        <button type="button" data-file="md"><span class="ext">MD</span> about.md</button>
+        <button type="button" data-file="txt"><span class="ext">TXT</span> contact.txt</button>
+      </div>
+      <div class="author">
+        <img src="../assets/img/siavash.webp" alt="Siavash">
+        <div><b>Siavash</b><span>developer &amp; editor<br>Tehran, IR</span></div>
+      </div>
+    </nav>
+
+    <section class="main">
+      <div class="tabs" id="tabs"><span class="tab active" id="tab">sia.ts</span></div>
+      <div class="editor" id="editor" role="region" aria-label="Editor" tabindex="0"></div>
+      <div class="output">
+        <div class="head"><span>OUTPUT</span><span><b id="outfile">sia.ts</b></span><span class="right" style="margin-left:auto" id="outstate">ready</span></div>
+        <div class="body" id="out" aria-live="polite"></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="status">
+    <span class="branch">main</span>
+    <span>0 problems</span>
+    <span>UTF-8</span>
+    <span class="right"><span>TypeScript</span><span>Ln 1, Col 1</span><span>Spaces: 2</span></span>
+  </div>
+</div>
+
+<script>
+(function(){
+  var FILES={
+    ts:{
+      name:'sia.ts',
+      lines:[
+        '<span class="c">// sia.ts — the short version</span>',
+        '<span class="k">const</span> <span class="b">siavash</span> = {',
+        '  <span class="p">role</span>: <span class="s">\'developer &amp; editor\'</span>,',
+        '  <span class="p">city</span>: <span class="s">\'Tehran\'</span>,',
+        '  <span class="p">builds</span>: [<span class="s">\'offline apps\'</span>, <span class="s">\'3D games\'</span>, <span class="s">\'local AI\'</span>],',
+        '  <span class="p">films</span>: <span class="s">\'reels about the making\'</span>,',
+        '  <span class="p">available</span>: <span class="k">true</span>,',
+        '} <span class="k">as const</span>;',
+        '',
+        '<span class="c">// no framework, no build step</span>',
+        '<span class="k">export default</span> <span class="b">siavash</span>;'
+      ],
+      out:'<span class="ok">✓ typed</span> — 0 errors. This object is the whole site: the work, the city, the availability.'
+    },
+    json:{
+      name:'projects.json',
+      lines:[
+        '{',
+        '  <span class="p">"projects"</span>: [',
+        '    { <span class="p">"name"</span>: <span class="s">"Siatify"</span>, <span class="p">"type"</span>: <span class="s">"offline player"</span>, <span class="p">"status"</span>: <span class="s">"shipped"</span> },',
+        '    { <span class="p">"name"</span>: <span class="s">"3D games"</span>, <span class="p">"type"</span>: <span class="s">"browser"</span>, <span class="p">"status"</span>: <span class="s">"playable"</span> },',
+        '    { <span class="p">"name"</span>: <span class="s">"AI tools"</span>, <span class="p">"type"</span>: <span class="s">"local models"</span>, <span class="p">"status"</span>: <span class="s">"in use"</span> },',
+        '    { <span class="p">"name"</span>: <span class="s">"Motion"</span>, <span class="p">"type"</span>: <span class="s">"reels"</span>, <span class="p">"status"</span>: <span class="s">"ongoing"</span> }',
+        '  ],',
+        '  <span class="p">"open</span>: <span class="k">true</span>',
+        '}'
+      ],
+      out:'<span class="ok">4 projects.</span> <a href="../projects.html#siatify">Siatify</a> · <a href="../projects.html#games">3D games</a> · <a href="../projects.html#ai">AI tools</a> · <a href="../projects.html#motion">Motion</a>'
+    },
+    md:{
+      name:'about.md',
+      lines:[
+        '<span class="c"># Siavash</span>',
+        '',
+        '<span class="c">## Developer and editor, Tehran.</span>',
+        '',
+        'I make small software: offline apps, browser games',
+        'and local AI tools. Then I film the making of them.',
+        '',
+        'The rule is simple: if it does not run offline,',
+        'it is not finished.',
+        '',
+        '<span class="c">- Available for small, well-defined builds.</span>',
+        '<span class="c">- Email is the reliable route.</span>'
+      ],
+      out:'<span class="ok">readme.md</span> — the short version. <a href="mailto:siaacode@gmail.com">siaacode@gmail.com</a>'
+    },
+    txt:{
+      name:'contact.txt',
+      lines:[
+        'email:     <span class="s">siaacode@gmail.com</span>',
+        'instagram: <span class="s">@siaacode</span>',
+        'telegram:  <span class="s">@siacode</span>',
+        'location:  <span class="s">Tehran, Iran</span>',
+        'status:    <span class="k">open for small builds</span>'
+      ],
+      out:'<a href="mailto:siaacode@gmail.com">Email</a> · <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a> · <a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a>'
+    }
+  };
+
+  var editor=document.getElementById('editor');
+  var tabEl=document.getElementById('tab');
+  var out=document.getElementById('out');
+  var outfile=document.getElementById('outfile');
+  var outstate=document.getElementById('outstate');
+  var buttons=[].slice.call(document.querySelectorAll('[data-file]'));
+
+  function pad(n){ return String(n).padStart(2,'0'); }
+
+  function render(key){
+    var f=FILES[key]; if(!f) return;
+    var html='';
+    f.lines.forEach(function(line,i){
+      html+='<div class="line"><span class="ln">'+pad(i+1)+'</span><span class="tx">'+(line||' ')+'</span></div>';
+    });
+    editor.innerHTML=html;
+    editor.scrollTop=0;
+    tabEl.textContent=f.name;
+    outfile.textContent=f.name;
+    out.innerHTML='<p style="margin:0">'+f.out+'</p>';
+    outstate.textContent = key==='json' ? 'valid' : 'ready';
+    buttons.forEach(function(b){ b.setAttribute('aria-current', String(b.getAttribute('data-file')===key)); });
+  }
+
+  buttons.forEach(function(b){
+    b.addEventListener('click',function(){ render(b.getAttribute('data-file')); });
+  });
+  render('ts');
+})();
+</script>
+</body>
+</html>

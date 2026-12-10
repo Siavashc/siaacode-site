@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<title>SiaCode — chat</title>
+<style>
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Text;src:url(../assets/fonts/PlexSans-500.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--bg:#0b0f0d;--panel:#111713;--bot:#1a211c;--ink:#ece9df;--mute:#8a9188;--line:#232b25;--yellow:#ffd400;--pad:clamp(12px,3vw,24px)}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#060807;color:var(--ink);font:14.5px/1.55 Text,"Segoe UI",sans-serif;display:flex;justify-content:center}
+.chat{width:min(640px,100%);height:100vh;display:flex;flex-direction:column;background:var(--panel);border-inline:1px solid var(--line);position:relative}
+header{display:flex;align-items:center;gap:12px;padding:12px var(--pad);border-bottom:1px solid var(--line);background:rgba(11,15,13,.9);position:sticky;top:0;z-index:5}
+.avatar{width:40px;height:40px;border-radius:50%;overflow:hidden;background:#20271f;flex:none;border:1px solid #2b342c}
+.avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.who b{display:block;font:500 15px/1.2 Text,sans-serif}
+.who span{font:10px/1.5 Mono,monospace;color:var(--mute);letter-spacing:.02em}
+.header-link{margin-left:auto;font:10px/1 Mono,monospace;color:var(--mute);border-bottom:1px solid #333b34;padding-bottom:2px}
+.header-link:hover{color:var(--yellow);border-color:var(--yellow)}
+.log{flex:1;overflow-y:auto;padding:18px var(--pad) 10px;display:flex;flex-direction:column;gap:10px;scrollbar-width:thin;scrollbar-color:#2c342d transparent}
+.msg{max-width:82%;padding:10px 13px;border-radius:14px;background:var(--bot);border:1px solid #232b25;align-self:flex-start;animation:in .28s ease both}
+.msg p{margin:0 0 6px}
+.msg p:last-child{margin-bottom:0}
+.msg a{color:var(--yellow);text-decoration:underline;text-underline-offset:3px}
+.msg.me{align-self:flex-end;background:var(--yellow);color:#0b0f0d;border-color:var(--yellow);border-bottom-right-radius:5px}
+.msg.bot{border-bottom-left-radius:5px}
+.msg .photo{margin:-4px -6px 6px;border-radius:9px;overflow:hidden;background:#0b0f0d}
+.msg .photo img{display:block;width:100%;height:auto}
+.msg .cap{font:9.5px/1.4 Mono,monospace;color:var(--mute);margin-top:4px}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.typing{display:flex;gap:4px;align-items:center;padding:12px 14px;background:var(--bot);border:1px solid #232b25;border-radius:14px;border-bottom-left-radius:5px;align-self:flex-start;width:max-content}
+.typing i{width:5px;height:5px;border-radius:50%;background:var(--mute);animation:dot 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-2px)}}
+.replies{display:flex;flex-wrap:wrap;gap:7px;padding:8px var(--pad) 0}
+.replies button{border:1px solid #313a32;background:transparent;color:var(--ink);font:11px/1 Text,sans-serif;padding:8px 11px;border-radius:20px;cursor:pointer}
+.replies button:hover{border-color:var(--yellow);color:var(--yellow)}
+form{display:flex;gap:8px;padding:10px var(--pad) 16px;background:var(--panel)}
+form input{flex:1;background:#0b0f0d;border:1px solid #2a332b;border-radius:22px;padding:11px 15px;color:var(--ink);font:13.5px/1 Text,sans-serif;outline:0}
+form input:focus{border-color:#4a554b}
+form button{width:42px;height:42px;border-radius:50%;border:1px solid var(--yellow);background:var(--yellow);color:#0b0f0d;font:16px/1 Text,sans-serif;cursor:pointer;flex:none}
+form button:hover{background:transparent;color:var(--yellow)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:640px){.chat{border:0}.msg{max-width:88%}}
+@media (prefers-reduced-motion:reduce){.msg{animation:none}.typing i{animation:none}}
+</style>
+</head>
+<body>
+<main class="chat" aria-label="Chat with Sia">
+  <h1 class="sr">SiaCode — chat with Siavash</h1>
+  <header>
+    <span class="avatar"><img src="../assets/img/siavash.webp" alt=""></span>
+    <span class="who"><b>Sia</b><span>usually online at night</span></span>
+    <a class="header-link" href="../projects.html">PROJECTS ↗</a>
+  </header>
+
+  <div class="log" id="log" aria-live="polite" aria-label="Messages"></div>
+
+  <div class="replies" id="replies">
+    <button type="button" data-k="projects">What do you build?</button>
+    <button type="button" data-k="about">Who are you?</button>
+    <button type="button" data-k="film">Show the film</button>
+    <button type="button" data-k="contact">Get in touch</button>
+  </div>
+
+  <form id="form" autocomplete="off">
+    <label class="sr" for="in">Message</label>
+    <input id="in" placeholder="Message Sia" autocomplete="off">
+    <button type="submit" aria-label="Send">→</button>
+  </form>
+</main>
+
+<script>
+(function(){
+  var log=document.getElementById('log');
+  var form=document.getElementById('form');
+  var input=document.getElementById('in');
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var started=false;
+
+  function scroll(){ log.scrollTop=log.scrollHeight; }
+  function add(html, who, cls){
+    var m=document.createElement('div');
+    m.className='msg '+who+' '+(cls||'');
+    m.innerHTML=html;
+    log.appendChild(m); scroll();
+    return m;
+  }
+  function typing(){
+    var t=document.createElement('div'); t.className='typing'; t.innerHTML='<i></i><i></i><i></i>';
+    log.appendChild(t); scroll(); return t;
+  }
+  var ANSWERS={
+    projects:'<p>Four things, all still in use:</p><p><a href="../projects.html#siatify">Siatify</a> — an offline music player.<br><a href="../projects.html#games">3D games</a> — browser, no engine.<br><a href="../projects.html#ai">AI tools</a> — local models.<br><a href="../projects.html#motion">Motion</a> — reels about the build.</p>',
+    about:'<p>I’m Siavash. I build offline apps, browser games and local AI tools, mostly alone, mostly at night. Then I film the making of them.</p><p>Tehran, Iran. Available for small, well-defined builds.</p>',
+    film:'<p>The reels live on Instagram: <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">@siaacode</a>. One build, one idea, under a minute.</p>',
+    contact:'<p>Email: <a href="mailto:siaacode@gmail.com">siaacode@gmail.com</a><br>Telegram: <a href="https://t.me/siacode" target="_blank" rel="noopener">@siacode</a><br>Instagram: <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">@siaacode</a></p>',
+    fallback:'<p>I only know a few answers here. Try <b>projects</b>, <b>about</b>, <b>film</b> or <b>contact</b> — or use the buttons below.</p>'
+  };
+
+  function bot(k){
+    var t=typing();
+    setTimeout(function(){
+      t.remove();
+      add(ANSWERS[k]||ANSWERS.fallback,'bot');
+      if(k==='about'){ add('<div class="photo"><img src="../assets/img/siavash.webp" alt="Siavash"></div><div class="cap">this is me, at the desk</div>','bot', 'photo-msg'); }
+    }, reduced?60:700);
+  }
+
+  function respond(k){ bot(k); }
+
+  document.getElementById('replies').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b) return;
+    add(b.textContent,'me');
+    var k=b.getAttribute('data-k');
+    setTimeout(function(){ respond(k); }, reduced?60:220);
+  });
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=input.value.trim(); if(!v) return;
+    add(v.replace(/[<>&]/g,''),'me');
+    input.value='';
+    var s=v.toLowerCase(), k='fallback';
+    if(/project|build|work|siatify/.test(s)) k='projects';
+    else if(/who|about|you/.test(s)) k='about';
+    else if(/film|reel|video|motion/.test(s)) k='film';
+    else if(/contact|email|hire|hello/.test(s)) k='contact';
+    setTimeout(function(){ respond(k); }, reduced?60:220);
+  });
+
+  // opening exchange
+  setTimeout(function(){
+    add('<p>Hey. I’m Sia.</p><p>I build small software and film how it was made. Ask me anything from the list, or type.</p>','bot');
+  }, reduced?0:250);
+})();
+</script>
+</body>
+</html>

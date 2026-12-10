@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<title>The SiaCode — front page</title>
+<style>
+@font-face{font-family:Instrument;src:url(assets/fonts/InstrumentSerif-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Instrument;src:url(assets/fonts/InstrumentSerif-Italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Cond;src:url(assets/fonts/ArchivoNarrow-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Cond;src:url(assets/fonts/ArchivoNarrow-700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Mono;src:url(../assets/fonts/PlexMono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{--paper:#e9e3d3;--ink:#161510;--mute:#5f5a4d;--rule:#1d1b15;--red:#9d2a1e;--pad:clamp(16px,3.6vw,46px)}
+*{box-sizing:border-box}
+body{margin:0;background:#cfc8b6;color:var(--ink);font:15px/1.55 Cond,"Arial Narrow",sans-serif}
+a{color:inherit}
+.paper{max-width:1240px;margin:0 auto;background:var(--paper);padding:0 var(--pad);box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.topline{display:flex;justify-content:space-between;gap:12px;padding:12px 0 8px;font:9.5px/1.4 Mono,monospace;letter-spacing:.08em;border-bottom:3px double var(--ink)}
+.masthead{text-align:center;padding:10px 0 6px}
+.masthead h1{font:400 clamp(56px,10vw,128px)/.9 Instrument,Georgia,serif;margin:0;letter-spacing:-.02em}
+.masthead p{margin:8px 0 0;font:10px/1.5 Mono,monospace;letter-spacing:.18em;color:var(--mute)}
+.dateline{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;font:9.5px/1.4 Mono,monospace;letter-spacing:.1em}
+.front{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.85fr);gap:clamp(18px,3vw,34px);padding:18px 0 0}
+.lead .kicker{margin:0 0 6px;font:700 11px/1 Mono,monospace;letter-spacing:.16em;color:var(--red)}
+.lead h2{font:400 clamp(40px,5.6vw,74px)/.95 Instrument,Georgia,serif;margin:0;letter-spacing:-.02em}
+.lead h2 em{font-style:italic}
+.lead .dek{font:400 19px/1.35 Instrument,Georgia,serif;margin:12px 0 14px;color:#2d2a21;max-width:46ch}
+.lead .cols{column-count:2;column-gap:22px;column-rule:1px solid #b7b09c;font-size:14px;text-align:justify;hyphens:auto}
+.lead .cols p{margin:0 0 10px}
+.lead .cols p:first-child::first-letter{float:left;font:400 54px/.8 Instrument,Georgia,serif;padding:4px 7px 0 0}
+.side{display:flex;flex-direction:column;gap:16px}
+figure.photo{margin:0;border:1px solid var(--ink);padding:7px;background:#efe9db;transform:rotate(-.5deg)}
+figure.photo img{display:block;width:100%;height:auto;filter:contrast(1.05)}
+figure.photo figcaption{font:9px/1.4 Mono,monospace;color:var(--mute);padding-top:6px}
+.briefs{border:1px solid var(--ink);padding:10px 12px 6px}
+.briefs h3{font:700 10px/1 Mono,monospace;letter-spacing:.18em;margin:0 0 6px;border-bottom:1px solid var(--ink);padding-bottom:6px}
+.briefs a{display:block;padding:7px 0;border-bottom:1px dotted #a9a28f;font:13px/1.3 Cond,sans-serif;text-decoration:none}
+.briefs a:last-child{border-bottom:0}
+.briefs a b{display:block;font:700 14px/1.2 Cond,sans-serif}
+.briefs a span{color:var(--mute);font-size:11.5px}
+.briefs a:hover{color:var(--red)}
+.weather{border:1px solid var(--ink);padding:10px 12px;font:10px/1.6 Mono,monospace;color:var(--mute)}
+.weather b{display:block;color:var(--ink);font:400 28px/1 Cond,sans-serif;margin:2px 0 4px}
+.band{border-top:3px double var(--ink);margin-top:20px;padding:10px 0 12px;display:flex;justify-content:space-between;gap:12px;font:9.5px/1.5 Mono,monospace;color:var(--mute)}
+.band a{text-decoration:none;border-bottom:1px solid #9d9683}
+.band a:hover{color:var(--red)}
+@media (max-width:900px){
+  .front{grid-template-columns:1fr;gap:20px}
+  .lead .cols{column-count:1}
+  .side{flex-direction:row;flex-wrap:wrap;align-items:flex-start}
+  figure.photo{width:min(46%,260px)}
+  .briefs,.weather{flex:1 1 220px}
+  .topline span:nth-child(2){display:none}
+}
+@media (max-width:560px){
+  .masthead h1{font-size:clamp(48px,17vw,80px)}
+  .lead h2{font-size:clamp(34px,11vw,48px)}
+  .side{display:block}
+  figure.photo{width:100%;transform:none;margin-bottom:14px}
+  .briefs,.weather{margin-top:14px}
+  .band{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+<div class="paper">
+  <div class="topline"><span>TEHRAN, IRAN</span><span>FRIDAY, DECEMBER 2026</span><span>19° · CLEAR</span></div>
+  <header class="masthead">
+    <h1>The SiaCode</h1>
+    <p>SMALL SOFTWARE · FILM · ONE PERSON, MOSTLY AT NIGHT</p>
+  </header>
+  <div class="dateline"><span>VOL. VII — NO. 120</span><span>PRICE: ONE EMAIL</span><span>ALL THE NEWS THAT FITS IN A LAPTOP</span></div>
+
+  <main class="front">
+    <article class="lead">
+      <p class="kicker">THE BUILD</p>
+      <h2>Small software,<br><em>made at night</em></h2>
+      <p class="dek">Offline apps, browser games and local AI tools — built alone in Tehran, then filmed as they happen.</p>
+      <div class="cols">
+        <p>Siavash builds things that keep working when the connection does not. An offline music player, a handful of browser games, a set of local AI tools that run on the laptop they were made on. Most of the work happens after dark, in one room, without a team.</p>
+        <p>The rule is simple: if it does not run offline, it is not finished. That constraint removes a lot of architecture and leaves room for the part that matters — the first thirty seconds, the loop, the reason to come back.</p>
+        <p>Everything is built by hand. No framework, no build step, no dashboard. The site you are reading is a single file. The apps are small on purpose: one clear idea, shipped, and shown to people without a login screen in the way.</p>
+        <p>The rest is film. Short reels about the making of the software, shot at the same desk the code was written on. Four projects are still in use. Turn the page for the index.</p>
+      </div>
+    </article>
+
+    <aside class="side">
+      <figure class="photo">
+        <img src="assets/portrait-halftone.png" alt="Halftone photograph of Siavash at his desk" width="829" height="1000">
+        <figcaption>Siavash, developer and editor, photographed in Tehran. The desk has seen better days.</figcaption>
+      </figure>
+      <div class="briefs">
+        <h3>INSIDE</h3>
+        <a href="../projects.html#siatify"><b>Siatify</b><span>An offline player for one phone at a time — p. 2</span></a>
+        <a href="../projects.html#games"><b>3D games</b><span>Browser games with no engine and no build step — p. 3</span></a>
+        <a href="../projects.html#ai"><b>Local AI</b><span>Models that run without a credit card — p. 4</span></a>
+        <a href="../projects.html#motion"><b>Motion</b><span>Reels about the build, under a minute — p. 5</span></a>
+      </div>
+      <div class="weather">TEHRAN TONIGHT<b>19°</b>Clear. Good conditions for shipping.</div>
+    </aside>
+  </main>
+
+  <footer class="band">
+    <span>PRINTED IN TEHRAN · NO FRAMEWORK · NO BUILD STEP</span>
+    <span><a href="https://instagram.com/siaacode" target="_blank" rel="noopener">INSTAGRAM</a> · <a href="https://t.me/siacode" target="_blank" rel="noopener">TELEGRAM</a> · <a href="mailto:siaacode@gmail.com">SIAACODE@GMAIL.COM</a></span>
+  </footer>
+</div>
+</body>
+</html>
