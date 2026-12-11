@@ -1,6 +1,6 @@
-/* The birds are Jhey Tompkins' flock (jhey.dev) — exact SVG, colours and
-   part transforms. The flight and perch logic is adapted so they live on
-   this portrait's shoulders. */
+/* The birds are Jhey Tompkins' flock (jhey.dev): exact SVG, colours, sizing
+   and part transforms. The perch/flight loop is adapted so two birds live on
+   the outer edges of this portrait's shoulders. */
 (function () {
   var layer = document.getElementById('shoulderBirds');
   var portrait = document.getElementById('portrait');
@@ -19,11 +19,10 @@
     '<path class="wing" d="M14.4 7.6C12.2 6.7 8.4 7.4 5.6 9.7c3.2 1.6 7.1 1.3 8.8-2.1Z"></path>' +
     '</g></g></g></svg>';
 
+  /* outer tips of the shoulders, from the portrait alpha */
   var PERCHES = [
-    { x: 0.175, y: 0.640, side: -1 },
-    { x: 0.245, y: 0.614, side: -1 },
-    { x: 0.755, y: 0.614, side: 1 },
-    { x: 0.825, y: 0.640, side: 1 }
+    { x: 0.150, y: 0.652, side: -1 },
+    { x: 0.850, y: 0.653, side: 1 }
   ];
 
   var W = 1, H = 1, FS = 18;
@@ -33,7 +32,18 @@
 
   function rand(a, b) { return a + Math.random() * (b - a); }
   function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
-  function smooth(v, t, dt, k) { return v + (t - v) * Math.min(1, dt * k); }
+
+  function spring(x, k, c, eps) { return { x: x, v: 0, t: x, k: k, c: c, eps: eps }; }
+  function stepSprings(list, dt) {
+    var n = Math.ceil(dt / 0.00208333), h = dt / Math.max(1, n);
+    for (var i = 0; i < n; i++) {
+      for (var j = 0; j < list.length; j++) {
+        var s = list[j];
+        s.v += (-s.k * (s.x - s.t) - s.c * s.v) * h;
+        s.x += s.v * h;
+      }
+    }
+  }
 
   function size() {
     var pr = portrait.getBoundingClientRect();
@@ -61,33 +71,47 @@
         var p = PERCHES[i % PERCHES.length];
         b.x = p.x * W; b.y = p.y * H - 0.28;
         b.mode = 'perch'; b.dir = p.side;
-        Object.assign(b.vals, { sit: .45, squash: .97, sink: .15, pitch: b.trait.restPitch, wing: 0, open: 0, tail: b.trait.restTail, legs: 1, face: b.dir, head: b.trait.restHead });
+        resetPose(b, p.side);
         draw(b);
       });
     }
   }
 
-  function draw(b) {
-    var v = b.vals;
-    var face = v.face >= 0 ? 1 : -1;
-    var sq = v.squash;
-    var a = (1 + (1 - sq) * 0.7) * b.trait.plump;
-    b.parts.pose.setAttribute('transform', 'scale(' + face + ' 1) rotate(' + v.pitch.toFixed(2) + ') scale(' + a.toFixed(3) + ' ' + sq.toFixed(3) + ')');
+  function resetPose(b, side) {
+    var r = b.rest;
+    b.springs.sit.x = 0.45 + r.sit; b.springs.sit.v = 0;
+    b.springs.squash.x = 0.97 + r.squash; b.springs.squash.v = 0;
+    b.springs.sink.x = 0.15; b.springs.sink.v = 0;
+    b.springs.pitch.x = r.pitch; b.springs.pitch.v = 0;
+    b.springs.wing.x = 0; b.springs.wing.v = 0;
+    b.springs.open.x = 0; b.springs.open.v = 0;
+    b.springs.tail.x = r.tail; b.springs.tail.v = 0;
+    b.springs.legs.x = 1; b.springs.legs.v = 0;
+    b.springs.face.x = side; b.springs.face.v = 0;
+    b.springs.head.x = r.head; b.springs.head.v = 0;
+  }
 
-    var o = clamp(v.sit, -0.2, 1);
+  function draw(b) {
+    var s = b.springs;
+    var face = s.face.x >= 0 ? 1 : -1;
+    var sq = s.squash.x;
+    var a = (1 + (1 - sq) * 0.7) * b.trait.plump;
+    b.parts.pose.setAttribute('transform', 'scale(' + face + ' 1) rotate(' + s.pitch.x.toFixed(2) + ') scale(' + a.toFixed(3) + ' ' + sq.toFixed(3) + ')');
+
+    var o = clamp(s.sit.x, -0.2, 1);
     b.parts.upper.setAttribute('transform', 'translate(0 ' + (o * 3).toFixed(3) + ')');
 
-    var c = v.sink;
-    b.parts.head.setAttribute('transform', 'translate(' + (-0.5 * c).toFixed(3) + ' ' + (1.1 * c).toFixed(3) + ') rotate(' + v.head.toFixed(2) + ' 15 7.6)');
+    var c = s.sink.x;
+    b.parts.head.setAttribute('transform', 'translate(' + (-0.5 * c).toFixed(3) + ' ' + (1.1 * c).toFixed(3) + ') rotate(' + s.head.x.toFixed(2) + ' 15 7.6)');
 
-    var x = clamp(v.open, 0, 1.2);
+    var x = clamp(s.open.x, 0, 1.2);
     b.parts.wing.setAttribute('transform',
-      'translate(14.4 7.6) rotate(' + v.wing.toFixed(2) + ') scale(' + (1 + 0.35 * x).toFixed(3) + ' ' + (1 + 0.25 * x).toFixed(3) + ') translate(-14.4 -7.6)');
+      'translate(14.4 7.6) rotate(' + s.wing.x.toFixed(2) + ') scale(' + (1 + 0.35 * x).toFixed(3) + ' ' + (1 + 0.25 * x).toFixed(3) + ') translate(-14.4 -7.6)');
 
     b.parts.tail.setAttribute('transform',
-      'translate(7 10) rotate(' + v.tail.toFixed(2) + ') scale(' + b.trait.tailScale.toFixed(3) + ' 1) translate(-7 -10)');
+      'translate(7 10) rotate(' + s.tail.x.toFixed(2) + ') scale(' + b.trait.tailScale.toFixed(3) + ' 1) translate(-7 -10)');
 
-    var f = clamp(v.legs, 0, 1.2);
+    var f = clamp(s.legs.x, 0, 1.2);
     var y = (1 - o) * f;
     b.parts.legs.setAttribute('transform',
       'translate(0 16.6) scale(1 ' + (1 - o).toFixed(3) + ') translate(0 -16.6) translate(0 13.6) scale(1 ' + f.toFixed(3) + ') translate(0 -13.6)');
@@ -104,15 +128,20 @@
   function perchPoint(b) {
     var free = PERCHES.filter(function (p) {
       return !birds.some(function (o) {
-        return o !== b && o.mode === 'perch' && Math.abs(o.x - p.x * W) < 0.2 && Math.abs(o.y - (p.y * H - 0.28)) < 0.2;
+        return o !== b && o.mode === 'perch' && Math.abs(o.x - p.x * W) < 0.5;
       });
     });
-    var p = free.length ? free[Math.floor(Math.random() * free.length)] : PERCHES[Math.floor(Math.random() * PERCHES.length)];
+    var list = free.length ? free : PERCHES;
+    var p = list[Math.floor(Math.random() * list.length)];
     return { x: p.x * W, y: p.y * H - 0.28, side: p.side, perch: true };
   }
 
-  function waypoint() {
-    return { x: rand(0.08, 0.92) * W, y: rand(0.50, 0.82) * H };
+  function waypoint(b) {
+    var left = b.x < W / 2;
+    return {
+      x: (left ? rand(0.05, 0.34) : rand(0.66, 0.95)) * W,
+      y: rand(0.52, 0.80) * H
+    };
   }
 
   function settle(b, spot) {
@@ -120,15 +149,45 @@
     b.mode = 'perch';
     b.dir = spot.side || (b.x < W / 2 ? -1 : 1);
     b.target = null;
-    b.timer = rand(3.5, 9);
+    b.timer = rand(4, 9);
     b.headTarget = rand(-6, 6);
     b.headTimer = rand(1.6, 4.5);
+    ground(b);
+    b.springs.legs.t = 1;
+    b.springs.open.t = 0;
+    b.springs.wing.t = 0;
   }
 
   function takeOff(b, target) {
     b.mode = 'fly';
-    b.target = target || waypoint();
-    b.scared = 0;
+    b.target = target;
+    air(b);
+  }
+
+  function air(b) {
+    b.springs.wing.k = 6000; b.springs.wing.c = 110;
+    b.springs.pitch.k = 1400; b.springs.pitch.c = 60;
+    b.springs.legs.t = 0;
+    b.springs.open.t = 1;
+    b.springs.sit.t = 0;
+    b.springs.squash.t = 1;
+    b.springs.sink.t = 0;
+    b.springs.head.t = 0;
+    b.springs.tail.t = 0;
+  }
+
+  function ground(b) {
+    b.springs.wing.k = 1100; b.springs.wing.c = 46;
+    b.springs.pitch.k = 600; b.springs.pitch.c = 38;
+    b.springs.legs.t = 1;
+    b.springs.open.t = 0;
+    b.springs.wing.t = 0;
+    b.springs.sit.t = 0.45 + b.rest.sit;
+    b.springs.squash.t = 0.97 + b.rest.squash;
+    b.springs.sink.t = 0.15;
+    b.springs.pitch.t = b.rest.pitch;
+    b.springs.tail.t = b.rest.tail;
+    b.springs.head.t = b.rest.head;
   }
 
   function makeBird(i) {
@@ -139,24 +198,36 @@
       scale: rand(0.94, 1.06),
       plump: rand(0.97, 1.05),
       tailScale: rand(0.85, 1.15),
-      flap: rand(7, 9),
-      restHead: rand(-6, 6),
-      restTail: rand(-6, 6),
-      restPitch: rand(-2, 2)
+      flap: rand(7, 9)
+    };
+    var rest = {
+      sit: rand(-0.14, 0.14),
+      squash: rand(-0.02, 0.01),
+      pitch: rand(-2, 2),
+      tail: rand(-6, 6),
+      head: rand(-6, 6)
     };
     el.style.setProperty('--scale', trait.scale.toFixed(3));
     layer.appendChild(el);
     var b = {
-      el: el, trait: trait, parts: {},
+      el: el, trait: trait, rest: rest, parts: {},
       x: 0, y: 0, vx: 0, vy: 0, dir: 1, mode: 'perch',
-      timer: rand(2.5, 7) + i * 1.7, headTimer: rand(1.5, 3),
-      target: null, phase: Math.random(), lift: 0, scared: 0,
-      vals: {
-        sit: 0.45, squash: 0.97, sink: 0.15, pitch: trait.restPitch,
-        wing: 0, open: 0, tail: trait.restTail, legs: 1,
-        face: 1, head: trait.restHead
-      }
+      timer: rand(5, 10) + i * 1.7, headTimer: rand(1.5, 3), idleTimer: rand(2, 5),
+      target: null, phase: Math.random(), lift: 0, scared: 0
     };
+    b.springs = {
+      squash: spring(0.97 + rest.squash, 900, 27, 0.002),
+      sit: spring(0.45 + rest.sit, 420, 32, 0.005),
+      sink: spring(0.15, 380, 30, 0.01),
+      pitch: spring(rest.pitch, 600, 38, 0.05),
+      wing: spring(0, 1100, 46, 0.05),
+      open: spring(0, 500, 40, 0.005),
+      tail: spring(rest.tail, 700, 30, 0.05),
+      legs: spring(1, 900, 60, 0.005),
+      face: spring(1, 2500, 100, 0.005),
+      head: spring(rest.head, 520, 34, 0.05)
+    };
+    b.list = Object.values(b.springs);
     ['pose', 'upper', 'head', 'wing', 'tail', 'legs', 'toes'].forEach(function (k) {
       b.parts[k] = el.querySelector('.' + k);
     });
@@ -164,12 +235,12 @@
     return b;
   }
 
-  for (var i = 0; i < 3; i++) makeBird(i);
+  for (var i = 0; i < 2; i++) makeBird(i);
 
   if (reduced) {
     size();
     birds.forEach(function (b, i) {
-      var p = PERCHES[Math.min(i, PERCHES.length - 1)];
+      var p = PERCHES[i % PERCHES.length];
       settle(b, { x: p.x * W, y: p.y * H - 0.28, side: p.side });
       draw(b);
     });
@@ -177,14 +248,12 @@
   } else {
     size();
     settle(birds[0], { x: PERCHES[0].x * W, y: PERCHES[0].y * H - 0.28, side: -1 });
-    settle(birds[1], { x: PERCHES[2].x * W, y: PERCHES[2].y * H - 0.28, side: 1 });
-    takeOff(birds[2], perchPoint(birds[2]));
-    draw(birds[2]);
+    settle(birds[1], { x: PERCHES[1].x * W, y: PERCHES[1].y * H - 0.28, side: 1 });
+    draw(birds[0]); draw(birds[1]);
   }
 
   function step(b, dt, t) {
-    var v = b.vals;
-    var target;
+    var s = b.springs;
 
     if (b.mode === 'perch') {
       b.timer -= dt;
@@ -193,67 +262,65 @@
         b.headTimer = rand(1.4, 4);
         b.headTarget = rand(-10, 10);
       }
-      if (b.timer <= 0) {
-        if (Math.random() < 0.65) takeOff(b, perchPoint(b));
-        else takeOff(b, waypoint());
+      s.head.t = b.headTarget;
+      b.idleTimer -= dt;
+      if (b.idleTimer <= 0) {
+        b.idleTimer = rand(2.2, 5.5);
+        s.sit.t = 0.45 + b.rest.sit + rand(-0.05, 0.05);
+        s.squash.t = 0.97 + b.rest.squash + rand(-0.008, 0.008);
+        s.tail.t = b.rest.tail + rand(-3, 3);
       }
-      target = {
-        sit: 0.45, squash: 0.97, sink: 0.15, pitch: b.trait.restPitch,
-        open: 0, tail: b.trait.restTail, legs: 1, face: b.dir, head: b.headTarget
-      };
-      v.wing = smooth(v.wing, 0, dt, 16);
+      if (b.timer <= 0) {
+        var other = birds.filter(function (o) { return o !== b; })[0];
+        if (other && other.mode === 'fly') {
+          b.timer = rand(1.2, 2.2);
+        } else {
+          takeOff(b, waypoint(b));
+        }
+      }
       b.lift = 0;
     } else {
       var q = b.target;
       if (!q) { takeOff(b, perchPoint(b)); return; }
       var dx = q.x - b.x, dy = q.y - b.y;
-      var d = Math.hypot(dx, dy) || 1;
-      if (d < 0.35) {
+      var dist = Math.hypot(dx, dy);
+      if (dist < 0.16) {
         if (q.perch) { settle(b, q); return; }
-        if (Math.random() < 0.45) takeOff(b, perchPoint(b));
-        else b.target = waypoint();
+        b.target = perchPoint(b);
         return;
       }
+      var d = dist || 1;
 
       b.scared = Math.max(0, b.scared - dt);
-      var speed = (b.scared > 0 ? 8 : 4.4) + Math.sin(t * 2.2 + b.phase * 6) * 0.7;
-      var ax = (dx / d * speed - b.vx) * 3.2;
-      var ay = (dy / d * speed - b.vy) * 3.2;
-      b.vx += ax * dt;
-      b.vy += ay * dt;
+      var speed = (b.scared > 0 ? 7.5 : 4.2) * Math.min(1, d / 1.1);
+      var k = 1 - Math.exp(-dt * 2.6);
+      b.vx += (dx / d * speed - b.vx) * k;
+      b.vy += (dy / d * speed - b.vy) * k;
+      var sp = Math.hypot(b.vx, b.vy);
+      if (sp > 9) { b.vx = b.vx / sp * 9; b.vy = b.vy / sp * 9; }
       b.x += b.vx * dt;
       b.y += b.vy * dt;
 
-      if (b.x < 0.4) b.vx += 3 * dt;
-      if (b.x > W - 0.4) b.vx -= 3 * dt;
-      if (b.y < 0.44 * H) b.vy += 3 * dt;
-      if (b.y > 0.84 * H) b.vy -= 3 * dt;
-      if (Math.abs(b.vx) > 0.3) b.dir = b.vx < 0 ? -1 : 1;
+      if (Math.abs(b.vx) > 0.25) b.dir = b.vx < 0 ? -1 : 1;
 
       b.phase += dt * b.trait.flap;
       var sway = Math.sin(b.phase * Math.PI * 2);
-      v.wing = 20 + 60 * sway;
+      s.wing.t = 20 + 60 * sway;
       b.lift = -0.035 * Math.cos(b.phase * Math.PI * 2);
 
       var pitch = Math.atan2(b.vy, Math.abs(b.vx)) * 180 / Math.PI * 0.8 + 8;
-      target = {
-        sit: 0, squash: 1, sink: 0, pitch: clamp(pitch, -40, 50),
-        open: 1, tail: 0, legs: 0, face: b.dir, head: 0
-      };
+      s.pitch.t = clamp(pitch, -40, 50);
+      s.face.t = b.dir;
+      s.tail.t = 0;
+      s.head.t = 0;
+      s.sit.t = 0;
+      s.squash.t = 1;
+      s.sink.t = 0;
+      s.legs.t = 0;
+      s.open.t = 1;
     }
 
-    v.sit = smooth(v.sit, target.sit, dt, 10);
-    v.squash = smooth(v.squash, target.squash, dt, 10);
-    v.sink = smooth(v.sink, target.sink, dt, 10);
-    v.pitch = smooth(v.pitch, target.pitch, dt, 12);
-    v.open = smooth(v.open, target.open, dt, 12);
-    v.tail = smooth(v.tail, target.tail, dt, 8);
-    v.legs = smooth(v.legs, target.legs, dt, 14);
-    v.head = smooth(v.head, target.head, dt, 6);
-    v.face = smooth(v.face, target.face, dt, 8);
-
-    if (b.mode === 'perch') b.lift = 0;
-
+    stepSprings(b.list, dt);
     draw(b);
   }
 
@@ -286,7 +353,7 @@
     birds.forEach(function (b) {
       var d = Math.hypot(b.x - px, b.y - py);
       if (d > 6 && b.mode === 'perch') return;
-      b.scared = 1.6;
+      b.scared = 1.4;
       var away = Math.atan2(b.y - py, b.x - px);
       takeOff(b, {
         x: clamp(b.x + Math.cos(away) * rand(4, 8), 0.5, W - 0.5),
