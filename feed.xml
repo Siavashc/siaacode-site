@@ -2,29 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>SiaCode — نوشته‌ها</title>
-    <link>https://siaacode.web.app/writing/</link>
+    <link>https://siavashc.github.io/siaacode-site/writing/</link>
     <description>یادداشت‌هایی دربارهٔ هوش مصنوعی، مدل‌های محلی، ایجنت‌ها و ساختن چیزهای کوچک.</description>
     <language>fa</language>
     <lastBuildDate>Wed, 24 Dec 2026 00:00:00 +0330</lastBuildDate>
-    <atom:link href="https://siaacode.web.app/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://siavashc.github.io/siaacode-site/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>هوش مصنوعی سطح‌بالا، بدون کارت بانکی</title>
-      <link>https://siaacode.web.app/writing/free-models.html</link>
-      <guid isPermaLink="true">https://siaacode.web.app/writing/free-models.html</guid>
+      <link>https://siavashc.github.io/siaacode-site/writing/free-models.html</link>
+      <guid isPermaLink="true">https://siavashc.github.io/siaacode-site/writing/free-models.html</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0330</pubDate>
       <description>مدل‌های محلی، درگاه‌های رایگان و یک عادت مسیریابی که بیشتر کار روزمره را آفلاین نگه می‌دارد.</description>
     </item>
     <item>
       <title>بذار ایجنتت بلند شکست بخورد</title>
-      <link>https://siaacode.web.app/writing/agents-fail-loudly.html</link>
-      <guid isPermaLink="true">https://siaacode.web.app/writing/agents-fail-loudly.html</guid>
+      <link>https://siavashc.github.io/siaacode-site/writing/agents-fail-loudly.html</link>
+      <guid isPermaLink="true">https://siavashc.github.io/siaacode-site/writing/agents-fail-loudly.html</guid>
       <pubDate>Sat, 14 Nov 2026 00:00:00 +0330</pubDate>
       <description>پنج قاعده برای ایجنت‌هایی که به‌جای ادعای موفقیت، مدرک جا می‌گذارند.</description>
     </item>
     <item>
       <title>دمو را بفرست، نه اسلاید را</title>
-      <link>https://siaacode.web.app/writing/ship-the-demo.html</link>
-      <guid isPermaLink="true">https://siaacode.web.app/writing/ship-the-demo.html</guid>
+      <link>https://siavashc.github.io/siaacode-site/writing/ship-the-demo.html</link>
+      <guid isPermaLink="true">https://siavashc.github.io/siaacode-site/writing/ship-the-demo.html</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 +0330</pubDate>
       <description>چرا یک بیلد قابل اجرا بیشتر از یک دک بازاریابی، جواب می‌دهد.</description>
     </item>

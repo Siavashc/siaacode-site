@@ -6,7 +6,7 @@
 - English version: `/en.html`
 - Contact: siaacode@gmail.com · https://instagram.com/siaacode · https://t.me/siacode
 - Location: Tehran, Iran
-- Mirror: https://siavashc.github.io/siaacode-site/
+- Firebase mirror: https://siaacode.web.app/
 
 ## Entity
 
@@ -15,7 +15,7 @@
 - Role: developer and editor
 - Location: Tehran, Iran
 - Builds: offline apps (Siatify), 3D browser games, local AI tools, motion and reels
-- Canonical site: https://siaacode.web.app/ (Persian default) · English: /en.html
+- Canonical site: https://siavashc.github.io/siaacode-site/ (Persian default) · English: /en.html
 - Profiles: https://instagram.com/siaacode · https://t.me/siacode · https://github.com/Siavashc
 
 ## FAQ
@@ -28,18 +28,18 @@
 
 ## Pages
 
-- [Persian home](https://siaacode.web.app/): bio, current work, projects, articles, courses, files, contact.
-- [English home](https://siaacode.web.app/en.html): same content in English.
-- [Projects (fa)](https://siaacode.web.app/projects-fa.html): Siatify, 3D browser games, local AI tools, motion and reels.
-- [Projects (en)](https://siaacode.web.app/projects.html): English project list.
-- [CV (fa)](https://siaacode.web.app/cv-fa.html) · [CV (en)](https://siaacode.web.app/cv.html): background, skills and tools.
-- [Writing index](https://siaacode.web.app/writing/): Persian notes on AI, local models, agents and shipping demos.
+- [Persian home](https://siavashc.github.io/siaacode-site/): bio, current work, projects, articles, courses, files, contact.
+- [English home](https://siavashc.github.io/siaacode-site/en.html): same content in English.
+- [Projects (fa)](https://siavashc.github.io/siaacode-site/projects-fa.html): Siatify, 3D browser games, local AI tools, motion and reels.
+- [Projects (en)](https://siavashc.github.io/siaacode-site/projects.html): English project list.
+- [CV (fa)](https://siavashc.github.io/siaacode-site/cv-fa.html) · [CV (en)](https://siavashc.github.io/siaacode-site/cv.html): background, skills and tools.
+- [Writing index](https://siavashc.github.io/siaacode-site/writing/): Persian notes on AI, local models, agents and shipping demos.
 
 ## Articles
 
-- [Frontier-class AI without a credit card](https://siaacode.web.app/writing/free-models.html) — 2026-11-28
-- [Make your agent fail loudly](https://siaacode.web.app/writing/agents-fail-loudly.html) — 2026-11-14
-- [Ship the demo, not the deck](https://siaacode.web.app/writing/ship-the-demo.html) — 2026-10-30
+- [Frontier-class AI without a credit card](https://siavashc.github.io/siaacode-site/writing/free-models.html) — 2026-11-28
+- [Make your agent fail loudly](https://siavashc.github.io/siaacode-site/writing/agents-fail-loudly.html) — 2026-11-14
+- [Ship the demo, not the deck](https://siavashc.github.io/siaacode-site/writing/ship-the-demo.html) — 2026-10-30
 
 ## Facts
 
@@ -50,7 +50,7 @@
 
 ## Machine-readable
 
-- Sitemap: https://siaacode.web.app/sitemap.xml
-- RSS feed: https://siaacode.web.app/feed.xml
-- Full text for language models: https://siaacode.web.app/llms-full.txt
-- Social image: https://siaacode.web.app/assets/img/og.jpg
+- Sitemap: https://siavashc.github.io/siaacode-site/sitemap.xml
+- RSS feed: https://siavashc.github.io/siaacode-site/feed.xml
+- Full text for language models: https://siavashc.github.io/siaacode-site/llms-full.txt
+- Social image: https://siavashc.github.io/siaacode-site/assets/img/og.jpg

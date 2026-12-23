@@ -26,4 +26,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://siaacode.web.app/sitemap.xml
+Sitemap: https://siavashc.github.io/siaacode-site/sitemap.xml
