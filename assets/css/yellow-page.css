@@ -9,7 +9,7 @@
 
 :root{
   --bg:#080806; --bg-2:#0e0d09; --bg-3:#14120b;
-  --ink:#f4f1e6; --ink-2:#d8d3c4; --muted:#948f80; --faint:#777265;
+  --ink:#f4f1e6; --ink-2:#d8d3c4; --muted:#948f80; --faint:#8a8475;
   --rule:rgba(244,241,230,.14); --rule-strong:rgba(244,241,230,.3);
   --yellow:#ffd400; --yellow-soft:rgba(255,212,0,.1); --yellow-ink:#151200;
   --maxw:980px; --pad:clamp(20px,5vw,56px);

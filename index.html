@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SiaCode | Siavash, developer and editor</title>
-<meta name="description" content="Siavash builds small software and films the process. Projects, notes, courses and files from SiaCode.">
+<title>SiaCode | سیاوش، برنامه‌نویس و تدوینگر</title>
+<meta name="description" content="سیاوش نرم‌افزارهای کوچک می‌سازد و از ساختنشان فیلم می‌گیرد. پروژه‌ها، یادداشت‌ها، دوره‌ها و فایل‌ها از SiaCode.">
 <meta name="theme-color" content="#080806">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Estedad-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Bricolage";src:url("assets/fonts/Bricolage-500.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Bricolage";src:url("assets/fonts/Bricolage-700.woff2") format("woff2");font-weight:700;font-display:swap}
@@ -19,7 +21,7 @@
 
 :root{
   --bg:#080806; --bg-2:#0e0d09; --bg-3:#14120b;
-  --ink:#f4f1e6; --ink-2:#d8d3c4; --muted:#948f80; --faint:#777265;
+  --ink:#f4f1e6; --ink-2:#d8d3c4; --muted:#948f80; --faint:#8a8475;
   --rule:rgba(244,241,230,.14); --rule-strong:rgba(244,241,230,.3);
   --yellow:#ffd400; --yellow-ink:#151200;
   --maxw:1200px; --pad:clamp(20px,5vw,64px);
@@ -158,7 +160,7 @@ main{position:relative;z-index:2}
 .hero.in .hero-links{opacity:1;transform:none;transition-delay:.23s}
 .hero.in .hero-now{opacity:1;transform:none;transition-delay:.3s}
 .typing{
-  position:relative;z-index:4;margin-top:18px;min-height:1.3em;text-align:center;
+  position:relative;z-index:4;margin-top:18px;height:1.6em;min-height:0;text-align:center;display:flex;align-items:center;justify-content:center;white-space:nowrap;
   font:500 clamp(24px,3vw,40px)/1.2 var(--display);
   letter-spacing:-.025em;color:var(--ink);
 }
@@ -381,7 +383,58 @@ footer a:hover{color:var(--yellow)}
   .about-copy p.lead,.contact h2{clip-path:none!important}
   .grain{animation:none}
 }
+
+/* ---------- Persian ---------- */
+@font-face{font-family:"Estedad";src:url("assets/fonts/Estedad-700.woff2") format("woff2");font-weight:700;font-display:swap}
+html[lang="fa"]{--display:"Estedad","Vazir",sans-serif;--body:"Vazir","Segoe UI",sans-serif}
+html[lang="fa"] body{font-family:var(--body);letter-spacing:0}
+html[lang="fa"] .hero-copy h1{font-size:clamp(30px,3.7vw,56px);line-height:1.28;letter-spacing:0;max-width:17ch}
+html[lang="fa"] .sec-head h2{font-size:clamp(34px,4.6vw,64px);letter-spacing:0;line-height:1.18}
+html[lang="fa"] .typing{font-size:clamp(22px,2.7vw,36px);letter-spacing:0;line-height:1.5}
+html[lang="fa"] .typing .special{letter-spacing:0;margin-inline:6px}
+html[lang="fa"] .pcard h3,html[lang="fa"] .arow h3,html[lang="fa"] .syl-item h3,html[lang="fa"] .asset-name{letter-spacing:0}
+html[lang="fa"] .arow h3{line-height:1.5}
+html[lang="fa"] .contact h2{letter-spacing:0;line-height:1.3}
+html[lang="fa"] .brand{letter-spacing:0}
+html[lang="fa"] .lang-switch{font-family:var(--body);font-size:12px}
+html[lang="fa"] .hero-copy{text-align:start}
+
+/* ---------- faq ---------- */
+.faq{max-width:900px;margin:0 auto;border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{display:flex;justify-content:space-between;gap:18px;cursor:pointer;padding:18px 0;font:500 clamp(16px,1.6vw,20px)/1.4 var(--display);color:var(--ink);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--mono);color:var(--yellow);font-size:18px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{max-width:70ch;padding:0 0 20px;color:var(--muted);font-size:14.5px}
 </style>
+
+<!-- SEO: added 2026-12-23 -->
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Siavash">
+<link rel="canonical" href="https://siaacode.web.app/">
+<link rel="alternate" hreflang="fa" href="https://siaacode.web.app/">
+<link rel="alternate" hreflang="en" href="https://siaacode.web.app/en.html">
+<link rel="alternate" hreflang="x-default" href="https://siaacode.web.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SiaCode">
+<meta property="og:title" content="SiaCode | سیاوش، برنامه‌نویس و تدوینگر">
+<meta property="og:description" content="سیاوش نرم‌افزارهای کوچک می‌سازد و از ساختنشان فیلم می‌گیرد. پروژه‌ها، یادداشت‌ها، دوره‌ها و فایل‌ها از SiaCode.">
+<meta property="og:url" content="https://siaacode.web.app/">
+<meta property="og:image" content="https://siaacode.web.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SiaCode — Siavash, developer and editor">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SiaCode | سیاوش، برنامه‌نویس و تدوینگر">
+<meta name="twitter:description" content="سیاوش نرم‌افزارهای کوچک می‌سازد و از ساختنشان فیلم می‌گیرد. پروژه‌ها، یادداشت‌ها، دوره‌ها و فایل‌ها از SiaCode.">
+<meta name="twitter:image" content="https://siaacode.web.app/assets/img/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://siaacode.web.app/#person","name":"Siavash","alternateName":["سیاوش","SiaCode","سیااکد","Siavash SiaCode"],"jobTitle":"Developer and editor","description":"Siavash (سیاوش), known online as SiaCode, is a developer and editor based in Tehran. He builds offline apps, browser games and local AI tools, and films the process.","url":"https://siaacode.web.app/","image":"https://siaacode.web.app/assets/img/siavash.webp","email":"mailto:siaacode@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Tehran","addressCountry":"IR"},"sameAs":["https://instagram.com/siaacode","https://t.me/siacode","https://github.com/Siavashc"],"knowsAbout":["Web development","Local AI models","Offline-first apps","Browser games","Video editing","Motion design"],"knowsLanguage":["fa","en"],"mainEntityOfPage":{"@id":"https://siaacode.web.app/#profile"}},{"@type":"WebSite","@id":"https://siaacode.web.app/#website","url":"https://siaacode.web.app/","name":"SiaCode","inLanguage":["fa","en"],"publisher":{"@id":"https://siaacode.web.app/#person"},"alternateName":["SiaCode","سیااکد","Siavash"]},{"@type":"FAQPage","@id":"https://siaacode.web.app/#faq","inLanguage":"fa","mainEntity":[{"@type":"Question","name":"سیاوش کیست؟","acceptedAnswer":{"@type":"Answer","text":"سیاوش، با نام کاری SiaCode، برنامه‌نویس و تدوینگر ساکن تهران است. اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی می‌سازد و از روند ساخت‌شان فیلم می‌گیرد."}},{"@type":"Question","name":"SiaCode چیست؟","acceptedAnswer":{"@type":"Answer","text":"SiaCode نام کاری سیاوش و نام همین سایت است. پروژه‌ها، ریل‌ها و نوشته‌ها با همین نام منتشر می‌شوند."}},{"@type":"Question","name":"سیاوش چه چیزهایی می‌سازد؟","acceptedAnswer":{"@type":"Answer","text":"اپ‌های آفلاین مثل سیاتیفای، بازی‌های مرورگری سه‌بعدی، ابزارهای محلی هوش مصنوعی و موشن و تدوین."}},{"@type":"Question","name":"چطور می‌توان با سیاوش تماس گرفت؟","acceptedAnswer":{"@type":"Answer","text":"از طریق ایمیل siaacode@gmail.com، اینستاگرام siaacode یا تلگرام siacode."}},{"@type":"Question","name":"این سایت به چه زبان‌هایی است؟","acceptedAnswer":{"@type":"Answer","text":"فارسی به‌عنوان زبان پیش‌فرض و انگلیسی. تغییر زبان از بالای صفحه انجام می‌شود."}}]},{"@type":"ProfilePage","@id":"https://siaacode.web.app/#profile","url":"https://siaacode.web.app/","name":"Siavash (SiaCode)","inLanguage":"fa","isPartOf":{"@id":"https://siaacode.web.app/#website"},"mainEntity":{"@id":"https://siaacode.web.app/#person"}}]}</script>
+<!-- /SEO -->
+<link rel="alternate" type="application/rss+xml" title="SiaCode — نوشته‌ها" href="feed.xml">
 </head>
 <body>
 
@@ -390,30 +443,30 @@ footer a:hover{color:var(--yellow)}
 
 <header class="top" data-header>
   <a class="brand" href="#top">SiaCode<b>.</b></a>
-  <nav aria-label="Main">
-    <a href="cv.html">CV</a>
-    <a href="#projects">Projects</a>
-    <a href="#articles">Articles</a>
-    <a href="#courses">Courses</a>
-    <a href="#assets">Assets</a>
-    <a href="#about">About me</a>
-    <a href="#contact">Contact</a>
-    <a href="fa.html" lang="fa" dir="rtl" class="lang-switch">فارسی</a>
+  <nav aria-label="اصلی">
+    <a href="cv-fa.html">رزومه</a>
+    <a href="#projects">پروژه‌ها</a>
+    <a href="#articles">نوشته‌ها</a>
+    <a href="#courses">دوره‌ها</a>
+    <a href="#assets">فایل‌ها</a>
+    <a href="#about">درباره من</a>
+    <a href="#contact">تماس</a>
+    <a href="en.html" lang="en" dir="ltr" class="lang-switch">EN</a>
   </nav>
-  <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobileMenu" aria-label="Menu">
+  <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobileMenu" aria-label="منو">
     <span></span><span></span><span></span>
   </button>
 </header>
 
 <div class="mobile-menu" id="mobileMenu" data-menu>
-  <a href="cv.html">CV</a>
-  <a href="#projects">Projects</a>
-  <a href="#articles">Articles</a>
-  <a href="#courses">Courses</a>
-  <a href="#assets">Assets</a>
-  <a href="#about">About me</a>
-  <a href="#contact">Contact</a>
-  <a href="fa.html" lang="fa" dir="rtl" class="lang-switch">فارسی</a>
+  <a href="cv-fa.html">رزومه</a>
+  <a href="#projects">پروژه‌ها</a>
+  <a href="#articles">نوشته‌ها</a>
+  <a href="#courses">دوره‌ها</a>
+  <a href="#assets">فایل‌ها</a>
+  <a href="#about">درباره من</a>
+  <a href="#contact">تماس</a>
+  <a href="en.html" lang="en" dir="ltr" class="lang-switch">EN</a>
 </div>
 
 <main id="top">
@@ -421,75 +474,75 @@ footer a:hover{color:var(--yellow)}
   <section class="hero" id="hero">
     <div class="hero-grid">
       <div class="hero-copy">
-        <h1>I build small software and film how it was made.</h1>
-        <p class="hero-lede">Offline apps, browser games and local AI tools. Most of it happens alone in Tehran, usually at night. The rest gets filmed.</p>
+        <h1>نرم‌افزارهای کوچک می‌سازم و از ساختنشان فیلم می‌گیرم.</h1>
+        <p class="hero-lede">اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی. بیشترش شب‌ها، تنها، در تهران ساخته می‌شود. بقیه‌اش فیلم می‌شود.</p>
         <div class="hero-links">
-          <a href="#projects">Projects</a>
-          <a href="#articles">Articles</a>
-          <a href="cv.html">CV</a>
+          <a href="#projects">پروژه‌ها</a>
+          <a href="#articles">نوشته‌ها</a>
+          <a href="cv-fa.html">رزومه</a>
         </div>
-        <p class="hero-now">Now: Siatify 1.2 and a reel most weeks.</p>
+        <p class="hero-now">این روزها: سیاتیفای ۱٫۲ و تقریباً هر هفته یک ریل.</p>
       </div>
       <div class="hero-visual">
         <div class="portrait" id="portrait">
           <div class="portrait-frame">
-            <img src="assets/img/siavash.webp" alt="Siavash, the developer and editor behind SiaCode">
+            <img src="assets/img/siavash.webp" srcset="assets/img/siavash-600.webp 600w, assets/img/siavash.webp 950w" sizes="(max-width: 760px) 90vw, 45vw" width="950" height="1146" fetchpriority="high" decoding="async" alt="سیاوش، برنامه‌نویس و تدوینگر پشت SiaCode">
             <span class="portrait-glow" aria-hidden="true"><span class="portrait-light"></span></span>
           </div>
           <div class="shoulder-birds" id="shoulderBirds" aria-hidden="true"></div>
         </div>
         <div class="typing" aria-hidden="true"><span id="typed"></span></div>
-        <p class="sr-only">Hey there. I'm Siavash. This is SiaCode. Welcome to my site.</p>
+        <p class="sr-only">سلام. من سیاوشم. این SiaCode است. به سایت من خوش آمدی.</p>
       </div>
     </div>
   </section>
 
   <section class="section" id="projects">
     <div class="sec-head">
-      <h2>Projects</h2>
-      <p>Four projects, still in use. Hover the pocket.</p>
+      <h2>پروژه‌ها</h2>
+      <p>چهار پروژه که هنوز کار می‌کنند. روی جیب برو.</p>
     </div>
     <div class="pocket" id="pocket">
       <div class="pocket-cards">
-        <a class="pcard" href="projects.html#siatify"><div><h3>Siatify</h3><span class="ptag">Offline player</span></div></a>
-        <a class="pcard" href="projects.html#games"><div><h3>3D games</h3><span class="ptag">Browser games</span></div></a>
-        <a class="pcard" href="projects.html#ai"><div><h3>AI tools</h3><span class="ptag">Local models</span></div></a>
-        <a class="pcard" href="projects.html#motion"><div><h3>Motion</h3><span class="ptag">Reels and film</span></div></a>
+        <a class="pcard" href="projects-fa.html#siatify"><div><h3>سیاتیفای</h3><span class="ptag">پخش‌کننده آفلاین</span></div></a>
+        <a class="pcard" href="projects-fa.html#games"><div><h3>بازی‌های سه‌بعدی</h3><span class="ptag">بازی مرورگری</span></div></a>
+        <a class="pcard" href="projects-fa.html#ai"><div><h3>ابزارهای هوش مصنوعی</h3><span class="ptag">مدل‌های محلی</span></div></a>
+        <a class="pcard" href="projects-fa.html#motion"><div><h3>موشن</h3><span class="ptag">ریل و فیلم</span></div></a>
       </div>
       <div class="pocket-front" aria-hidden="true"></div>
-      <a class="pocket-more" href="projects.html">More projects</a>
+      <a class="pocket-more" href="projects-fa.html">پروژه‌های بیشتر</a>
     </div>
     <div class="pocket-hint">
-      <span>Hover the pocket, or open it with the button.</span>
-      <button class="pocket-toggle" type="button" id="pocketToggle" aria-expanded="false">Open pocket</button>
+      <span>روی جیب برو، یا با دکمه بازش کن.</span>
+      <button class="pocket-toggle" type="button" id="pocketToggle" aria-expanded="false">باز کردن جیب</button>
     </div>
   </section>
 
   <section class="section" id="articles">
     <div class="sec-head">
-      <h2>Articles</h2>
-      <p>Three notes from the build.</p>
+      <h2>نوشته‌ها</h2>
+      <p>سه یادداشت از دل ساخت.</p>
     </div>
     <div class="articles">
       <a class="arow" href="writing/free-models.html">
-        <span class="adate">28 Nov 2026</span>
+        <span class="adate">۲۸ نوامبر ۲۰۲۶</span>
         <div>
-          <h3>Frontier-class AI without a credit card</h3>
-          <p class="aex">Local models, free gateways, and routing by task instead of hype.</p>
+          <h3>هوش مصنوعی سطح‌بالا، بدون کارت بانکی</h3>
+          <p class="aex">مدل‌های محلی، درگاه‌های رایگان و مسیریابی بر اساس کار، نه هیاهو.</p>
         </div>
       </a>
       <a class="arow" href="writing/agents-fail-loudly.html">
-        <span class="adate">14 Nov 2026</span>
+        <span class="adate">۱۴ نوامبر ۲۰۲۶</span>
         <div>
-          <h3>Make your agent fail loudly</h3>
-          <p class="aex">Verify artifacts, write state, stop on unknowns, and put a human gate on anything irreversible.</p>
+          <h3>بذار ایجنتت بلند شکست بخوره</h3>
+          <p class="aex">محصول را چک کن، وضعیت را بنویس، سر ناشناخته‌ها بایست و برای کارهای برگشت‌ناپذیر دروازه انسانی بگذار.</p>
         </div>
       </a>
       <a class="arow" href="writing/ship-the-demo.html">
-        <span class="adate">30 Oct 2026</span>
+        <span class="adate">۳۰ اکتبر ۲۰۲۶</span>
         <div>
-          <h3>Ship the demo, not the deck</h3>
-          <p class="aex">A playable build is evidence. A deck is a promise. Ship the thing people can touch.</p>
+          <h3>دمو را بفرست، نه اسلاید را</h3>
+          <p class="aex">بیلد قابل اجرا مدرک است. دک وعده است. چیزی را بفرست که بشود لمسش کرد.</p>
         </div>
       </a>
     </div>
@@ -497,66 +550,67 @@ footer a:hover{color:var(--yellow)}
 
   <section class="section" id="courses">
     <div class="sec-head">
-      <h2>Courses</h2>
-      <p>The first course is in progress. The rest are planned.</p>
+      <h2>دوره‌ها</h2>
+      <p>دوره اول در حال ساخت است. بقیه برنامه‌ریزی شده‌اند.</p>
     </div>
     <div class="syllabus">
       <div class="syl-line" aria-hidden="true"><span class="syl-fill"></span></div>
       <div class="syl-item">
-        <h3>3D on the web</h3>
-        <p>Scene, camera, controls, and a loop that feels right on a phone.</p>
-        <span class="syl-state">In progress</span>
+        <h3>سه‌بعدی در وب</h3>
+        <p>صحنه، دوربین، کنترل‌ها و حلقه‌ای که روی موبایل درست حس شود.</p>
+        <span class="syl-state">در حال ساخت</span>
       </div>
       <div class="syl-item">
-        <h3>Local models on a laptop</h3>
-        <p>Quantization, routing by task, and private agent loops that fail loudly.</p>
-        <span class="syl-state">Planned</span>
+        <h3>مدل‌های محلی روی لپ‌تاپ</h3>
+        <p>کوانتیزه کردن، مسیریابی بر اساس کار و حلقه‌های ایجنت خصوصی که بلند شکست می‌خورند.</p>
+        <span class="syl-state">برنامه‌ریزی شده</span>
       </div>
       <div class="syl-item">
-        <h3>Editing for developers</h3>
-        <p>Hooks that survive mute, Persian captions at speed, and motion on a budget.</p>
-        <span class="syl-state">Planned</span>
+        <h3>تدوین برای برنامه‌نویس‌ها</h3>
+        <p>هوک‌هایی که با قطع صدا هم زنده می‌مانند، زیرنویس فارسی سریع و موشن با بودجه کم.</p>
+        <span class="syl-state">برنامه‌ریزی شده</span>
       </div>
     </div>
   </section>
 
   <section class="section" id="assets">
     <div class="sec-head">
-      <h2>Assets</h2>
-      <p>Files go out on Telegram as they are finished.</p>
+      <h2>فایل‌ها</h2>
+      <p>هر فایل که تمام شود، در تلگرام منتشر می‌شود.</p>
     </div>
     <div class="assets">
       <div class="asset">
         <button type="button" aria-expanded="false">
-          <span class="asset-name">Wallpapers</span>
-          <span class="astate">Planned</span>
+          <span class="asset-name">والپیپرها</span>
+          <span class="astate">برنامه‌ریزی شده</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="asset-detail"><div class="asset-detail-inner">
-          <p>Dark and yellow, for phone and desktop. Nothing is published yet.</p>
-          <a href="https://t.me/siacode" target="_blank" rel="noopener">Drops on Telegram</a>
+          <p>تیره و زرد، برای موبایل و دسکتاپ. هنوز چیزی منتشر نشده.</p>
+          <a href="https://t.me/siacode" target="_blank" rel="me noopener">انتشار در تلگرام</a>
+      <a href="https://github.com/Siavashc" target="_blank" rel="me noopener">GitHub</a>
         </div></div>
       </div>
       <div class="asset">
         <button type="button" aria-expanded="false">
-          <span class="asset-name">Presets</span>
-          <span class="astate">Planned</span>
+          <span class="asset-name">پریست‌ها</span>
+          <span class="astate">برنامه‌ریزی شده</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="asset-detail"><div class="asset-detail-inner">
-          <p>Color and type presets from the editing and Blender work. Nothing is published yet.</p>
-          <a href="https://t.me/siacode" target="_blank" rel="noopener">Drops on Telegram</a>
+          <p>پریست‌های رنگ و تایپوگرافی از کار تدوین و بلندر. هنوز چیزی منتشر نشده.</p>
+          <a href="https://t.me/siacode" target="_blank" rel="me noopener">انتشار در تلگرام</a>
         </div></div>
       </div>
       <div class="asset">
         <button type="button" aria-expanded="false">
-          <span class="asset-name">Code snippets</span>
-          <span class="astate">Planned</span>
+          <span class="asset-name">تیکه‌کدها</span>
+          <span class="astate">برنامه‌ریزی شده</span>
           <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="asset-detail"><div class="asset-detail-inner">
-          <p>Small Three.js and agent-loop pieces pulled from real builds. Nothing is published yet.</p>
-          <a href="https://t.me/siacode" target="_blank" rel="noopener">Drops on Telegram</a>
+          <p>تکه‌های کوچک Three.js و حلقه‌های ایجنت از بیلدهای واقعی. هنوز چیزی منتشر نشده.</p>
+          <a href="https://t.me/siacode" target="_blank" rel="me noopener">انتشار در تلگرام</a>
         </div></div>
       </div>
     </div>
@@ -564,30 +618,45 @@ footer a:hover{color:var(--yellow)}
 
   <section class="section" id="about">
     <div class="sec-head">
-      <h2>About me</h2>
-      <p>One person, working alone.</p>
+      <h2>درباره من</h2>
+      <p>یک نفر، تنها.</p>
     </div>
     <div class="about-grid">
       <div class="about-copy">
-        <p class="lead">I'm Siavash. I build small software and film how it was made.</p>
-        <p>Apps, browser games and AI tools, mostly built alone in Tehran. About 5,600 developers follow the reels. If you want to build something, or film something you already built, write to me.</p>
+        <p class="lead">من سیاوشم. نرم‌افزارهای کوچک می‌سازم و از ساختنشان فیلم می‌گیرم.</p>
+        <p>اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی، بیشترشان تنها در تهران ساخته می‌شوند. حدود ۵٬۶۰۰ برنامه‌نویس ریل‌ها را دنبال می‌کنند. اگر می‌خواهی چیزی بسازی، یا از چیزی که ساخته‌ای فیلم بگیری، بنویس.</p>
       </div>
       <dl class="facts">
-        <div><dt>Role</dt><dd>Developer and editor</dd></div>
-        <div><dt>Based</dt><dd>Tehran, Iran</dd></div>
-        <div><dt>Kit</dt><dd>Flutter, Three.js, Python, Blender</dd></div>
-        <div><dt>Now</dt><dd>Siatify 1.2 and weekly reels</dd></div>
+        <div><dt>نقش</dt><dd>برنامه‌نویس و تدوینگر</dd></div>
+        <div><dt>محل</dt><dd>تهران، ایران</dd></div>
+        <div><dt>ابزار</dt><dd>Flutter، Three.js، Python، Blender</dd></div>
+        <div><dt>الان</dt><dd>سیاتیفای ۱٫۲ و ریل‌های هفتگی</dd></div>
       </dl>
     </div>
   </section>
 
+  
+  <section class="section" id="faq">
+    <div class="sec-head">
+      <h2>پرسش‌های کوتاه</h2>
+      <p>درباره من و کارم.</p>
+    </div>
+    <div class="faq">
+      <details><summary>سیاوش کیست؟</summary><p>سیاوش، با نام کاری SiaCode، برنامه‌نویس و تدوینگر ساکن تهران است. اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی می‌سازد و از روند ساخت‌شان فیلم می‌گیرد.</p></details>
+      <details><summary>SiaCode چیست؟</summary><p>SiaCode نام کاری سیاوش و نام همین سایت است. پروژه‌ها، ریل‌ها و نوشته‌ها با همین نام منتشر می‌شوند.</p></details>
+      <details><summary>سیاوش چه چیزهایی می‌سازد؟</summary><p>اپ‌های آفلاین مثل سیاتیفای، بازی‌های مرورگری سه‌بعدی، ابزارهای محلی هوش مصنوعی و موشن و تدوین.</p></details>
+      <details><summary>چطور می‌توان با سیاوش تماس گرفت؟</summary><p>از طریق ایمیل siaacode@gmail.com، اینستاگرام siaacode یا تلگرام siacode.</p></details>
+      <details><summary>این سایت به چه زبان‌هایی است؟</summary><p>فارسی به‌عنوان زبان پیش‌فرض و انگلیسی. تغییر زبان از بالای صفحه انجام می‌شود.</p></details>
+    </div>
+  </section>
+
   <section class="section contact" id="contact">
-    <h2>Let's build something <span class="y">worth filming.</span></h2>
+    <h2>بیا چیزی بسازیم که <span class="y">فیلمش کنیم.</span></h2>
     <a class="mail" href="mailto:siaacode@gmail.com">siaacode@gmail.com</a>
     <div class="contact-links">
-      <a href="https://instagram.com/siaacode" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://t.me/siacode" target="_blank" rel="noopener">Telegram</a>
-      <a href="cv.html">CV</a>
+      <a href="https://instagram.com/siaacode" target="_blank" rel="me noopener">اینستاگرام</a>
+      <a href="https://t.me/siacode" target="_blank" rel="me noopener">تلگرام</a>
+      <a href="cv-fa.html">رزومه</a>
     </div>
   </section>
 
@@ -595,8 +664,8 @@ footer a:hover{color:var(--yellow)}
 
 <footer>
   <span>© <span data-year>2026</span> SiaCode</span>
-  <span>Tehran, Iran</span>
-  <a class="totop" href="#top">Back to top</a>
+  <span>تهران، ایران</span>
+  <a class="totop" href="#top">برگشت به بالا</a>
 </footer>
 
 <script src="assets/js/birds.js"></script>
@@ -655,10 +724,10 @@ footer a:hover{color:var(--yellow)}
   /* typing */
   var typed = document.getElementById('typed');
   var phrases = [
-    [{ text: 'hey there' }],
-    [{ text: "I'm siavash" }],
-    [{ text: 'This is ' }, { text: 'SiaCode', special: true }],
-    [{ text: 'welcome to my site' }]
+    [{ text: 'سلام' }],
+    [{ text: 'من سیاوشم' }],
+    [{ text: 'این ' }, { text: 'SiaCode', special: true }],
+    [{ text: 'به سایت من خوش اومدی' }]
   ];
   function renderPhrase(segments, count) {
     var html = '', left = count;
@@ -746,7 +815,7 @@ footer a:hover{color:var(--yellow)}
   pocketToggle.addEventListener('click', function () {
     var open = pocket.classList.toggle('open');
     pocketToggle.setAttribute('aria-expanded', String(open));
-    pocketToggle.textContent = open ? 'Close pocket' : 'Open pocket';
+    pocketToggle.textContent = open ? 'بستن جیب' : 'باز کردن جیب';
   });
 
   /* assets */
@@ -884,5 +953,6 @@ footer a:hover{color:var(--yellow)}
   });
 })();
 </script>
+<script defer src="assets/js/analytics.js"></script>
 </body>
 </html>

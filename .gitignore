@@ -4,3 +4,6 @@ README.md
 .playwright-mcp/
 Thumbs.db
 .DS_Store
+
+# firebase deploy cache
+.firebase/

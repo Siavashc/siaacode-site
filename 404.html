@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 | SiaCode</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#080806">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Bricolage";src:url("assets/fonts/Bricolage-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Plex Sans";src:url("assets/fonts/PlexSans-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Mono";src:url("assets/fonts/PlexMono-400.woff2") format("woff2");font-weight:400;font-display:swap}
+:root{--bg:#080806;--ink:#f4f1e6;--muted:#948f80;--rule:rgba(244,241,230,.14);--yellow:#ffd400;--yellow-ink:#151200}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.65 "Plex Sans","Segoe UI",system-ui,sans-serif;padding:24px}
+.wrap{width:100%;max-width:680px}
+.mono{font-family:"Plex Mono",ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:"Bricolage","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:clamp(40px,9vw,84px);line-height:.98;letter-spacing:-.03em;margin:18px 0 0}
+h1 span{color:var(--yellow)}
+p{color:var(--muted);margin:18px 0 0;max-width:46ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;padding-top:22px;border-top:1px solid var(--rule)}
+a{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border:1px solid var(--rule);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;transition:background .2s,border-color .2s,color .2s}
+a:hover{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+a.primary{background:var(--yellow);border-color:var(--yellow);color:var(--yellow-ink)}
+a.primary:hover{background:#fff;border-color:#fff}
+.foot{margin-top:26px;font-size:12px;color:#8a8475}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="mono">Error 404 / frame missing</div>
+  <h1>This page is not<br>in the <span>cut</span>.</h1>
+  <p>The link is broken, the file moved, or the scene was trimmed. Take another route below and you are back in the edit.</p>
+  <div class="links">
+    <a class="primary" href="/" data-path="">Back to the start &rarr;</a>
+    <a href="/projects.html" data-path="projects.html">Projects</a>
+    <a href="/writing/" data-path="writing/">Writing</a>
+    <a href="/fa.html" data-path="fa.html">فارسی</a>
+  </div>
+  <p class="foot">SiaCode &middot; Siavash, developer and editor</p>
+</main>
+<script>
+(function () {
+  var onGitHub = location.hostname.endsWith("github.io");
+  var root = onGitHub ? "/siaacode-site/" : "/";
+  if (onGitHub) {
+    document.querySelectorAll("a[data-path]").forEach(function (a) {
+      a.href = root + a.getAttribute("data-path");
+    });
+  }
+  var s = document.createElement("script");
+  s.defer = true;
+  s.src = root + "assets/js/analytics.js";
+  document.body.appendChild(s);
+})();
+</script>
+</body>
+</html>

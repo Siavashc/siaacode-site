@@ -1,0 +1,515 @@
+# SiaCode — full text for language models
+
+Source: https://siaacode.web.app
+Default language: Persian (fa). English: /en.html.
+Contact: siaacode@gmail.com · Tehran, Iran.
+
+
+
+## Persian home (fa, default)
+
+نرم‌افزارهای کوچک می‌سازم و از ساختنشان فیلم می‌گیرم.
+اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی. بیشترش شب‌ها، تنها، در تهران ساخته می‌شود. بقیه‌اش فیلم می‌شود.
+پروژه‌ها
+نوشته‌ها
+رزومه
+این روزها: سیاتیفای ۱٫۲ و تقریباً هر هفته یک ریل.
+سلام. من سیاوشم. این SiaCode است. به سایت من خوش آمدی.
+پروژه‌ها
+چهار پروژه که هنوز کار می‌کنند. روی جیب برو.
+سیاتیفای
+پخش‌کننده آفلاین
+بازی‌های سه‌بعدی
+بازی مرورگری
+ابزارهای هوش مصنوعی
+مدل‌های محلی
+موشن
+ریل و فیلم
+پروژه‌های بیشتر
+روی جیب برو، یا با دکمه بازش کن.
+باز کردن جیب
+نوشته‌ها
+سه یادداشت از دل ساخت.
+۲۸ نوامبر ۲۰۲۶
+هوش مصنوعی سطح‌بالا، بدون کارت بانکی
+مدل‌های محلی، درگاه‌های رایگان و مسیریابی بر اساس کار، نه هیاهو.
+۱۴ نوامبر ۲۰۲۶
+بذار ایجنتت بلند شکست بخوره
+محصول را چک کن، وضعیت را بنویس، سر ناشناخته‌ها بایست و برای کارهای برگشت‌ناپذیر دروازه انسانی بگذار.
+۳۰ اکتبر ۲۰۲۶
+دمو را بفرست، نه اسلاید را
+بیلد قابل اجرا مدرک است. دک وعده است. چیزی را بفرست که بشود لمسش کرد.
+دوره‌ها
+دوره اول در حال ساخت است. بقیه برنامه‌ریزی شده‌اند.
+سه‌بعدی در وب
+صحنه، دوربین، کنترل‌ها و حلقه‌ای که روی موبایل درست حس شود.
+در حال ساخت
+مدل‌های محلی روی لپ‌تاپ
+کوانتیزه کردن، مسیریابی بر اساس کار و حلقه‌های ایجنت خصوصی که بلند شکست می‌خورند.
+برنامه‌ریزی شده
+تدوین برای برنامه‌نویس‌ها
+هوک‌هایی که با قطع صدا هم زنده می‌مانند، زیرنویس فارسی سریع و موشن با بودجه کم.
+برنامه‌ریزی شده
+فایل‌ها
+هر فایل که تمام شود، در تلگرام منتشر می‌شود.
+والپیپرها
+برنامه‌ریزی شده
+تیره و زرد، برای موبایل و دسکتاپ. هنوز چیزی منتشر نشده.
+انتشار در تلگرام
+GitHub
+پریست‌ها
+برنامه‌ریزی شده
+پریست‌های رنگ و تایپوگرافی از کار تدوین و بلندر. هنوز چیزی منتشر نشده.
+انتشار در تلگرام
+تیکه‌کدها
+برنامه‌ریزی شده
+تکه‌های کوچک Three.js و حلقه‌های ایجنت از بیلدهای واقعی. هنوز چیزی منتشر نشده.
+انتشار در تلگرام
+درباره من
+یک نفر، تنها.
+من سیاوشم. نرم‌افزارهای کوچک می‌سازم و از ساختنشان فیلم می‌گیرم.
+اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی، بیشترشان تنها در تهران ساخته می‌شوند. حدود ۵٬۶۰۰ برنامه‌نویس ریل‌ها را دنبال می‌کنند. اگر می‌خواهی چیزی بسازی، یا از چیزی که ساخته‌ای فیلم بگیری، بنویس.
+نقش برنامه‌نویس و تدوینگر
+محل تهران، ایران
+ابزار Flutter، Three.js، Python، Blender
+الان سیاتیفای ۱٫۲ و ریل‌های هفتگی
+پرسش‌های کوتاه
+درباره من و کارم.
+سیاوش کیست؟ سیاوش، با نام کاری SiaCode، برنامه‌نویس و تدوینگر ساکن تهران است. اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی می‌سازد و از روند ساخت‌شان فیلم می‌گیرد.
+SiaCode چیست؟ SiaCode نام کاری سیاوش و نام همین سایت است. پروژه‌ها، ریل‌ها و نوشته‌ها با همین نام منتشر می‌شوند.
+سیاوش چه چیزهایی می‌سازد؟ اپ‌های آفلاین مثل سیاتیفای، بازی‌های مرورگری سه‌بعدی، ابزارهای محلی هوش مصنوعی و موشن و تدوین.
+چطور می‌توان با سیاوش تماس گرفت؟ از طریق ایمیل siaacode@gmail.com، اینستاگرام siaacode یا تلگرام siacode.
+این سایت به چه زبان‌هایی است؟ فارسی به‌عنوان زبان پیش‌فرض و انگلیسی. تغییر زبان از بالای صفحه انجام می‌شود.
+بیا چیزی بسازیم که فیلمش کنیم.
+siaacode@gmail.com
+اینستاگرام
+تلگرام
+رزومه
+
+
+## English home (en)
+
+I build small software and film how it was made.
+Offline apps, browser games and local AI tools. Most of it happens alone in Tehran, usually at night. The rest gets filmed.
+Projects
+Articles
+CV
+Now: Siatify 1.2 and a reel most weeks.
+Hey there. I'm Siavash. This is SiaCode. Welcome to my site.
+Projects
+Four projects, still in use. Hover the pocket.
+Siatify
+Offline player
+3D games
+Browser games
+AI tools
+Local models
+Motion
+Reels and film
+More projects
+Hover the pocket, or open it with the button.
+Open pocket
+Articles
+Three notes from the build.
+28 Nov 2026
+Frontier-class AI without a credit card
+Local models, free gateways, and routing by task instead of hype.
+14 Nov 2026
+Make your agent fail loudly
+Verify artifacts, write state, stop on unknowns, and put a human gate on anything irreversible.
+30 Oct 2026
+Ship the demo, not the deck
+A playable build is evidence. A deck is a promise. Ship the thing people can touch.
+Courses
+The first course is in progress. The rest are planned.
+3D on the web
+Scene, camera, controls, and a loop that feels right on a phone.
+In progress
+Local models on a laptop
+Quantization, routing by task, and private agent loops that fail loudly.
+Planned
+Editing for developers
+Hooks that survive mute, Persian captions at speed, and motion on a budget.
+Planned
+Assets
+Files go out on Telegram as they are finished.
+Wallpapers
+Planned
+Dark and yellow, for phone and desktop. Nothing is published yet.
+Drops on Telegram
+GitHub
+Presets
+Planned
+Color and type presets from the editing and Blender work. Nothing is published yet.
+Drops on Telegram
+Code snippets
+Planned
+Small Three.js and agent-loop pieces pulled from real builds. Nothing is published yet.
+Drops on Telegram
+About me
+One person, working alone.
+I'm Siavash. I build small software and film how it was made.
+Apps, browser games and AI tools, mostly built alone in Tehran. About 5,600 developers follow the reels. If you want to build something, or film something you already built, write to me.
+Role Developer and editor
+Based Tehran, Iran
+Kit Flutter, Three.js, Python, Blender
+Now Siatify 1.2 and weekly reels
+Short answers
+About me and the work.
+Who is Siavash? Siavash, known online as SiaCode, is a developer and editor based in Tehran. He builds offline apps, browser games and local AI tools, and films the process.
+What is SiaCode? SiaCode is Siavash's working name and the name of this site. Projects, reels and notes are published under it.
+What does Siavash build? Offline apps such as Siatify, 3D browser games, local AI tools, and motion and editing work.
+How can I contact Siavash? By email at siaacode@gmail.com, on Instagram at siaacode, or on Telegram at siacode.
+What languages is this site available in? Persian is the default, with an English version. Use the language switch in the header.
+Let's build something worth filming.
+siaacode@gmail.com
+Instagram
+Telegram
+CV
+
+
+## Projects (fa)
+
+پروژه‌ها | SiaCode
+SiaCode .
+خانه
+رزومه
+تماس
+EN
+برگشت به خانه
+پروژه‌ها .
+چهار چیزی که مدام بهشان برمی‌گردم. هر کدام یک سیستم کوچک است، ساخته شده که هم استفاده شود هم نشان داده شود.
+سیاتیفای
+یک پخش‌کننده موسیقی آفلاین برای اندروید. فایل‌های داخل گوشی را پیدا می‌کند، پلی‌لیست‌ها را روی دستگاه نگه می‌دارد و بدون اینترنت پخش می‌کند. بدون حساب، بدون تبلیغ. نسخه ۱٫۱.
+منتشر شده. اندروید، Flutter.
+در اینستاگرام ببین
+بازی‌های سه‌بعدی
+مترو دش، اورب راش و پیکسل گروو. بازی‌های مرورگری، بدون نصب و بدون استور. بیشتر کار صرف حسشان روی موبایل می‌شود: شتاب، تأخیر دوربین، اینکه ضربه چطور دیده شود.
+قابل بازی. مرورگر، Three.js.
+کلیپ‌ها را ببین
+ابزارهای هوش مصنوعی
+مدل‌های محلی برای کارهای خصوصی و تکراری: برچسب‌گذاری، خلاصه، بیرون کشیدن داده از متن شلوغ. مدل‌های میزبانی برای تصمیم‌های سخت. مسیریابی بر اساس اهمیت کار است، نه هیاهو. بیشتر کارها هیچ‌وقت از لپ‌تاپ بیرون نمی‌روند.
+در استفاده. Ollama، Python.
+یادداشتش را بخوان
+موشن
+فیلم‌های کوتاه درباره ساخت، برای صفحه موبایل. زیرنویس فارسی که بدون صدا هم خوانده شود. ریل‌ها بخشی از کارند، نه بازاریابی چسبیده به آن.
+ادامه دارد. اینستاگرام، Blender.
+ریل‌ها را ببین
+© 2026 SiaCode
+تهران، ایران
+خانه
+
+
+## Projects (en)
+
+Projects | SiaCode
+SiaCode .
+Home
+CV
+Contact
+فارسی
+Back home
+Projects .
+Four things I keep returning to. Each one is a small system, built to be shown as much as used.
+Siatify
+An offline music player for Android. It scans the files already on the phone, keeps playlists on the device, and plays without a connection. No account, no ads. Version 1.1.
+Shipped. Android, Flutter.
+See it on Instagram
+3D games
+Metro Dash, Orb Rush and Pixel Grove. Browser games with no install and no store. Most of the work goes into how they feel on a phone: acceleration, camera lag, the way a hit reads.
+Playable. Browser, Three.js.
+See the clips
+AI tools
+Local models for the private, repetitive jobs: tagging, summaries, pulling data out of messy text. Hosted models for the hard calls. Routing is by task importance, not by hype. Most tasks never leave the laptop.
+In use. Ollama, Python.
+Read the write-up
+Motion
+Short films about the builds, cut for a phone screen. Persian captions designed to be read without sound. The reels are part of the work, not marketing bolted onto it.
+Ongoing. Instagram, Blender.
+Watch the reels
+© 2026 SiaCode
+Tehran, Iran
+Home
+
+
+## CV (fa)
+
+رزومه | سیاوش / SiaCode
+SiaCode .
+خانه
+پروژه‌ها
+تماس
+EN
+برگشت به خانه
+سیاوش
+برنامه‌نویس و تدوینگر، SiaCode
+siaacode@gmail.com
+@siaacode
+t.me/siacode
+تهران، ایران
+پروفایل
+نرم‌افزارهای کوچک می‌سازم و از روند ساختنشان فیلم می‌گیرم. اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی، بیشترشان تنها در تهران. برایم مهم است چطور حس می‌شوند، چقدر سریع باز می‌شوند و اینکه بدون اینترنت هم کار کنند.
+کارهای انتخابی
+منتشر شده
+سیاتیفای: پخش‌کننده موسیقی آفلاین برای اندروید کتابخانه محلی، پلی‌لیست و پخش بدون حساب، بدون تبلیغ و بدون اینترنت. Flutter، Android.
+قابل بازی
+بازی‌های سه‌بعدی مرورگری: مترو دش، اورب راش، پیکسل گروو بازی‌های کوچک Three.js با کنترل موبایل، حس دوربین و بارگذاری سریع. بدون نصب.
+در استفاده
+ابزارهای هوش مصنوعی محلی: مسیریابی، ایجنت، جریان‌های خصوصی مدل‌های محلی برای برچسب‌گذاری، خلاصه و استخراج؛ مدل‌های میزبانی برای تصمیم‌های سخت. Python، Ollama.
+ادامه دارد
+موشن: فیلم‌های کوتاه درباره ساخت تدوین عمودی با زیرنویس فارسی، موشن سه‌بعدی و خط تولید تکرارپذیر. Blender، ffmpeg.
+مهارت‌ها
+Flutter، Three.js، WebGL، Python، Ollama، مسیریابی LLM، حلقه‌های ایجنت، Blender، موشن، تدوین، زیرنویس فارسی.
+لینک‌ها
+پروژه‌ها پروژه‌ها
+نوشته‌ها نوشته‌ها
+ریل‌ها اینستاگرام
+چاپ / ذخیره به‌صورت PDF
+رزومه کامل و معرفی‌ها با درخواست.
+© 2026 SiaCode
+تهران، ایران
+خانه
+
+
+## CV (en)
+
+CV | Siavash / SiaCode
+SiaCode .
+Home
+Projects
+Contact
+فارسی
+Back home
+Siavash
+Developer and editor, SiaCode
+siaacode@gmail.com
+@siaacode
+t.me/siacode
+Tehran, Iran
+Profile
+I build small software and film the process. Apps, browser games and local AI tools, mostly built alone in Tehran. I care about how things feel, how fast they open, and whether they still work offline.
+Selected work
+Shipped
+Siatify: offline music player for Android Local library, playlists and playback with no account, no ads and no connection. Flutter, Android.
+Playable
+3D browser games: Metro Dash, Orb Rush, Pixel Grove Small Three.js games tuned for phone controls, camera feel and fast load times. No install.
+In use
+Local AI tooling: routing, agents, private workflows Local models for tagging, summaries and extraction; hosted models for hard calls. Python, Ollama.
+Ongoing
+Motion: short films about the builds Vertical edits with Persian captions, 3D motion and a repeatable post pipeline. Blender, ffmpeg.
+Skills
+Flutter, Three.js, WebGL, Python, Ollama, LLM routing, agent loops, Blender, motion, editing, Persian captions.
+Links
+Projects projects.html
+Writing Articles
+Reels Instagram
+Print / save as PDF
+Full CV and references on request.
+© 2026 SiaCode
+Tehran, Iran
+Home
+
+
+## Writing index (fa)
+
+siaacode سیااکد
+Writing.
+نوشته‌ها.
+Longer notes on AI, local models, and the parts that break. Everything here comes from
+something I ran on this laptop.
+یادداشت‌های بلندتر دربارهٔ هوش مصنوعی، مدل‌های محلی و بخش‌هایی که خراب می‌شوند.
+هر چیزی که اینجا هست از چیزی آمده که روی همین لپ‌تاپ اجرا کرده‌ام.
+28 Nov 2026 ۲۸ نوامبر ۲۰۲۶
+Frontier-class AI without a credit card هوش مصنوعی سطح‌بالا، بدون کارت بانکی
+14 Nov 2026 ۱۴ نوامبر ۲۰۲۶
+Make your agent fail loudly بذار ایجنتت بلند شکست بخورد
+30 Oct 2026 ۳۰ اکتبر ۲۰۲۶
+Ship the demo, not the deck دمو را بفرست، نه اسلاید را
+New posts also go out on Telegram.
+نوشته‌های جدید در تلگرام هم منتشر می‌شوند.
+@siacode
+
+
+## Article: AI without a credit card
+
+All posts همهٔ نوشته‌ها
+28 Nov 2026 ۲۸ نوامبر ۲۰۲۶
+5 min read ۵ دقیقه مطالعه
+AI / local
+Frontier-class AI without a credit card
+هوش مصنوعی سطح‌بالا، بدون کارت بانکی
+Local models, free gateways, and a routing habit that keeps most of my work offline.
+مدل‌های محلی، درگاه‌های رایگان و یک عادتِ مسیریابی که بیشترِ کارم رو آفلاین نگه می‌داره.
+Every few weeks someone tells me that serious AI work requires a credit card and an API key. For a lot of tasks it doesn't. I've been running most of my day-to-day work on local models and free tiers, and the only thing it really costs is patience.
+Two honest lanes
+There are two honest ways to avoid paying: run the model yourself, or use somebody else's free tier carefully.
+Local, where it belongs
+Ollama made local inference boring, which is the highest compliment. One command downloads a quantized model and gives you an OpenAI-ish endpoint on localhost.
+ollama run qwen2.5:7b
+A rough RAM budget for 4-bit quantized models (Q4_K_M) is about 0.6 GB per billion parameters, plus context. A 7B model lands around 4.5–5 GB, a 13B around 8–9 GB, and a 30B around 18 GB. A 16 GB laptop can comfortably run 7B and squeeze 13B; anything bigger wants a GPU with real VRAM.
+Local is not a downgrade for the jobs I give it: classification, tagging, rewriting, title generation, pulling structured JSON out of messy text, first-draft summaries. Those are short, repetitive and private. Sending them to an API is mostly a habit.
+The catches are real, though. Small models are worse at long tool-calling chains. They lose the thread around 8k–16k tokens of context if you push them. And they will confidently invent a function that doesn't exist.
+Free tiers, treated as unreliable
+Hosted free tiers are useful for the opposite kind of task: something hard, occasional and well-specified. A hard refactor, a tricky regex, a long explanation.
+The trick is to treat every free tier as if it could disappear tomorrow. No production path should depend on one. Keep the prompt, keep the eval, keep a second route.
+Never send anything private to a free tier. That includes code you don't own and anything with a customer's name in it. If the task touches either, it runs locally or it doesn't run.
+Route by importance, not by hype
+The most useful habit I picked up is a tiny router. Before any task, one question: how much does a wrong answer cost?
+- If it's cheap to be wrong (a tag, a summary, a filename), use the local model.
+- If it's expensive (a migration, a design decision, something a human will read), use the best model I can access.
+- If it's in between, draft locally and review with the bigger model. Two passes, one expensive call.
+That single rule cut my hosted usage by an order of magnitude without making the output worse, because most calls are cheap and correctable.
+What actually breaks
+Three failure modes show up again and again.
+- Silent truncation. The context window fills, the model drops the start of your instructions, and the answer looks fine. Log the token count and the model name with every call.
+- Tool-calling on small models. A 7B model can call one tool reliably. Give it four and it starts inventing arguments.
+- No eval. If you never wrote down what “correct” means for ten examples, you can't tell whether the free model is worse or just different.
+The point
+Running without a card is not about being cheap for its own sake. It's about keeping the interesting parts of the stack under your control. Local models are private, predictable and always available. Free tiers cover the hard cases. A router tells you which one you need.
+The cost isn't zero. It's latency, RAM and attention. But those are costs you can budget for, and they don't require anyone's permission.
+هر چند هفته یک نفر بهم می‌گه کارِ جدی با هوش مصنوعی کارت بانکی و API key می‌خواد. برای خیلی از کارها نمی‌خواد. بیشترِ کارِ روزمره‌م رو روی مدل‌های محلی و سطحِ رایگان می‌گذرونم و تنها هزینهٔ واقعی‌ش صبره.
+دو مسیرِ صادقانه
+دو راهِ صادقانه برای فرار از پرداخت وجود داره: خودت مدل رو اجرا کنی، یا با احتیاط از سطحِ رایگانِ یکی دیگه استفاده کنی.
+محلی، جایی که باید باشه
+Ollama استنتاجِ محلی رو کسل‌کننده کرد، و این بهترین تعریفی‌ه که می‌شه ازش کرد. یک دستور، مدلِ کوانتیزه‌شده رو دانلود می‌کنه و یک endpoint شبیهِ OpenAI روی localhost بهت می‌ده.
+ollama run qwen2.5:7b
+یک برآوردِ سرانگشتی از RAM برای مدل‌های ۴بیتی (Q4_K_M): حدود ۰٫۶ گیگابایت به ازای هر میلیارد پارامتر، به‌علاوهٔ context. یعنی یک مدل ۷B حدود ۴٫۵ تا ۵ گیگ، ۱۳B حدود ۸ تا ۹ گیگ و ۳۰B حدود ۱۸ گیگ. با این حساب یک لپ‌تاپ ۱۶ گیگی راحت ۷B رو اجرا می‌کنه و با زور ۱۳B رو؛ هر چیزی بزرگ‌تر VRAM واقعی می‌خواد.
+محلی برای کارهایی که بهش می‌دم تنزل نیست: دسته‌بندی، برچسب‌گذاری، بازنویسی، تولید تیتر، استخراج JSON ساختاریافته از متنِ شلوغ و پیش‌نویسِ اولِ خلاصه. این‌ها کوتاهن، تکراری‌ان و خصوصی. فرستادنشون به API بیشتر یک عادته.
+اما دردسرها واقعی‌ان. مدل‌های کوچیک توی زنجیره‌های طولانیِ فراخوانیِ ابزار ضعیف‌ترن. اگه فشار بیاری، حوالی ۸ تا ۱۶ هزار توکنِ context رشته رو گم می‌کنن. و با اطمینانِ کامل، تابعی رو از خودشون درمی‌آرن که وجود نداره.
+رایگان‌ها، به چشمِ غیرقابل‌اعتماد
+سطح‌های رایگانِ میزبانی برای نوعِ مخالفِ کار مفیدن: چیزی سخت، گاه‌به‌گاه و با تعریفِ دقیق. یک ریفکتورِ سخت، یک regex پیچیده، یک توضیحِ طولانی.
+ترفند اینه که با هر سطحِ رایگان طوری رفتار کنی که انگار فردا ناپدید می‌شه. هیچ مسیرِ تولیدی نباید به یکی وابسته باشه. پرامپت رو نگه دار، ارزیابی‌ت رو نگه دار و یک مسیرِ دوم هم نگه دار.
+هیچ چیزِ خصوصی‌ای رو به سطحِ رایگان نفرست. این شامل کدی که مالکش نیستی و هر چیزی که اسمِ مشتری توش هست هم می‌شه. اگه کار به این‌ها می‌خوره، یا محلی اجرا می‌شه یا اصلاً اجرا نمی‌شه.
+مسیریابی بر اساس اهمیت، نه هیاهو
+مفیدترین عادتی که پیدا کردم یک روترِ کوچیکه. قبل از هر کار یک سؤال: جوابِ اشتباه چقدر هزینه داره؟
+- اگه اشتباه بودنش ارزونه (یک برچسب، یک خلاصه، یک اسمِ فایل)، مدلِ محلی.
+- اگه گرونه (یک مهاجرت، یک تصمیمِ طراحی، چیزی که یک آدم می‌خونه)، بهترین مدلی که بهش دسترسی دارم.
+- اگه بین این دوئه، محلی پیش‌نویس کن و با مدلِ بزرگ‌تر مرور کن. دو پاس، یک فراخوانیِ گران.
+همین یک قاعده مصرفِ میزبانی رو یک مرتبهٔ بزرگی کم کرد بدون اینکه خروجی بدتر بشه، چون بیشترِ فراخوانی‌ها ارزان و قابلِ اصلاحن.
+واقعاً چی خراب می‌شه
+سه حالتِ شکست مدام تکرار می‌شن.
+- برشِ خاموش. پنجرهٔ context پر می‌شه، مدل اولِ دستورالعمل‌ها رو می‌ندازه و جواب سالم به نظر می‌رسه. تعدادِ توکن و اسمِ مدل رو با هر فراخوانی لاگ کن.
+- فراخوانیِ ابزار روی مدل‌های کوچیک. یک مدل ۷B می‌تونه یک ابزار رو قابل‌اعتماد صدا بزنه. چهار تا بهش بدی، شروع می‌کنه به ساختنِ آرگومان‌های الکی.
+- نبودِ ارزیابی. اگه هیچ‌وقت ننوشتی «درست» برای ده نمونه یعنی چی، نمی‌تونی تشخیص بدی مدلِ رایگان بدتره یا فقط متفاوت.
+نکته
+بدون کارت اجرا کردن به معنیِ ارزون بودن به هر قیمتی نیست. به این معنیه که بخش‌های جالبِ پشته زیرِ کنترلِ خودت بمونن. مدل‌های محلی خصوصی‌ان، قابلِ پیش‌بینی‌ان و همیشه در دسترس. سطح‌های رایگان مواردِ سخت رو پوشش می‌دن. و یک روتر بهت می‌گه کدوم رو لازم داری.
+هزینه صفر نیست: تأخیر، RAM و توجه. ولی این‌ها هزینه‌هایی‌ان که می‌تونی براشون بودجه بذاری و اجازهٔ هیچ‌کس رو نمی‌خوان.
+Written by Siavash (SiaCode). Built from notes on a 16 GB laptop.
+نوشتهٔ سیاوش (SiaCode). بر اساس یادداشت‌های یک لپ‌تاپ ۱۶ گیگی.
+Read next: Make your agent fail loudly · Ship the demo, not the deck
+بیشتر بخوانید: بذار ایجنتت بلند شکست بخورد · دمو را بفرست، نه اسلاید را
+More posts نوشته‌های بیشتر
+
+
+## Article: Make your agent fail loudly
+
+All posts همهٔ نوشته‌ها
+14 Nov 2026 ۱۴ نوامبر ۲۰۲۶
+6 min read ۶ دقیقه مطالعه
+agents / reliability
+Make your agent fail loudly
+بذار ایجنتت بلند شکست بخوره
+A crashed agent is easy to notice. The expensive failure is an agent that reports success and leaves nothing behind.
+ایجنتِ کرش‌کرده راحت دیده می‌شود. شکستِ گران، ایجنتی است که موفقیت گزارش می‌کند و چیزی جا نمی‌گذارد.
+I once watched an agent finish a forty-step task, print a confident summary, and leave an empty output directory behind. Nothing crashed. Nothing alerted. It just lied.
+That's the failure mode that should worry you. A crash is a signal. A confident false success is a silent tax on everything downstream: you ship nothing, or worse, you ship something empty and find out from a user.
+After enough of those, I stopped asking agents to “do the task” and started asking them to leave evidence. Five rules have survived every rewrite.
+1. Verify the artifact, not the message
+Never let the model's own summary be the success condition. The success condition is a fact about the world: a file exists and is non-empty, a JSON document parses, a test exits zero, a URL returns 200.
+ok, reason = verify(step) # files? exit code? schema?
+if not ok:
+log.error("step failed", extra={"step": step.name, "reason": reason})
+raise StepFailed(reason) # loud, not a retry loop
+2. Write state after every step
+Long tasks die halfway. If the only record of progress is the model's context, a crash means starting over, and starting over is where agents quietly spiral.
+Every step should append one line to a run log: step name, input hash, output paths, timestamp, status. That file is the blackboard. A new process can read it and continue instead of replanning from scratch.
+{"step":"extract","hash":"9f2c","out":"build/extract.json","status":"ok"}
+3. Stop at the first unknown
+Agents love to improvise. Improvisation is useful in a sandbox and expensive in production. When a step returns something the schema doesn't allow, stop. An unknown state that keeps going turns one bug into five.
+4. Put a human gate on anything irreversible
+Send, delete, pay, deploy, publish. These get a checkpoint that the agent cannot skip. Only a person can. The gate is not distrust of the model; it's a statement that some mistakes aren't recoverable by a retry.
+5. Budget everything
+Tokens, wall-clock time, number of tool calls, cost. Pick a ceiling for each, and make crossing it a hard stop with a report. An agent that can run forever will eventually run all night and leave you a bill and no result.
+The uncomfortable part
+All of this makes the agent worse at looking autonomous. It prints failures, stops early, asks for permission. That is the point. Autonomy you can't audit is just a demo.
+I'd rather have an agent that says “step 4 failed because the file was empty” than one that writes me a beautiful report about work it imagined doing.
+یک بار دیدم ایجنت یک کارِ چهل‌مرحله‌ای رو تموم کرد، یک خلاصهٔ با اطمینان چاپ کرد و یک پوشهٔ خروجیِ خالی جا گذاشت. هیچ چیزی کرش نکرد. هیچ هشداری نبود. فقط دروغ گفت.
+این همون حالتِ شکستیه که باید نگرانت کنه. کرش یک سیگناله. موفقیتِ دروغینِ با اطمینان، یک مالیاتِ خاموش روی همه‌چیزِ پایین‌تره: یا چیزی منتشر نمی‌کنی، یا بدتر، یک چیزِ خالی منتشر می‌کنی و از زبانِ کاربر می‌شنوی.
+بعد از به‌قدرِ کافی از این‌ها، از ایجنت‌ها نخواستم «کار رو انجام بدن»؛ خواستم «شاهد جا بذارن». پنج قاعده که از هر بازنویسی جونِ سالم به در بردن.
+۱. محصول رو راستی‌آزمایی کن، نه پیام رو
+هیچ‌وقت نذار خلاصهٔ خودِ مدل شرطِ موفقیت باشه. شرطِ موفقیت یک واقعیتِ بیرونیه: فایلی وجود داره و خالی نیست، یک JSON پارس می‌شه، تست با کدِ صفر تموم می‌شه، یک URL کدِ ۲۰۰ برمی‌گردونه.
+ok, reason = verify(step) # فایل؟ کد خروج؟ اسکیما؟
+if not ok:
+log.error("step failed", extra={"step": step.name, "reason": reason})
+raise StepFailed(reason) # بلند، نه یک حلقهٔ تلاش دوباره
+۲. بعد از هر مرحله وضعیت رو بنویس
+کارهای طولانی نصفه می‌میرن. اگه تنها سابقهٔ پیشرفت، context مدل باشه، یک کرش یعنی شروع از صفر، و شروع از صفر همون‌جاییه که ایجنت‌ها بی‌صدا مارپیچ می‌شن.
+هر مرحله باید یک خط به لاگِ اجرا اضافه کنه: اسمِ مرحله، هشِ ورودی، مسیرِ خروجی، زمان و وضعیت. اون فایل تختهٔ مشترکه. یک پروسهٔ جدید می‌تونه بخونتش و ادامه بده، نه اینکه از اول نقشه بکشه.
+{"step":"extract","hash":"9f2c","out":"build/extract.json","status":"ok"}
+۳. سرِ اولین ناشناخته بایست
+ایجنت‌ها عاشقِ بداهه‌ان. بداهه توی sandbox مفیده و توی production گرون. وقتی یک مرحله چیزی برمی‌گردونه که اسکیما اجازه نمی‌ده، وایسا. یک وضعیتِ ناشناخته که ادامه بده، یک باگ رو به پنج تا تبدیل می‌کنه.
+۴. روی هر چیزِ برگشت‌ناپذیر یک دروازهٔ انسانی بذار
+ارسال، حذف، پرداخت، دیپلوی، انتشار. این‌ها یک checkpoint می‌گیرن که ایجنت نمی‌تونه ردش کنه. فقط یک آدم می‌تونه. دروازه بی‌اعتمادی به مدل نیست؛ این بیانیه‌ست که بعضی اشتباه‌ها با تلاشِ دوباره جبران نمی‌شن.
+۵. همه‌چیز رو بودجه‌بندی کن
+توکن، زمان، تعدادِ فراخوانیِ ابزار، هزینه. برای هرکدوم یک سقف بذار و عبور ازش رو یک توقفِ سخت با گزارش کن. ایجنتی که می‌تونه تا ابد اجرا بشه، بالاخره یک شب تا صبح اجرا می‌کنه و برات یک صورت‌حساب و هیچ نتیجه‌ای جا می‌ذاره.
+بخشِ ناخوشایند
+همهٔ این‌ها ایجنت رو در ظاهرِ خودمختاری بدتر می‌کنه. خطا چاپ می‌کنه، زود وایمیسه، اجازه می‌خواد. نکته همینه. خودمختاری‌ای که نمی‌تونی حسابرسی‌ش کنی، فقط یک دموئه.
+ترجیح می‌دم ایجنتم بگه «مرحلهٔ ۴ شکست خورد چون فایل خالی بود» تا اینکه یک گزارشِ قشنگ دربارهٔ کاری بنویسه که خیال کرده انجام داده.
+Written by Siavash (SiaCode). Lessons paid for in silent failures.
+نوشتهٔ سیاوش (SiaCode). درس‌هایی که با شکست‌های خاموش خریده شدن.
+Read next: Frontier-class AI without a credit card · Ship the demo, not the deck
+بیشتر بخوانید: هوش مصنوعی سطح‌بالا، بدون کارت بانکی · دمو را بفرست، نه اسلاید را
+More posts نوشته‌های بیشتر
+
+
+## Article: Ship the demo, not the deck
+
+All posts همهٔ نوشته‌ها
+30 Oct 2026 ۳۰ اکتبر ۲۰۲۶
+4 min read ۴ دقیقه مطالعه
+building / product
+Ship the demo, not the deck
+دمو رو بفرست، نه اسلاید رو
+People can argue with a slide. They can't argue with a build that runs.
+آدم می‌تواند با یک اسلاید بحث کند. با بیلدی که اجرا می‌شود نمی‌تواند.
+I've sat through good decks that sold nothing and bad demos that got users. The asymmetry is brutal: people can argue with your slides, but they can't argue with the thing running in front of them.
+Every project I've shipped that found an audience had the same first artifact: something a stranger could touch in under a minute, without an account, on the device they already had.
+The 30-second rule
+If a person can't understand what it is and do something with it in thirty seconds, you have a trailer, not a demo. Thirty seconds is not a constraint on ambition; it's a constraint on interface. The thing can be deep. The first interaction cannot.
+One mechanic, no onboarding
+Cut everything that isn't the loop. A start screen with one button. One input. One failure state. One reason to try again.
+Login is a filter that removes exactly the people who were curious enough to click. Don't add one until you actually need to remember them.
+Fake the rest, honestly
+You don't need the real backend to show the real feeling. Use local state, a seeded JSON file, hardcoded levels. The goal of a demo is not to be the product; it's to answer one question: do people want this?
+Be honest about what's real. “This part is fake” costs you nothing and buys you trust you'll need later.
+Watch what people do
+Post the build and watch what people actually do, not what they say. The first ten sessions will teach you more than a month of planning.
+Track three things: did they start, did they finish the first loop, did they come back. That's it. Everything else is vanity until those three numbers exist.
+The polish trap
+Polish is seductive because it's measurable and safe. Nobody ever got criticized for a nicer shadow. But polish applied to a thing nobody wanted is just expensive decoration.
+Ship ugly. Fix the loop. Then polish what people actually touched.
+The deck can wait
+It's always easier to make a deck later, once the demo has taught you what the deck should say. Write it backwards: start with the thing working, then explain why it matters. The other order produces beautiful slides about a product that doesn't exist.
+پشتِ دک‌های خوبی نشستم که هیچی نفروختن، و دموهای بدی که کاربر گرفتن. این نامتقارنی بی‌رحمانه‌ست: آدم می‌تونه با اسلایدهای تو بحث کنه، ولی نمی‌تونه با چیزی که جلوی چشمش داره اجرا می‌شه بحث کنه.
+هر پروژه‌ای که منتشر کردم و مخاطب پیدا کرد، یک اولین محصولِ مشترک داشت: چیزی که یک غریبه بتونه زیرِ یک دقیقه لمسش کنه، بدون حساب کاربری، روی همون دستگاهی که داره.
+قاعدهٔ سی ثانیه
+اگه یک نفر نتونه در سی ثانیه بفهمه چیه و باهاش کاری بکنه، تو یک تریلر داری، نه یک دمو. سی ثانیه محدودیتِ جاه‌طلبی نیست؛ محدودیتِ رابط کاربریه. خودِ چیز می‌تونه عمیق باشه. اولین تعامل نمی‌تونه.
+یک مکانیک، بدون آنبوردینگ
+هر چیزی که حلقه نیست رو حذف کن. یک صفحهٔ شروع با یک دکمه. یک ورودی. یک حالتِ شکست. یک دلیل برای دوباره امتحان کردن.
+لاگین یک فیلتره که دقیقاً همون‌هایی رو حذف می‌کنه که به‌قدرِ کافی کنجکاو بودن کلیک کنن. تا وقتی واقعاً لازم نیست یادت بمونه، اضافه‌اش نکن.
+بقیه‌ش رو صادقانه جعل کن
+برای نشون دادنِ حسِ واقعی، به بک‌اندِ واقعی نیاز نداری. از state محلی، یک فایلِ JSON آماده، لِوِل‌های هاردکد استفاده کن. هدفِ دمو این نیست که محصول باشه؛ اینه که به یک سؤال جواب بده: آدم‌ها این رو می‌خوان؟
+دربارهٔ چیزی که واقعیه صادق باش. «این بخش جعلیه» هیچ هزینه‌ای برات نداره و اعتمادی رو می‌خره که بعداً لازمت می‌شه.
+ببین آدم‌ها چی کار می‌کنن
+بیلد رو منتشر کن و ببین آدم‌ها واقعاً چی کار می‌کنن، نه چی می‌گن. ده جلسهٔ اول بیشتر از یک ماه برنامه‌ریزی بهت یاد می‌ده.
+سه چیز رو دنبال کن: شروع کردن، حلقهٔ اول رو تموم کردن، برگشتن. همین. تا وقتی این سه عدد وجود ندارن، بقیه‌ش خودنماییه.
+تلهٔ پالایش
+پالایش فریبنده‌ست چون قابلِ اندازه‌گیریه و امن. هیچ‌وقت کسی برای سایهٔ قشنگ‌تر سرزنش نشد. ولی پالایشی که روی چیزی اعمال بشه که هیچ‌کس نمی‌خواستش، فقط دکوراسیونِ گرونه.
+زشت منتشر کن. حلقه رو درست کن. بعد اون چیزی رو پالایش کن که آدم‌ها واقعاً لمسش کردن.
+اسلاید می‌تونه صبر کنه
+ساختنِ دک بعداً همیشه راحت‌تره، وقتی دمو بهت یاد داده دک باید چی بگه. برعکس بنویسش: با چیزی که کار می‌کنه شروع کن، بعد توضیح بده چرا مهمه. ترتیبِ برعکس، اسلایدهای قشنگ دربارهٔ محصولی تولید می‌کنه که وجود نداره.
+Written by Siavash (SiaCode). Every reel starts with a build that had to run first.
+نوشتهٔ سیاوش (SiaCode). هر ریل با بیلدی شروع می‌شه که اول باید اجرا می‌شد.
+Read next: Frontier-class AI without a credit card · Make your agent fail loudly
+بیشتر بخوانید: هوش مصنوعی سطح‌بالا، بدون کارت بانکی · بذار ایجنتت بلند شکست بخورد
+More posts نوشته‌های بیشتر

@@ -1,0 +1,52 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "README.md",
+      "Thumbs.db",
+      "**/Thumbs.db",
+      "demos/**",
+      "edit-bay.html",
+      ".playwright-mcp/**"
+    ],
+    "cleanUrls": false,
+    "redirects": [
+      { "source": "/index.html", "destination": "/", "type": 301 },
+      { "source": "/fa.html", "destination": "/", "type": 301 },
+      { "source": "/en", "destination": "/en.html", "type": 301 },
+      { "source": "/projects", "destination": "/projects.html", "type": 301 },
+      { "source": "/projects-fa", "destination": "/projects-fa.html", "type": 301 },
+      { "source": "/cv", "destination": "/cv.html", "type": 301 },
+      { "source": "/cv-fa", "destination": "/cv-fa.html", "type": 301 },
+      { "source": "/writing", "destination": "/writing/", "type": 301 }
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(jpg|jpeg|png|webp|avif|svg|ico|woff2|mp4|webm)",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=2592000" }
+        ]
+      },
+      {
+        "source": "**/*.@(css|js)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=3600, stale-while-revalidate=86400"
+          }
+        ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+          { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains" }
+        ]
+      }
+    ]
+  }
+}
