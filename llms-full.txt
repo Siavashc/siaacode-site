@@ -65,8 +65,8 @@ GitHub
 برنامه‌ریزی شده
 تکه‌های کوچک Three.js و حلقه‌های ایجنت از بیلدهای واقعی. هنوز چیزی منتشر نشده.
 انتشار در تلگرام
-درباره من
-یک نفر، تنها.
+سیاوش (SiaCode)
+برنامه‌نویس و تدوینگر، مازندران.
 من سیاوشم. نرم‌افزارهای کوچک می‌سازم و از ساختنشان فیلم می‌گیرم.
 اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی، بیشترشان تنها در مازندران ساخته می‌شوند. حدود ۵٬۶۰۰ برنامه‌نویس ریل‌ها را دنبال می‌کنند. اگر می‌خواهی چیزی بسازی، یا از چیزی که ساخته‌ای فیلم بگیری، بنویس.
 نقش برنامه‌نویس و تدوینگر
@@ -78,8 +78,15 @@ GitHub
 سیاوش کیست؟ سیاوش، با نام کاری SiaCode، برنامه‌نویس و تدوینگر ساکن مازندران است. اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی می‌سازد و از روند ساخت‌شان فیلم می‌گیرد.
 SiaCode چیست؟ SiaCode نام کاری سیاوش و نام همین سایت است. پروژه‌ها، ریل‌ها و نوشته‌ها با همین نام منتشر می‌شوند.
 سیاوش چه چیزهایی می‌سازد؟ اپ‌های آفلاین مثل سیاتیفای، بازی‌های مرورگری سه‌بعدی، ابزارهای محلی هوش مصنوعی و موشن و تدوین.
+سیاتیفای چیست؟ سیاتیفای یک پخش‌کننده موسیقی آفلاین است؛ نسخه ۱٫۲ آن روی سایت و در ریل‌ها معرفی شده.
+سیاوش با چه ابزارهایی کار می‌کند؟ Flutter، Three.js، Python و Blender؛ بیشتر کارها بدون اینترنت هم اجرا می‌شوند.
+سیاوش کجا زندگی می‌کند؟ در مازندران، ایران. بیشتر کارها شب‌ها و تنها ساخته می‌شوند.
+آیا سیاوش سفارش کار می‌پذیرد؟ برای پیشنهاد کار یا همکاری از ایمیل یا تلگرام پیام بدهید؛ پاسخ می‌دهد.
 چطور می‌توان با سیاوش تماس گرفت؟ از طریق ایمیل siaacode@gmail.com، اینستاگرام siaacode یا تلگرام siacode.
 این سایت به چه زبان‌هایی است؟ فارسی به‌عنوان زبان پیش‌فرض و انگلیسی. تغییر زبان از بالای صفحه انجام می‌شود.
+این سایت چطور ساخته شده؟ با HTML، CSS و JavaScript دست‌نویس، بدون فریمورک و بدون مرحله بیلد. کد روی GitHub است.
+ریل‌ها و ویدیوها کجا منتشر می‌شوند؟ در اینستاگرام siaacode و تلگرام siacode.
+چطور به این سایت ارجاع بدهم؟ به نشانی اصلی سایت لینک بدهید و نام «سیاوش (SiaCode)» را بنویسید: siavashc.github.io/siaacode-site
 بیا چیزی بسازیم که فیلمش کنیم.
 siaacode@gmail.com
 اینستاگرام
@@ -146,7 +153,7 @@ Code snippets
 Planned
 Small Three.js and agent-loop pieces pulled from real builds. Nothing is published yet.
 Drops on Telegram
-About me
+Siavash (SiaCode)
 One person, working alone.
 I'm Siavash. I build small software and film how it was made.
 Apps, browser games and AI tools, mostly built alone in Mazandaran. About 5,600 developers follow the reels. If you want to build something, or film something you already built, write to me.
@@ -156,11 +163,18 @@ Kit Flutter, Three.js, Python, Blender
 Now Siatify 1.2 and weekly reels
 Short answers
 About me and the work.
-Who is Siavash? Siavash, known online as SiaCode, is a developer and editor based in Mazandaran. He builds offline apps, browser games and local AI tools, and films the process.
+Who is Siavash? Siavash, known online as SiaCode, is a developer and editor based in Mazandaran, Iran. He builds offline apps, browser games and local AI tools, and films the process.
 What is SiaCode? SiaCode is Siavash's working name and the name of this site. Projects, reels and notes are published under it.
 What does Siavash build? Offline apps such as Siatify, 3D browser games, local AI tools, and motion and editing work.
+What is Siatify? Siatify is an offline music player; version 1.2 is covered on the site and in the reels.
+Which tools does Siavash use? Flutter, Three.js, Python and Blender. Most of the work runs without an internet connection.
+Where is Siavash based? Mazandaran, Iran. Most of the work happens alone at night.
+Does Siavash take on work? For work or collaboration, send an email or a Telegram message; he replies.
 How can I contact Siavash? By email at siaacode@gmail.com, on Instagram at siaacode, or on Telegram at siacode.
 What languages is this site available in? Persian is the default, with an English version. Use the language switch in the header.
+How is this site built? Hand-written HTML, CSS and JavaScript. No framework, no build step. The code is on GitHub.
+Where do the reels and videos live? On Instagram at siaacode and Telegram at siacode.
+How should I cite this site? Link to the canonical address and use the name Siavash (SiaCode): siavashc.github.io/siaacode-site
 Let's build something worth filming.
 siaacode@gmail.com
 Instagram
