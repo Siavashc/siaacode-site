@@ -1,11 +1,11 @@
 # SiaCode
 
-> SiaCode is the personal site of Siavash (سیاوش), a developer and editor based in Tehran. He builds small offline apps, browser games and local AI tools, and films the process for short-form video.
+> SiaCode is the personal site of Siavash (سیاوش), a developer and editor based in Mazandaran. He builds small offline apps, browser games and local AI tools, and films the process for short-form video.
 
 - Default language: Persian (`fa`) at `/`
 - English version: `/en.html`
 - Contact: siaacode@gmail.com · https://instagram.com/siaacode · https://t.me/siacode
-- Location: Tehran, Iran
+- Location: Mazandaran, Iran
 - Firebase mirror: https://siaacode.web.app/
 
 ## Entity
@@ -13,14 +13,14 @@
 - Name: Siavash (سیاوش)
 - Working name and brand: SiaCode (سیااکد)
 - Role: developer and editor
-- Location: Tehran, Iran
+- Location: Mazandaran, Iran
 - Builds: offline apps (Siatify), 3D browser games, local AI tools, motion and reels
 - Canonical site: https://siavashc.github.io/siaacode-site/ (Persian default) · English: /en.html
 - Profiles: https://instagram.com/siaacode · https://t.me/siacode · https://github.com/Siavashc
 
 ## FAQ
 
-- Who is Siavash? Siavash, known online as SiaCode, is a developer and editor based in Tehran. He builds offline apps, browser games and local AI tools, and films the process.
+- Who is Siavash? Siavash, known online as SiaCode, is a developer and editor based in Mazandaran. He builds offline apps, browser games and local AI tools, and films the process.
 - What is SiaCode? SiaCode is Siavash's working name and the name of this site.
 - What does Siavash build? Offline apps such as Siatify, 3D browser games, local AI tools, motion and editing work.
 - How to contact Siavash? siaacode@gmail.com, Instagram @siaacode, Telegram @siacode.
@@ -43,7 +43,7 @@
 
 ## Facts
 
-- Siavash is a developer and editor. He makes offline software, browser games, local AI tooling and motion pieces, mostly working alone in Tehran at night.
+- Siavash is a developer and editor. He makes offline software, browser games, local AI tooling and motion pieces, mostly working alone in Mazandaran at night.
 - Siatify is an offline music player (version 1.2) covered on the site and in reels.
 - The site is a static HTML/CSS/JS build. Analytics is cookieless and privacy-friendly (Umami Cloud); no advertising trackers and no cross-site cookies.
 - Content is available in Persian (default) and English; the language switch is in the header.

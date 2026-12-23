@@ -1,43 +1,76 @@
 /*
- * SiaCode analytics — Umami Cloud (cookieless, GDPR-friendly).
- * Activation: paste the Website ID from Umami Cloud → Settings → Websites.
- * While WEBSITE_ID is empty this file does nothing and loads no external code.
+ * SiaCode analytics.
+ * - Umami Cloud (cookieless, no banner) — active.
+ * - Google Analytics 4 — active once GA_ID is filled with a G- measurement ID.
+ * Both are optional: an empty ID simply loads nothing.
  */
 (function () {
   "use strict";
 
   var WEBSITE_ID = "d936fb41-7cf5-4d16-8f54-3c286aca4281";
-  if (!WEBSITE_ID) return;
+  var GA_ID = ""; // <-- paste the Google Analytics 4 measurement ID (G-XXXXXXXXXX)
 
-  var src = "https://cloud.umami.is/script.js";
-  var s = document.createElement("script");
-  s.defer = true;
-  s.src = src;
-  s.setAttribute("data-website-id", WEBSITE_ID);
-  s.setAttribute("data-domains", "siaacode.web.app,siavashc.github.io");
-  s.setAttribute("data-do-not-track", "true");
-  document.head.appendChild(s);
+  /* ---------- Umami ---------- */
+  if (WEBSITE_ID) {
+    var u = document.createElement("script");
+    u.defer = true;
+    u.src = "https://cloud.umami.is/script.js";
+    u.setAttribute("data-website-id", WEBSITE_ID);
+    u.setAttribute("data-domains", "siaacode.web.app,siavashc.github.io");
+    u.setAttribute("data-do-not-track", "true");
+    document.head.appendChild(u);
+  }
 
-  var queue = [];
+  /* ---------- Google Analytics 4 ---------- */
+  if (GA_ID) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () {
+      window.dataLayer.push(arguments);
+    };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID, {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
+    var g = document.createElement("script");
+    g.async = true;
+    g.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(g);
+  }
+
+  /* ---------- event forwarding ---------- */
+  var qUmami = [];
+  var qGa = [];
+
   function track(name, data) {
     if (window.umami && typeof window.umami.track === "function") {
       window.umami.track(name, data);
     } else {
-      queue.push([name, data]);
+      qUmami.push([name, data]);
+    }
+    if (window.gtag) {
+      window.gtag("event", name, data || {});
+    } else {
+      qGa.push([name, data]);
     }
   }
 
   var tries = 0;
   var timer = setInterval(function () {
-    if (window.umami) {
-      queue.forEach(function (q) {
+    if (window.umami && qUmami.length) {
+      qUmami.forEach(function (q) {
         window.umami.track(q[0], q[1]);
       });
-      queue = [];
-      clearInterval(timer);
-    } else if (++tries > 50) {
-      clearInterval(timer);
+      qUmami = [];
     }
+    if (window.gtag && qGa.length) {
+      qGa.forEach(function (q) {
+        window.gtag("event", q[0], q[1] || {});
+      });
+      qGa = [];
+    }
+    if (!window.umami && !window.gtag && ++tries > 50) clearInterval(timer);
   }, 200);
 
   /* Clicks: language switch, CV, articles, external links */

@@ -2,14 +2,14 @@
 
 Source: https://siavashc.github.io/siaacode-site
 Default language: Persian (fa). English: /en.html.
-Contact: siaacode@gmail.com · Tehran, Iran.
+Contact: siaacode@gmail.com · Mazandaran, Iran.
 
 
 
 ## Persian home (fa, default)
 
 نرم‌افزارهای کوچک می‌سازم و از ساختنشان فیلم می‌گیرم.
-اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی. بیشترش شب‌ها، تنها، در تهران ساخته می‌شود. بقیه‌اش فیلم می‌شود.
+اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی. بیشترش شب‌ها، تنها، در مازندران ساخته می‌شود. بقیه‌اش فیلم می‌شود.
 پروژه‌ها
 نوشته‌ها
 رزومه
@@ -68,14 +68,14 @@ GitHub
 درباره من
 یک نفر، تنها.
 من سیاوشم. نرم‌افزارهای کوچک می‌سازم و از ساختنشان فیلم می‌گیرم.
-اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی، بیشترشان تنها در تهران ساخته می‌شوند. حدود ۵٬۶۰۰ برنامه‌نویس ریل‌ها را دنبال می‌کنند. اگر می‌خواهی چیزی بسازی، یا از چیزی که ساخته‌ای فیلم بگیری، بنویس.
+اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی، بیشترشان تنها در مازندران ساخته می‌شوند. حدود ۵٬۶۰۰ برنامه‌نویس ریل‌ها را دنبال می‌کنند. اگر می‌خواهی چیزی بسازی، یا از چیزی که ساخته‌ای فیلم بگیری، بنویس.
 نقش برنامه‌نویس و تدوینگر
-محل تهران، ایران
+محل مازندران، ایران
 ابزار Flutter، Three.js، Python، Blender
 الان سیاتیفای ۱٫۲ و ریل‌های هفتگی
 پرسش‌های کوتاه
 درباره من و کارم.
-سیاوش کیست؟ سیاوش، با نام کاری SiaCode، برنامه‌نویس و تدوینگر ساکن تهران است. اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی می‌سازد و از روند ساخت‌شان فیلم می‌گیرد.
+سیاوش کیست؟ سیاوش، با نام کاری SiaCode، برنامه‌نویس و تدوینگر ساکن مازندران است. اپ‌های آفلاین، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی می‌سازد و از روند ساخت‌شان فیلم می‌گیرد.
 SiaCode چیست؟ SiaCode نام کاری سیاوش و نام همین سایت است. پروژه‌ها، ریل‌ها و نوشته‌ها با همین نام منتشر می‌شوند.
 سیاوش چه چیزهایی می‌سازد؟ اپ‌های آفلاین مثل سیاتیفای، بازی‌های مرورگری سه‌بعدی، ابزارهای محلی هوش مصنوعی و موشن و تدوین.
 چطور می‌توان با سیاوش تماس گرفت؟ از طریق ایمیل siaacode@gmail.com، اینستاگرام siaacode یا تلگرام siacode.
@@ -90,7 +90,7 @@ siaacode@gmail.com
 ## English home (en)
 
 I build small software and film how it was made.
-Offline apps, browser games and local AI tools. Most of it happens alone in Tehran, usually at night. The rest gets filmed.
+Offline apps, browser games and local AI tools. Most of it happens alone in Mazandaran, usually at night. The rest gets filmed.
 Projects
 Articles
 CV
@@ -149,14 +149,14 @@ Drops on Telegram
 About me
 One person, working alone.
 I'm Siavash. I build small software and film how it was made.
-Apps, browser games and AI tools, mostly built alone in Tehran. About 5,600 developers follow the reels. If you want to build something, or film something you already built, write to me.
+Apps, browser games and AI tools, mostly built alone in Mazandaran. About 5,600 developers follow the reels. If you want to build something, or film something you already built, write to me.
 Role Developer and editor
-Based Tehran, Iran
+Based Mazandaran, Iran
 Kit Flutter, Three.js, Python, Blender
 Now Siatify 1.2 and weekly reels
 Short answers
 About me and the work.
-Who is Siavash? Siavash, known online as SiaCode, is a developer and editor based in Tehran. He builds offline apps, browser games and local AI tools, and films the process.
+Who is Siavash? Siavash, known online as SiaCode, is a developer and editor based in Mazandaran. He builds offline apps, browser games and local AI tools, and films the process.
 What is SiaCode? SiaCode is Siavash's working name and the name of this site. Projects, reels and notes are published under it.
 What does Siavash build? Offline apps such as Siatify, 3D browser games, local AI tools, and motion and editing work.
 How can I contact Siavash? By email at siaacode@gmail.com, on Instagram at siaacode, or on Telegram at siacode.
@@ -196,7 +196,7 @@ EN
 ادامه دارد. اینستاگرام، Blender.
 ریل‌ها را ببین
 © 2026 SiaCode
-تهران، ایران
+مازندران، ایران
 خانه
 
 
@@ -228,7 +228,7 @@ Short films about the builds, cut for a phone screen. Persian captions designed 
 Ongoing. Instagram, Blender.
 Watch the reels
 © 2026 SiaCode
-Tehran, Iran
+Mazandaran, Iran
 Home
 
 
@@ -246,9 +246,9 @@ EN
 siaacode@gmail.com
 @siaacode
 t.me/siacode
-تهران، ایران
+مازندران، ایران
 پروفایل
-نرم‌افزارهای کوچک می‌سازم و از روند ساختنشان فیلم می‌گیرم. اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی، بیشترشان تنها در تهران. برایم مهم است چطور حس می‌شوند، چقدر سریع باز می‌شوند و اینکه بدون اینترنت هم کار کنند.
+نرم‌افزارهای کوچک می‌سازم و از روند ساختنشان فیلم می‌گیرم. اپ‌ها، بازی‌های مرورگری و ابزارهای هوش مصنوعی محلی، بیشترشان تنها در مازندران. برایم مهم است چطور حس می‌شوند، چقدر سریع باز می‌شوند و اینکه بدون اینترنت هم کار کنند.
 کارهای انتخابی
 منتشر شده
 سیاتیفای: پخش‌کننده موسیقی آفلاین برای اندروید کتابخانه محلی، پلی‌لیست و پخش بدون حساب، بدون تبلیغ و بدون اینترنت. Flutter، Android.
@@ -267,7 +267,7 @@ Flutter، Three.js، WebGL، Python، Ollama، مسیریابی LLM، حلقه�
 چاپ / ذخیره به‌صورت PDF
 رزومه کامل و معرفی‌ها با درخواست.
 © 2026 SiaCode
-تهران، ایران
+مازندران، ایران
 خانه
 
 
@@ -285,9 +285,9 @@ Developer and editor, SiaCode
 siaacode@gmail.com
 @siaacode
 t.me/siacode
-Tehran, Iran
+Mazandaran, Iran
 Profile
-I build small software and film the process. Apps, browser games and local AI tools, mostly built alone in Tehran. I care about how things feel, how fast they open, and whether they still work offline.
+I build small software and film the process. Apps, browser games and local AI tools, mostly built alone in Mazandaran. I care about how things feel, how fast they open, and whether they still work offline.
 Selected work
 Shipped
 Siatify: offline music player for Android Local library, playlists and playback with no account, no ads and no connection. Flutter, Android.
@@ -306,7 +306,7 @@ Reels Instagram
 Print / save as PDF
 Full CV and references on request.
 © 2026 SiaCode
-Tehran, Iran
+Mazandaran, Iran
 Home
 
 
