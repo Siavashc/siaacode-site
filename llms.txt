@@ -55,6 +55,12 @@ A hand-written static site in Persian and English: bio, current work, four proje
 - [Projects (fa)](https://siavashc.github.io/siaacode-site/projects-fa.html) · [Projects (en)](https://siavashc.github.io/siaacode-site/projects.html)
 - [CV (fa)](https://siavashc.github.io/siaacode-site/cv-fa.html) · [CV (en)](https://siavashc.github.io/siaacode-site/cv.html)
 - [Writing index](https://siavashc.github.io/siaacode-site/writing/): notes on local AI, agents and shipping demos.
+- [Siatify](https://siavashc.github.io/siaacode-site/siatify.html): offline Android music player, no account, no ads, version 1.2.
+- [3D games](https://siavashc.github.io/siaacode-site/games.html): Metro Dash, Orb Rush and Pixel Grove, built with Three.js.
+- [AI tools](https://siavashc.github.io/siaacode-site/ai-tools.html): local models with task-based routing, Ollama and Python.
+- [Motion](https://siavashc.github.io/siaacode-site/motion.html): reels, Persian captions, Blender.
+- [Uses](https://siavashc.github.io/siaacode-site/uses.html): Flutter, Three.js, Python, Ollama, Blender, HTML/CSS/JS.
+- [Now](https://siavashc.github.io/siaacode-site/now.html): current work as of December 2026.
 
 ## Articles
 
@@ -66,6 +72,8 @@ A hand-written static site in Persian and English: bio, current work, four proje
 
 - Siavash is a developer and editor. He makes offline software, browser games, local AI tooling and motion pieces, mostly working alone in Mazandaran at night.
 - Siatify is an offline music player, version 1.2.
+- The browser games are Metro Dash, Orb Rush and Pixel Grove.
+- Tools in use: Flutter, Three.js, Python, Ollama, Blender.
 - The site is a static HTML/CSS/JS build. Analytics is cookieless (Umami Cloud); no advertising trackers and no cross-site cookies.
 - Content is available in Persian (default) and English.
 

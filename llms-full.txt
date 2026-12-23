@@ -194,21 +194,25 @@ EN
 پروژه‌ها .
 چهار چیزی که مدام بهشان برمی‌گردم. هر کدام یک سیستم کوچک است، ساخته شده که هم استفاده شود هم نشان داده شود.
 سیاتیفای
-یک پخش‌کننده موسیقی آفلاین برای اندروید. فایل‌های داخل گوشی را پیدا می‌کند، پلی‌لیست‌ها را روی دستگاه نگه می‌دارد و بدون اینترنت پخش می‌کند. بدون حساب، بدون تبلیغ. نسخه ۱٫۱.
+یک پخش‌کننده موسیقی آفلاین برای اندروید. فایل‌های داخل گوشی را پیدا می‌کند، پلی‌لیست‌ها را روی دستگاه نگه می‌دارد و بدون اینترنت پخش می‌کند. بدون حساب، بدون تبلیغ. نسخه ۱٫۲.
 منتشر شده. اندروید، Flutter.
 در اینستاگرام ببین
+جزئیات بیشتر
 بازی‌های سه‌بعدی
 مترو دش، اورب راش و پیکسل گروو. بازی‌های مرورگری، بدون نصب و بدون استور. بیشتر کار صرف حسشان روی موبایل می‌شود: شتاب، تأخیر دوربین، اینکه ضربه چطور دیده شود.
 قابل بازی. مرورگر، Three.js.
 کلیپ‌ها را ببین
+جزئیات بیشتر
 ابزارهای هوش مصنوعی
 مدل‌های محلی برای کارهای خصوصی و تکراری: برچسب‌گذاری، خلاصه، بیرون کشیدن داده از متن شلوغ. مدل‌های میزبانی برای تصمیم‌های سخت. مسیریابی بر اساس اهمیت کار است، نه هیاهو. بیشتر کارها هیچ‌وقت از لپ‌تاپ بیرون نمی‌روند.
 در استفاده. Ollama، Python.
 یادداشتش را بخوان
+جزئیات بیشتر
 موشن
 فیلم‌های کوتاه درباره ساخت، برای صفحه موبایل. زیرنویس فارسی که بدون صدا هم خوانده شود. ریل‌ها بخشی از کارند، نه بازاریابی چسبیده به آن.
 ادامه دارد. اینستاگرام، Blender.
 ریل‌ها را ببین
+جزئیات بیشتر
 © 2026 SiaCode
 مازندران، ایران
 خانه
@@ -226,21 +230,25 @@ Back home
 Projects .
 Four things I keep returning to. Each one is a small system, built to be shown as much as used.
 Siatify
-An offline music player for Android. It scans the files already on the phone, keeps playlists on the device, and plays without a connection. No account, no ads. Version 1.1.
+An offline music player for Android. It scans the files already on the phone, keeps playlists on the device, and plays without a connection. No account, no ads. Version 1.2.
 Shipped. Android, Flutter.
 See it on Instagram
+Read more
 3D games
 Metro Dash, Orb Rush and Pixel Grove. Browser games with no install and no store. Most of the work goes into how they feel on a phone: acceleration, camera lag, the way a hit reads.
 Playable. Browser, Three.js.
 See the clips
+Read more
 AI tools
 Local models for the private, repetitive jobs: tagging, summaries, pulling data out of messy text. Hosted models for the hard calls. Routing is by task importance, not by hype. Most tasks never leave the laptop.
 In use. Ollama, Python.
 Read the write-up
+Read more
 Motion
 Short films about the builds, cut for a phone screen. Persian captions designed to be read without sound. The reels are part of the work, not marketing bolted onto it.
 Ongoing. Instagram, Blender.
 Watch the reels
+Read more
 © 2026 SiaCode
 Mazandaran, Iran
 Home
@@ -527,3 +535,239 @@ Written by Siavash (SiaCode). Every reel starts with a build that had to run fir
 Read next: Frontier-class AI without a credit card · Make your agent fail loudly
 بیشتر بخوانید: هوش مصنوعی سطح‌بالا، بدون کارت بانکی · بذار ایجنتت بلند شکست بخورد
 More posts نوشته‌های بیشتر
+
+
+## Project: Siatify
+
+All projects همهٔ پروژه‌ها
+Project پروژه
+Updated 2026-12-24 به‌روزرسانی 2026-12-24
+Siatify, the offline music player
+سیاتیفای، پخش‌کننده موسیقی آفلاین
+Your music stays on the phone, even when the internet doesn't.
+موسیقی‌ات روی گوشی می‌ماند، حتی وقتی اینترنت نیست.
+What it is
+Siatify scans the audio files already on the phone, keeps the library and playlists on the device, and plays without a connection. Version 1.2 is in use.
+Why offline
+A dropped connection should not stop the music. Offline means steady playback on the move and during outages, more privacy, and no dependency on a server. There is no account and no advertising.
+How it is built
+With Flutter for Android. The library is local and playlists stay on the device. Nothing about the library is sent to a server.
+Status
+Version 1.2. Build notes and changes appear in the reels and on Instagram.
+Short answers
+Does Siatify need the internet?
+No. It plays the files stored on the phone.
+Do I need an account?
+No. Siatify has no accounts and no ads.
+Which platform is it for?
+Android, built with Flutter.
+چیست
+سیاتیفای فایل‌های صوتی داخل گوشی را پیدا می‌کند، کتابخانه و پلی‌لیست‌ها را روی دستگاه نگه می‌دارد و بدون اتصال پخش می‌کند. نسخه ۱٫۲ در حال استفاده است.
+چرا آفلاین
+قطع اینترنت نباید موسیقی را قطع کند. آفلاین بودن یعنی پخش پایدار در سفر و قطعی شبکه، حریم خصوصی بیشتر و نبود وابستگی به سرور. حساب کاربری و تبلیغ هم ندارد.
+چطور ساخته شده
+با Flutter برای اندروید. کتابخانه محلی است و پلی‌لیست‌ها با خود دستگاه می‌مانند. هیچ کتابخانه‌ای برای پخش به سرور فرستاده نمی‌شود.
+وضعیت
+نسخه ۱٫۲. روند ساخت و تغییرها در ریل‌ها و اینستاگرام منتشر می‌شود.
+پرسش‌های کوتاه
+آیا سیاتیفای به اینترنت نیاز دارد؟
+نه. پخش از فایل‌های خود گوشی انجام می‌شود.
+حساب کاربری لازم است؟
+نه. سیاتیفای حساب کاربری و تبلیغ ندارد.
+برای چه سیستمی است؟
+اندروید، ساخته‌شده با Flutter.
+
+
+## Project: 3D games
+
+All projects همهٔ پروژه‌ها
+Project پروژه
+Updated 2026-12-24 به‌روزرسانی 2026-12-24
+3D browser games
+بازی‌های سه‌بعدی مرورگری
+No install, no store, just the browser already open.
+بدون نصب، بدون استور، روی همان مرورگری که باز است.
+What they are
+Three browser games: Metro Dash, Orb Rush and Pixel Grove. All three are built with Three.js, run in the browser, and need no install or store.
+Why the browser
+One click to play, no install, no manual updates. A single link is enough for someone to start.
+How they feel on a phone
+Most of the work goes into feel: acceleration, camera lag, and the way a hit reads. Visuals go as far as the frame rate allows on a mid-range phone.
+Status
+Playable. Clips and changes are posted on Instagram.
+Short answers
+Do I need to install anything?
+No. The games run in the browser.
+Do they work on phones?
+Yes, they are designed and tuned for phones.
+What are they built with?
+Three.js and JavaScript.
+چیست
+سه بازی مرورگری: مترو دش، اورب راش و پیکسل گروو. هر سه با Three.js ساخته شده‌اند، در مرورگر اجرا می‌شوند و به نصب یا استور نیاز ندارند.
+چرا مرورگر
+باز شدن در یک کلیک، بدون نصب و بدون به‌روزرسانی دستی. یک لینک کافی است تا کسی بازی کند.
+حس روی موبایل
+بیشتر کار صرف حس بازی روی گوشی می‌شود: شتاب، تأخیر دوربین و اینکه ضربه چطور دیده شود. گرافیک تا جایی بالا می‌رود که فریم روی گوشی متوسط هم بماند.
+وضعیت
+قابل بازی. کلیپ‌ها و تغییرها در اینستاگرام منتشر می‌شوند.
+پرسش‌های کوتاه
+آیا باید چیزی نصب کنم؟
+نه. بازی‌ها در مرورگر اجرا می‌شوند.
+روی موبایل کار می‌کنند؟
+بله، برای گوشی طراحی و تنظیم شده‌اند.
+با چه ابزاری ساخته شده‌اند؟
+Three.js و JavaScript.
+
+
+## Project: AI tools
+
+All projects همهٔ پروژه‌ها
+Project پروژه
+Updated 2026-12-24 به‌روزرسانی 2026-12-24
+Local AI tools
+ابزارهای هوش مصنوعی محلی
+Most tasks never leave the laptop.
+بیشتر کارها هیچ‌وقت از لپ‌تاپ بیرون نمی‌روند.
+What they are
+Tools for repetitive, private work: tagging, summaries, and pulling data out of messy text. The models run on the machine with Ollama and Python.
+Why local
+Data stays on the device, each call costs nothing, and the work continues without a connection. For private text, those three reasons are enough.
+Routing
+Each task goes to the model that fits it. Short, correctable jobs run locally; only hard decisions reach a hosted model. The measure is task importance, not hype.
+Status
+In daily use. The write-up is in the writing section.
+Short answers
+Do I need a credit card to run this?
+Not for the local setup. The model runs on the machine.
+Is data sent anywhere?
+Not for local tasks. Data stays on the device.
+What is it built with?
+Ollama and Python.
+چیست
+ابزارهایی برای کارهای تکراری و خصوصی: برچسب‌گذاری، خلاصه کردن و بیرون کشیدن داده از متن شلوغ. مدل‌ها با Ollama و Python روی خود دستگاه اجرا می‌شوند.
+چرا محلی
+داده از دستگاه بیرون نمی‌رود، هزینه هر فراخوانی صفر است و کار بدون اینترنت هم ادامه دارد. برای متن‌های خصوصی، همین سه دلیل کافی است.
+مسیریابی
+هر کار به مدل مناسب خودش می‌رود. کارهای کوتاه و قابل‌اصلاح محلی انجام می‌شوند و فقط تصمیم‌های سخت به مدل میزبانی می‌رسند. معیار، اهمیت کار است، نه هیاهو.
+وضعیت
+در استفاده روزمره. یادداشت روش کار در بخش نوشته‌ها هست.
+پرسش‌های کوتاه
+آیا برای اجرا کارت بانکی لازم است؟
+برای نسخه محلی نه. مدل روی دستگاه اجرا می‌شود.
+داده‌ها جایی فرستاده می‌شوند؟
+برای کارهای محلی نه. داده از دستگاه بیرون نمی‌رود.
+با چه ابزاری ساخته شده؟
+Ollama و Python.
+
+
+## Project: Motion
+
+All projects همهٔ پروژه‌ها
+Project پروژه
+Updated 2026-12-24 به‌روزرسانی 2026-12-24
+Motion and reels
+موشن و ریل
+The reels are part of the work, not marketing bolted onto it.
+ریل بخشی از کار است، نه تبلیغ چسبیده به آن.
+What it is
+Short films about the build: from the idea and the design to the thing that runs. They are cut for a phone screen and posted on Instagram and Telegram.
+Captions
+The Persian captions are written to be read without sound. Most people watch a reel muted, so the text has to carry the meaning on its own.
+Tools
+Blender for 3D and motion, plus editing for the cut and sound. The budget is small, and that limit makes the choices clearer.
+Status
+Ongoing. New reels go out most weeks.
+Short answers
+Where do the reels live?
+On Instagram at siaacode and Telegram at siacode.
+Why captions?
+So the films work without sound.
+What are they made with?
+Blender and an editing app.
+چیست
+فیلم‌های کوتاه درباره ساخت: از ایده و طراحی تا چیزی که اجرا می‌شود. برای صفحه موبایل برش می‌خورند و در اینستاگرام و تلگرام منتشر می‌شوند.
+زیرنویس
+زیرنویس فارسی طوری نوشته می‌شود که بدون صدا هم خوانده شود. بیشتر مردم ریل را بی‌صدا می‌بینند و متن باید به‌تنهایی معنا بدهد.
+ابزار
+Blender برای سه‌بعدی و موشن، و تدوین برای برش و صدا. بودجه کم است و همین محدودیت، انتخاب‌ها را روشن‌تر می‌کند.
+وضعیت
+ادامه دارد. ریل‌های تازه تقریباً هر هفته منتشر می‌شوند.
+پرسش‌های کوتاه
+ریل‌ها کجا منتشر می‌شوند؟
+در اینستاگرام siaacode و تلگرام siacode.
+چرا زیرنویس؟
+برای اینکه بدون صدا هم قابل فهم باشند.
+با چه ابزاری ساخته می‌شوند؟
+Blender و نرم‌افزار تدوین.
+
+
+## Uses
+
+All projects همهٔ پروژه‌ها
+Project پروژه
+Updated 2026-12-24 به‌روزرسانی 2026-12-24
+Uses
+ابزارها
+What the work is made with.
+چیزی که برای ساختن استفاده می‌شود.
+Android app
+Flutter for Siatify and the offline apps. One codebase and a consistent interface across devices.
+Web and 3D
+Hand-written HTML, CSS and JavaScript for this site, and Three.js for the browser games.
+Local models
+Python and Ollama to run models on the laptop without depending on an API.
+Image and motion
+Blender for 3D and motion, plus editing for the reels.
+One rule
+Whatever can work offline, works offline first. Network support is added later. The reverse is harder.
+Short answers
+Why Flutter?
+To build the Android app with one codebase and full control of the interface.
+Why Three.js?
+For 3D in the browser with nothing to install.
+Why local models?
+For privacy and for working without a connection.
+اپ اندروید
+Flutter برای سیاتیفای و اپ‌های آفلاین. یک کدبیس و ظاهر یکسان روی دستگاه‌های مختلف.
+وب و سه‌بعدی
+HTML، CSS و JavaScript دست‌نویس برای همین سایت، و Three.js برای بازی‌های مرورگری.
+مدل محلی
+Python و Ollama برای اجرای مدل‌ها روی لپ‌تاپ، بدون وابستگی به API.
+تصویر و موشن
+Blender برای سه‌بعدی و موشن، و تدوین برای ریل‌ها.
+یک اصل
+هر چیزی که می‌شود، اول آفلاین کار کند. اگر بعداً به شبکه نیاز داشت، اضافه می‌شود. برعکسش سخت‌تر است.
+پرسش‌های کوتاه
+چرا Flutter؟
+برای ساختن اپ اندروید با یک کدبیس و کنترل کامل روی رابط.
+چرا Three.js؟
+برای سه‌بعدی در مرورگر، بدون نصب.
+چرا مدل محلی؟
+برای حریم خصوصی و کار بدون اینترنت.
+
+
+## Now
+
+All projects همهٔ پروژه‌ها
+Project پروژه
+Updated 2026-12-24 به‌روزرسانی 2026-12-24
+Now
+الان
+A snapshot from December 2026.
+تصویری از آذر ۱۴۰۵.
+Siatify
+Version 1.2 is in use. The next work is on the library and playlists, to make finding a track faster.
+Reels
+A new build reel goes out most weeks, with Persian captions that work without sound.
+Courses
+Three courses are planned: 3D on the web, local models on a laptop, and editing for developers. The first is in progress.
+This site
+Hand-written, no framework and no build step. Changes are published on GitHub.
+سیاتیفای
+نسخه ۱٫۲ در استفاده است. کار بعدی روی کتابخانه و پلی‌لیست‌هاست تا پیدا کردن آهنگ سریع‌تر شود.
+ریل‌ها
+تقریباً هر هفته یک ریل از روند ساخت منتشر می‌شود. زیرنویس فارسی دارد و بدون صدا هم خوانده می‌شود.
+دوره‌ها
+سه دوره در برنامه است: سه‌بعدی در وب، مدل‌های محلی روی لپ‌تاپ، و تدوین برای برنامه‌نویس‌ها. اولی در حال ساخت است.
+سایت
+همین سایت دست‌نویس است، بدون فریم‌ورک و بدون مرحله بیلد. تغییرها روی GitHub منتشر می‌شوند.

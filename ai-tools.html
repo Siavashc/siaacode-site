@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ابزارهای هوش مصنوعی محلی | سیااکد</title>
+<meta name="description" content="مدل‌های محلی برای کارهای خصوصی و تکراری، با مسیریابی بر اساس اهمیت کار.">
+<meta name="theme-color" content="#05070a">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/yellow-theme.css">
+<script>
+  (function () {
+    try {
+      var l = localStorage.getItem('siaacode-lang');
+      if (l === 'en' || l === 'fa') {
+        document.documentElement.lang = l;
+        document.documentElement.dir = l === 'fa' ? 'rtl' : 'ltr';
+      }
+    } catch (e) {}
+  })();
+</script>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="author" content="Siavash">
+<link rel="canonical" href="https://siavashc.github.io/siaacode-site/ai-tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SiaCode">
+<meta property="og:title" content="ابزارهای هوش مصنوعی محلی | سیااکد">
+<meta property="og:description" content="مدل‌های محلی برای کارهای خصوصی و تکراری، با مسیریابی بر اساس اهمیت کار.">
+<meta property="og:url" content="https://siavashc.github.io/siaacode-site/ai-tools.html">
+<meta property="og:image" content="https://siavashc.github.io/siaacode-site/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SiaCode — Siavash, developer and editor">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ابزارهای هوش مصنوعی محلی | سیااکد">
+<meta name="twitter:description" content="مدل‌های محلی برای کارهای خصوصی و تکراری، با مسیریابی بر اساس اهمیت کار.">
+<meta name="twitter:image" content="https://siavashc.github.io/siaacode-site/assets/img/og.jpg">
+<meta name="keywords" content="ابزارهای هوش مصنوعی محلی, سیاوش, SiaCode, سیااکد, پروژه, ابزارهای هوش مصنوعی">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Local AI tools","applicationCategory":"DeveloperApplication","url":"https://siavashc.github.io/siaacode-site/ai-tools.html","description":"مدل‌های محلی برای کارهای خصوصی و تکراری، با مسیریابی بر اساس اهمیت کار.","author":{"@id":"https://siavashc.github.io/siaacode-site/#person"},"inLanguage":["fa","en"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SiaCode","item":"https://siavashc.github.io/siaacode-site/"},{"@type":"ListItem","position":2,"name":"پروژه‌ها","item":"https://siavashc.github.io/siaacode-site/projects-fa.html"},{"@type":"ListItem","position":3,"name":"ابزارهای هوش مصنوعی","item":"https://siavashc.github.io/siaacode-site/ai-tools.html"}]},{"@type":"FAQPage","@id":"https://siavashc.github.io/siaacode-site/ai-tools.html#faq","inLanguage":"fa","mainEntity":[{"@type":"Question","name":"آیا برای اجرا کارت بانکی لازم است؟","acceptedAnswer":{"@type":"Answer","text":"برای نسخه محلی نه. مدل روی دستگاه اجرا می‌شود."}},{"@type":"Question","name":"داده‌ها جایی فرستاده می‌شوند؟","acceptedAnswer":{"@type":"Answer","text":"برای کارهای محلی نه. داده از دستگاه بیرون نمی‌رود."}},{"@type":"Question","name":"با چه ابزاری ساخته شده؟","acceptedAnswer":{"@type":"Answer","text":"Ollama و Python."}}]}]}</script>
+<link rel="alternate" type="application/rss+xml" title="SiaCode — نوشته‌ها" href="feed.xml">
+</head>
+
+<body
+  data-title-fa="ابزارهای هوش مصنوعی محلی | سیااکد"
+  data-title-en="Local AI tools | SiaCode"
+  data-desc-fa="مدل‌های محلی برای کارهای خصوصی و تکراری، با مسیریابی بر اساس اهمیت کار."
+  data-desc-en="Local models for private, repetitive work, with routing based on how much a task matters.">
+
+<a class="skip" href="#main">پرش به محتوا / Skip to content</a>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="site-head" data-header>
+  <a class="brand" href="index.html" aria-label="SiaCode">SiaCode<span class="brand-dot">.</span></a>
+  <nav class="nav" aria-label="Primary">
+    <a href="index.html#projects"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+    <a href="index.html#articles"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+    <a href="writing/index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+    <a href="index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  </nav>
+  <div class="head-actions">
+    <a class="head-link" href="https://instagram.com/siaacode" target="_blank" rel="me noopener">Instagram</a>
+    <button class="lang" type="button" data-lang-toggle title="Switch language / تغییر زبان">
+      <span data-lang-label>EN</span>
+    </button>
+    <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" data-menu hidden>
+  <a href="index.html#projects"><span class="t-en">Work</span><span class="t-fa">کارها</span></a>
+  <a href="index.html#articles"><span class="t-en">Reels</span><span class="t-fa">ریل‌ها</span></a>
+  <a href="writing/index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a>
+  <a href="index.html#about"><span class="t-en">About</span><span class="t-fa">درباره</span></a>
+  <a href="https://instagram.com/siaacode" target="_blank" rel="me noopener"><span class="t-en">Instagram</span><span class="t-fa">اینستاگرام</span></a>
+</div>
+
+<main id="main">
+  <div class="post-head post-head--narrow">
+    <a class="post-back" href="projects-fa.html">
+      <span class="t-en">All projects</span><span class="t-fa">همهٔ پروژه‌ها</span>
+    </a>
+    <p class="post-flag">
+      <span class="t-en">Project</span><span class="t-fa">پروژه</span>
+      <span class="t-en">Updated 2026-12-24</span><span class="t-fa">به‌روزرسانی 2026-12-24</span>
+    </p>
+    <h1 class="post-h1">
+      <span class="t-en">Local AI tools</span>
+      <span class="t-fa">ابزارهای هوش مصنوعی محلی</span>
+    </h1>
+    <p class="post-dek t-en">Most tasks never leave the laptop.</p>
+    <p class="post-dek t-fa">بیشتر کارها هیچ‌وقت از لپ‌تاپ بیرون نمی‌روند.</p>
+  </div>
+
+  <div class="prose-wrap">
+    <article class="prose" data-lang-block="en">
+
+<h2>What they are</h2>
+<p>Tools for repetitive, private work: tagging, summaries, and pulling data out of messy text. The models run on the machine with Ollama and Python.</p>
+<h2>Why local</h2>
+<p>Data stays on the device, each call costs nothing, and the work continues without a connection. For private text, those three reasons are enough.</p>
+<h2>Routing</h2>
+<p>Each task goes to the model that fits it. Short, correctable jobs run locally; only hard decisions reach a hosted model. The measure is task importance, not hype.</p>
+<h2>Status</h2>
+<p>In daily use. The write-up is in the writing section.</p>
+<h2>Short answers</h2><h3>Do I need a credit card to run this?</h3><p>Not for the local setup. The model runs on the machine.</p><h3>Is data sent anywhere?</h3><p>Not for local tasks. Data stays on the device.</p><h3>What is it built with?</h3><p>Ollama and Python.</p>
+    </article>
+    <article class="prose" data-lang-block="fa">
+
+<h2>چیست</h2>
+<p>ابزارهایی برای کارهای تکراری و خصوصی: برچسب‌گذاری، خلاصه کردن و بیرون کشیدن داده از متن شلوغ. مدل‌ها با Ollama و Python روی خود دستگاه اجرا می‌شوند.</p>
+<h2>چرا محلی</h2>
+<p>داده از دستگاه بیرون نمی‌رود، هزینه هر فراخوانی صفر است و کار بدون اینترنت هم ادامه دارد. برای متن‌های خصوصی، همین سه دلیل کافی است.</p>
+<h2>مسیریابی</h2>
+<p>هر کار به مدل مناسب خودش می‌رود. کارهای کوتاه و قابل‌اصلاح محلی انجام می‌شوند و فقط تصمیم‌های سخت به مدل میزبانی می‌رسند. معیار، اهمیت کار است، نه هیاهو.</p>
+<h2>وضعیت</h2>
+<p>در استفاده روزمره. یادداشت روش کار در بخش نوشته‌ها هست.</p>
+<h2>پرسش‌های کوتاه</h2><h3>آیا برای اجرا کارت بانکی لازم است؟</h3><p>برای نسخه محلی نه. مدل روی دستگاه اجرا می‌شود.</p><h3>داده‌ها جایی فرستاده می‌شوند؟</h3><p>برای کارهای محلی نه. داده از دستگاه بیرون نمی‌رود.</p><h3>با چه ابزاری ساخته شده؟</h3><p>Ollama و Python.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html">SiaCode<span class="brand-dot">.</span></a>
+      <p class="t-en">Built by hand. No framework, no build step.</p>
+      <p class="t-fa">دستی ساخته شده. بدون فریم‌ورک و بدون مرحلهٔ بیلد.</p>
+    </div>
+    <div class="foot-col">
+      <h3 class="t-en">Elsewhere</h3><h3 class="t-fa">جای‌های دیگر</h3>
+      <ul>
+        <li><a href="https://instagram.com/siaacode" target="_blank" rel="me noopener">Instagram</a></li>
+        <li><a href="https://t.me/siacode" target="_blank" rel="me noopener">Telegram</a></li>
+        <li><a href="https://github.com/Siavashc" target="_blank" rel="me noopener">GitHub</a></li>
+        <li><a href="mailto:siaacode@gmail.com">Email</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h3 class="t-en">On this site</h3><h3 class="t-fa">در این سایت</h3>
+      <ul>
+        <li><a href="index.html#projects"><span class="t-en">Work</span><span class="t-fa">کارها</span></a></li>
+        <li><a href="writing/index.html"><span class="t-en">Writing</span><span class="t-fa">نوشته‌ها</span></a></li>
+        <li><a href="uses.html"><span class="t-en">Uses</span><span class="t-fa">ابزارها</span></a></li>
+        <li><a href="now.html"><span class="t-en">Now</span><span class="t-fa">الان</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span data-year>2026</span> siaacode</span>
+    <span class="t-en">Mazandaran, Iran</span><span class="t-fa">مازندران، ایران</span>
+  </div>
+</footer>
+
+<script src="assets/js/app.js" defer></script>
+<script defer src="assets/js/analytics.js"></script>
+</body>
+</html>
